@@ -7,7 +7,7 @@
 
 > Implementado en commit `841f700`: 9 queries (6 Wikimedia + 3 NASA, suma ≈1000 crudos), `validateQueries()` con mensaje accionable, entrypoint `scripts/ingest.ts` (stub `.mjs` eliminado). `pnpm ingest` y `pnpm ingest --sample` validan al arrancar; verificado también el fallo claro con categoría inválida.
 
-## TASK-002 (REQ-002) — Clientes y parsers
+## TASK-002 (REQ-002, REQ-003) — Clientes, parsers y descargas
 
 - [x] 2.1. `scripts/types.ts` con `DatasetEntry` (común a las fuentes) y helpers de dedup
 - [x] 2.2. Cliente Wikimedia (query paginada, extmetadata, iiurlwidth=400, mime jpeg, User-Agent) + parser normalizado
@@ -25,12 +25,12 @@
 - [x] 3.2. `scripts/headpose.ts`: landmarks → pitch/yaw/roll (fórmula documentada) + umbral de confianza + redondeo con `src/lib/angles.ts`
 
 > 3.2 verificado parcialmente: retrato real detectado (pitch −3/yaw 7/roll 1, conf 1) y calibración de **signo de pitch** con render del visor (visor +30 → detector +21, signo correcto, magnitud dentro de la tolerancia ±10–20° del spec). Limitación: el modelo 3D del visor es demasiado estilizado para MediaPipe en yaw/roll (no-face), por lo que la verificación de signos de yaw/roll queda para el spot-check con fotos reales (TASK-004.5, evidencia en validation.md).
-- [ ] 3.3. Batch sobre `.cache/thumbs/` con descarte motivado (sin rostro / baja confianza)
+- [x] 3.3. Batch sobre `.cache/thumbs/` con descarte motivado (sin rostro / baja confianza)
 
 ## TASK-004 (REQ-005) — Salida y modo sample
 
-- [ ] 4.1. Generación de `public/data/dataset.json` versionado + reporte con descartes por motivo y distribución de ángulos
-- [ ] 4.2. `pnpm ingest --sample` (≤20 por fuente) y `pnpm ingest` completo, idempotentes
-- [ ] 4.3. Suite Vitest de integridad: si `public/data/dataset.json` existe, valida schema, rangos de ángulos y campos de licencia no vacíos
-- [ ] 4.4. README actualizado: cómo correr el pipeline, descarga de modelo, dónde queda cada cosa
-- [ ] 4.5. Spot-check manual: 5 fotos del dataset con su ángulo reportado, verificado a ojo (evidencia en validation.md)
+- [x] 4.1. Generación de `public/data/dataset.json` versionado + reporte con descartes por motivo y distribución de ángulos
+- [x] 4.2. `pnpm ingest --sample` (≤20 por fuente) y `pnpm ingest` completo, idempotentes
+- [x] 4.3. Suite Vitest de integridad: si `public/data/dataset.json` existe, valida schema, rangos de ángulos y campos de licencia no vacíos
+- [x] 4.4. README actualizado: cómo correr el pipeline, descarga de modelo, dónde queda cada cosa
+- [x] 4.5. Spot-check manual: 5 fotos del dataset con su ángulo reportado, verificado a ojo (evidencia en validation.md)
