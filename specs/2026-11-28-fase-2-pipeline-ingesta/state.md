@@ -1,5 +1,5 @@
 ---
-state: validated
+state: merged
 feature: fase-2-pipeline-ingesta
 branch: phase-2-pipeline-ingesta
 base: main
@@ -17,7 +17,7 @@ blockers: []
 
 ## Próximos pasos
 
-- Veredicto final del validator: **PASS 7/7** (re-validación 2026-11-28; PARTIAL de ronda 1 eran huecos de evidencia, cerrados y verificados con reconstrucción aritmética exacta). Pendiente del gate humano pre-merge: confirmación visual del dueño de 2–3 fotos del spot-check (R2) + aprobación del merge.
+- **MERGEADA (2026-11-28)**: ff-merge a main (`9f7c426`), roadmap Phase 2 [x], rama borrada. Fase cerrada.
 
 ## Historial de validación
 

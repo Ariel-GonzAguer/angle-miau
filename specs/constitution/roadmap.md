@@ -10,11 +10,11 @@
 
 ## Phase 2 — Pipeline de ingesta (solo Wikimedia Commons + NASA)
 
-- [ ] Config de queries curadas por categoría en `scripts/queries.ts` (términos ES/EN de retratos, poses y manos)
-- [ ] Cliente de APIs con paginación + normalización de metadatos (autor, fuente, licencia, link) con tests Vitest de los parsers sobre fixtures reales
-- [ ] Batch de estimación de pose de cabeza con MediaPipe Face Landmarker → pitch/yaw/roll por imagen
-- [ ] Generación de `data/dataset.json` versionado + reporte de ingesta (cuántas entradas por fuente, descartes y por qué)
-- [ ] Modo `--sample` con límite pequeño para pruebas sin descargas masivas
+- [x] Config de queries curadas por categoría en `scripts/queries.ts` (términos ES/EN de retratos, poses y manos)
+- [x] Cliente de APIs con paginación + normalización de metadatos (autor, fuente, licencia, link) con tests Vitest de los parsers sobre fixtures reales
+- [x] Batch de estimación de pose de cabeza con MediaPipe Face Landmarker → pitch/yaw/roll por imagen
+- [x] Generación de `data/dataset.json` versionado + reporte de ingesta (cuántas entradas por fuente, descartes y por qué)
+- [x] Modo `--sample` con límite pequeño para pruebas sin descargas masivas
 
 ## Phase 3 — Búsqueda por ángulo (el producto)
 
