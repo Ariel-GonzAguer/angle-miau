@@ -21,6 +21,7 @@ No necesita API keys: las fuentes de fotos (Wikimedia Commons, NASA) son abierta
 - `pnpm test` — Vitest
 - `pnpm ingest --sample` — pipeline de ingesta en modo muestra (≤20 crudos por fuente, corrida rápida)
 - `pnpm ingest` — corrida completa: regenera el dataset desde cero (idempotente)
+- `pnpm ingest --resume` — continúa una corrida completa desde el checkpoint (`.cache/ingest-entries.json`, escrito query a query): pensado para cuando la VM se apaga por fuera a mitad de corrida. Las descargas además reutilizan los thumbs ya presentes en `.cache/thumbs/`.
 
 ## El pipeline de ingesta
 

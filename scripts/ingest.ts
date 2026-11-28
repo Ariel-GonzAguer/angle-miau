@@ -1,12 +1,16 @@
 /**
- * Entrypoint del pipeline de ingesta (`pnpm ingest [--sample]`).
+ * Entrypoint del pipeline de ingesta (`pnpm ingest [--sample] [--resume]`).
  *
  * Flujo (REQ-001..005): validar config → consultar APIs (Wikimedia/NASA) →
  * dedup por pageUrl → descargar thumbs a .cache/thumbs → estimar pose con
  * Face Landmarker → escribir public/data/dataset.json + ingest-report.json.
  * Cada corrida regenera todo desde cero (idempotente, sin merges parciales).
+ * Con `--resume` se saltea la fase de búsquedas usando el checkpoint de la
+ * corrida anterior (.cache/ingest-entries.json) y las descargas reutilizan
+ * los thumbs ya presentes en .cache/thumbs/ — pensado para VMs que se
+ * apagan por fuera a mitad de corrida: cada bloque avanza, nada se repite.
  */
-import { copyFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { QUERIES, validateQueries, type QueryConfig } from './queries.ts';
 import { dedupByPageUrl, type DatasetEntry } from './types.ts';
 import { searchWikimedia } from './wikimedia.ts';
@@ -18,6 +22,17 @@ import { runHandBatch } from './hand-landmark.ts';
 
 /** Modo sample: crudos totales por fuente (REQ-005 dice ≤20 por fuente). */
 const SAMPLE_PER_SOURCE = 20;
+
+/** Checkpoint de --resume: entradas ya normalizadas + contadores del reporte. */
+const RESUME_FILE = '.cache/ingest-entries.json';
+
+interface IngestCheckpoint {
+  entries: DatasetEntry[];
+  doneQueries: string[];
+  queried: { wikimedia: number; nasa: number };
+  discardedBySource: Record<'wikimedia' | 'nasa', Counter>;
+  failedQueries: { id: string; error: string }[];
+}
 
 /** Distribuye un presupuesto de crudos entre las queries de una fuente. */
 function sampleLimits(queries: readonly QueryConfig[]): Map<string, number> {
@@ -64,12 +79,43 @@ async function main(): Promise<void> {
   // Fase 2: consultar APIs y normalizar (REQ-002), con dedup global.
   // Un fallo puntual de una query (rate limit agotado, red) no mata la
   // corrida: se registra en el reporte y se continúa con las demás.
+  // Con --resume se restauran estos acumuladores desde el checkpoint de la
+  // corrida anterior y se saltea la fase de búsquedas por completo.
   const queried = { wikimedia: 0, nasa: 0 };
   const discardedBySource: Record<'wikimedia' | 'nasa', Counter> = { wikimedia: {}, nasa: {} };
   const failedQueries: { id: string; error: string }[] = [];
   let all: DatasetEntry[] = [];
+  const resume = process.argv.includes('--resume');
+
+  // Búsquedas con checkpoint por query: cada query completada queda en
+  // .cache/ingest-entries.json, así un apagado externo a mitad de corrida
+  // sólo pierde la query en curso. En sample no se escribe checkpoint.
+  let doneQueries = new Set<string>();
+
+  if (resume) {
+    if (!existsSync(RESUME_FILE)) {
+      console.error(`[ingest] --resume sin checkpoint en ${RESUME_FILE} — corré sin --resume para una corrida desde cero`);
+      process.exit(1);
+    }
+    try {
+      const cp = JSON.parse(readFileSync(RESUME_FILE, 'utf8')) as IngestCheckpoint;
+      if (!Array.isArray(cp.entries)) throw new Error('entries no es un arreglo');
+      all = cp.entries;
+      doneQueries = new Set(cp.doneQueries ?? []);
+      queried.wikimedia = cp.queried?.wikimedia ?? 0;
+      queried.nasa = cp.queried?.nasa ?? 0;
+      for (const s of ['wikimedia', 'nasa'] as const) Object.assign(discardedBySource[s], cp.discardedBySource?.[s] ?? {});
+      failedQueries.push(...(cp.failedQueries ?? []));
+      console.log(`[ingest] resume: ${all.length} entradas, ${doneQueries.size}/${QUERIES.length} queries del checkpoint`);
+    } catch (err) {
+      const message = err instanceof Error ? err.message : String(err);
+      console.error(`[ingest] checkpoint ilegible (${RESUME_FILE}): ${message} — borrá el archivo y corré sin --resume`);
+      process.exit(1);
+    }
+  }
 
   for (const q of QUERIES) {
+    if (doneQueries.has(q.id)) continue;
     const limit = limits.get(q.id) ?? q.limit;
     console.log(`[ingest] buscando ${q.id} (${q.source}, limit=${limit})…`);
     try {
@@ -86,6 +132,10 @@ async function main(): Promise<void> {
       const message = err instanceof Error ? err.message : String(err);
       console.warn(`[ingest] query ${q.id} falló: ${message} — se continúa con las demás`);
       failedQueries.push({ id: q.id, error: message });
+    }
+    doneQueries.add(q.id);
+    if (!sample) {
+      writeFileSync(RESUME_FILE, JSON.stringify({ entries: all, doneQueries: [...doneQueries], queried, discardedBySource, failedQueries } satisfies IngestCheckpoint));
     }
     // Cortesía entre queries consecutivas (política de Wikimedia; IP de
     // datacenter ⇒ ventana corta y Retry-After largo).

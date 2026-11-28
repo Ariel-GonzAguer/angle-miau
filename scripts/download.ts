@@ -4,7 +4,7 @@
  * corto ante fallo de red; error definitivo → la entrada se descarta con
  * motivo (va al reporte de ingesta).
  */
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
 import type { DatasetEntry } from './types.ts';
 
 /** User-Agent descriptivo para las descargas de imágenes. */
@@ -71,9 +71,17 @@ export async function downloadThumbs(
       const entry = queue.shift();
       if (!entry) break;
       const fileName = fileNameOf(entry.id);
+      const target = `${dir}/${fileName}`;
+      // Thumb de una corrida anterior (id ⇒ contenido estable): no se baja
+      // de nuevo — hace que cada relanzamiento (--resume o no) reutilice el
+      // progreso ya en disco.
+      if (existsSync(target) && statSync(target).size > 0) {
+        report.ok.push({ id: entry.id, fileName });
+        continue;
+      }
       try {
         const buf = await fetchThumb(entry.imageUrl);
-        writeFileSync(`${dir}/${fileName}`, buf);
+        writeFileSync(target, buf);
         report.ok.push({ id: entry.id, fileName });
       } catch (err) {
         report.failed.push({
