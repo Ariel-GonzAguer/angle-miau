@@ -1,5 +1,5 @@
 ---
-state: approved
+state: implemented
 feature: fase-3-busqueda-angulo
 branch:
 base: main

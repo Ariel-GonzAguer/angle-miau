@@ -12,35 +12,35 @@ Comparar la pose del visor con cada entrada del dataset y ordenar por cercanía.
 
 **Acceptance criteria**:
 
-- [ ] `src/lib/matching.ts`: `angleDistance(a, b)` ponderada (yaw 1.0, pitch 1.0, roll 0.5 — el roll pesa menos porque casi no se ve en la foto), con wrap-around correcto para yaw vía `normalizeAngle`
-- [ ] `searchByAngle(dataset, pose, { tolerance, limit })`: filtra por distancia ≤ tolerancia (default 40° ponderados, configurable) y ordena por cercanía
-- [ ] Paginación por chunks: `searchByAngle(..., { offset, limit })` devuelve la "página" siguiente (para "mostrar más")
-- [ ] Tests Vitest: orden por cercanía, wrap-around de yaw (175° vs −175° = 10° de distancia, no 350°), tolerancia excluye lejanos, offsets sin solapamientos
+- [x] `src/lib/matching.ts`: `angleDistance(a, b)` ponderada (yaw 1.0, pitch 1.0, roll 0.5 — el roll pesa menos porque casi no se ve en la foto), con wrap-around correcto para yaw vía `normalizeAngle`
+- [x] `searchByAngle(dataset, pose, { tolerance, limit })`: filtra por distancia ≤ tolerancia (default 40° ponderados, configurable) y ordena por cercanía
+- [x] Paginación por chunks: `searchByAngle(..., { offset, limit })` devuelve la "página" siguiente (para "mostrar más")
+- [x] Tests Vitest: orden por cercanía, wrap-around de yaw (175° vs −175° = 10° de distancia, no 350°), tolerancia excluye lejanos, offsets sin solapamientos
 
 ### REQ-002 — Carga del dataset en la web
 
 **Acceptance criteria**:
 
-- [ ] La app hace `fetch('/data/dataset.json')` (archivo estático servido por Netlify, generado en F2)
-- [ ] Fetch con manejo de error: si falta o es inválido, la sección de resultados muestra un error claro con botón "Reintentar" (sin romper el visor ni la página)
-- [ ] Dataset cacheado en memoria tras el primer fetch (no se re-descarga al girar la cabeza)
+- [x] La app hace `fetch('/data/dataset.json')` (archivo estático servido por Netlify, generado en F2)
+- [x] Fetch con manejo de error: si falta o es inválido, la sección de resultados muestra un error claro con botón "Reintentar" (sin romper el visor ni la página)
+- [x] Dataset cacheado en memoria tras el primer fetch (no se re-descarga al girar la cabeza)
 
 ### REQ-003 — Wire-up: girar → buscar
 
 **Acceptance criteria**:
 
-- [ ] Un solo componente cliente agrupa visor + resultados: el estado de ángulos alimenta `searchByAngle` en vivo durante el drag (recalculo throttled a rAF, sin lag perceptible)
-- [ ] Grid de resultados reales: thumbnail local versionado (`imageUrl = "data/thumbs/<archivo>"`, servido por el propio sitio; cambio aprobado 2026-11-28, ver change log), `loading="lazy"`, `decoding="async"`, autor, licencia y link a la página original en cada tarjeta (clic abre el original)
-- [ ] Botón "Mostrar más" carga el siguiente chunk (24 por página)
-- [ ] El readout del visor sigue funcionando igual que en F1 (drag, sliders, teclado, reduced-motion)
+- [x] Un solo componente cliente agrupa visor + resultados: el estado de ángulos alimenta `searchByAngle` en vivo durante el drag (recalculo throttled a rAF, sin lag perceptible)
+- [x] Grid de resultados reales: thumbnail local versionado (`imageUrl = "data/thumbs/<archivo>"`, servido por el propio sitio; cambio aprobado 2026-11-28, ver change log), `loading="lazy"`, `decoding="async"`, autor, licencia y link a la página original en cada tarjeta (clic abre el original)
+- [x] Botón "Mostrar más" carga el siguiente chunk (24 por página)
+- [x] El readout del visor sigue funcionando igual que en F1 (drag, sliders, teclado, reduced-motion)
 
 ### REQ-004 — Estados de la interfaz
 
 **Acceptance criteria**:
 
-- [ ] Estado vacío real: si la búsqueda por el ángulo actual no tiene resultados, mensaje claro ("No hay fotos cerca de ese ángulo — probá acercarte a X" o equivalente en español) en lugar de grid vacío
-- [ ] Imagen caída (404 del CDN): la tarjeta muestra placeholder CSS en su lugar (onError), sin layout roto
-- [ ] Accesibilidad: cada thumbnail con `alt` descriptivo ("Referencia: {autor} — {licencia}"), enlaces con texto legible, foco visible, contraste AA mantenido
+- [x] Estado vacío real: si la búsqueda por el ángulo actual no tiene resultados, mensaje claro ("No hay fotos cerca de ese ángulo — probá acercarte a X" o equivalente en español) en lugar de grid vacío
+- [x] Imagen caída (404 del CDN): la tarjeta muestra placeholder CSS en su lugar (onError), sin layout roto
+- [x] Accesibilidad: cada thumbnail con `alt` descriptivo ("Referencia: {autor} — {licencia}"), enlaces con texto legible, foco visible, contraste AA mantenido
 
 ## Assumptions
 
