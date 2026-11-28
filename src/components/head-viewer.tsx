@@ -31,7 +31,7 @@ function applyStep(current: Angles, dPitch: number, dYaw: number): Angles {
   };
 }
 
-export function HeadViewer() {
+export function HeadViewer({ onAnglesChange }: { onAnglesChange?: (angles: Angles) => void } = {}) {
   const canvasHostRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -44,14 +44,23 @@ export function HeadViewer() {
   const lastPointerRef = useRef<{ x: number; y: number } | null>(null);
   const interactedRef = useRef(false);
 
+  // Callback hacia la isla contenedora (F3: girar → buscar). Va por ref para
+  // no recrear los callbacks de abajo (y con ellos, efectos del render loop).
+  const onAnglesChangeRef = useRef(onAnglesChange);
+  useEffect(() => {
+    onAnglesChangeRef.current = onAnglesChange;
+  }, [onAnglesChange]);
+
   const syncState = useCallback(() => {
     setAngles({ ...anglesRef.current });
+    onAnglesChangeRef.current?.({ ...anglesRef.current });
   }, []);
 
   const setAnglesBoth = useCallback(
     (next: Angles) => {
       anglesRef.current = next;
       setAngles(next);
+      onAnglesChangeRef.current?.(next);
       interactedRef.current = true;
     },
     [],

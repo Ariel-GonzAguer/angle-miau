@@ -1,17 +1,32 @@
+'use client';
+
 /**
- * ReferenceGrid — grid de resultados con atribución (RSC, cero JS cliente).
+ * ReferenceGrid — grid de resultados con atribución completa (REQ-003).
  *
- * En F1 recibe placeholders; en F3 recibe entradas del dataset real. El
- * componente es puro: items vacíos → estado vacío con mensaje en español.
+ * Cliente: la tarjeta maneja el error de imagen (archivo faltante →
+ * placeholder CSS, sin romper el layout, REQ-004). Los thumbnails se sirven
+ * del propio sitio desde `data/thumbs/` (decisión del dueño en F2: sin
+ * hotlinking); la atribución y el link al original siempre visibles.
  */
+
+import { useState } from 'react';
 
 export type ReferenceItem = {
   id: string;
   author: string;
-  source: string; // ej. "Wikimedia Commons"
+  source: string; // "wikimedia" | "nasa" en el dataset real; texto libre en placeholders
   license: string; // ej. "CC BY-SA 4.0"
   pageUrl: string;
+  /** Thumbnail versionado servido por el propio sitio (opcional en placeholders). */
+  imageUrl?: string;
 };
+
+/** Nombre legible de la fuente para la tarjeta. */
+function sourceLabel(source: string): string {
+  if (source === 'wikimedia') return 'Wikimedia Commons';
+  if (source === 'nasa') return 'NASA Images';
+  return source;
+}
 
 const PLACEHOLDER_ITEMS: ReferenceItem[] = [
   {
@@ -38,25 +53,40 @@ const PLACEHOLDER_ITEMS: ReferenceItem[] = [
 ];
 
 function ReferenceCard({ item }: { item: ReferenceItem }) {
+  const [broken, setBroken] = useState(false);
   const initial = item.author.trim().charAt(0).toUpperCase() || '?';
+  const showImage = item.imageUrl !== undefined && !broken;
+
   return (
     <article className="panel overflow-hidden">
-      {/* Placeholder CSS en F1; en F3 acá va el <img> hotlinkeado con lazy */}
-      <div
-        className="thumb-placeholder flex aspect-[4/5] items-center justify-center text-3xl font-bold text-ref-muted/60"
-        aria-hidden="true"
-      >
-        {initial}
-      </div>
+      {/* Thumbnail local (o placeholder CSS si falta/cayó — REQ-004 onError). */}
+      {showImage ? (
+        <img
+          src={item.imageUrl}
+          alt={`Referencia: ${item.author} — ${item.license}`}
+          loading="lazy"
+          decoding="async"
+          className="aspect-[4/5] w-full bg-ref-panel object-cover"
+          onError={() => setBroken(true)}
+        />
+      ) : (
+        <div
+          className="thumb-placeholder flex aspect-[4/5] items-center justify-center text-3xl font-bold text-ref-muted/60"
+          aria-hidden="true"
+        >
+          {initial}
+        </div>
+      )}
       <div className="space-y-1 p-3">
         <p className="text-sm font-medium text-ref-ink">{item.author}</p>
         <p className="text-caption text-ref-muted">
-          {item.source} · {item.license}
+          {sourceLabel(item.source)} · {item.license}
         </p>
         <a
           href={item.pageUrl}
           target="_blank"
           rel="noreferrer"
+          data-card-link=""
           className="inline-block text-sm text-ref-accent underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ref-accent"
         >
           Ver original
@@ -89,5 +119,5 @@ export function ReferenceGrid({ items }: { items?: ReferenceItem[] }) {
   );
 }
 
-/** Items placeholder para la vista de F1 (los reales llegan en F3). */
+/** Items placeholder (tests de F1 y demo manual). */
 export const PLACEHOLDER_REFERENCES = PLACEHOLDER_ITEMS;
