@@ -1,18 +1,341 @@
 [
   {
-    "id": "Hans Baldung Grien - Portrait of a Man - Google Art Project.jpg",
+    "id": "Alan Bean NASA portrait (S69-38859).jpg",
     "source": "wikimedia",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hans_Baldung_Grien_-_Portrait_of_a_Man_-_Google_Art_Project.jpg",
-    "imageUrl": "data/thumbs/Hans_Baldung_Grien_-_Portrait_of_a_Man_-_Google_Art_Project.jpg",
-    "author": "Hans Baldung Grien",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Alan_Bean_NASA_portrait_(S69-38859).jpg",
+    "imageUrl": "data/thumbs/Alan_Bean_NASA_portrait__S69-38859_.jpg",
+    "author": "NASA / Johnson Space Center (NASA-JSC)",
     "license": "Public domain",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:48:52.512Z",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
     "angles": {
-      "pitch": 1,
-      "yaw": -31,
+      "pitch": -16,
+      "yaw": 4,
+      "roll": 12
+    },
+    "poseConfidence": 0.85
+  },
+  {
+    "id": "John F. Kennedy, White House photo portrait, looking up.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_photo_portrait,_looking_up.jpg",
+    "imageUrl": "data/thumbs/John_F._Kennedy__White_House_photo_portrait__looking_up.jpg",
+    "author": "White House Press Office (WHPO)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 14,
+      "yaw": 3,
       "roll": -13
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Elderly Gambian woman face portrait.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Elderly_Gambian_woman_face_portrait.jpg",
+    "imageUrl": "data/thumbs/Elderly_Gambian_woman_face_portrait.jpg",
+    "author": "Ferdinand Reus",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": -6,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait-az-small.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait-az-small.jpg",
+    "imageUrl": "data/thumbs/Portrait-az-small.jpg",
+    "author": "Georgivachev Георги Вачев",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 3,
+      "yaw": 61,
+      "roll": -27
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "\"Looking up\" - Photo by Beatrice Murch.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Looking_up%22_-_Photo_by_Beatrice_Murch.jpg",
+    "imageUrl": "data/thumbs/_Looking_up__-_Photo_by_Beatrice_Murch.jpg",
+    "author": "Beatrice Murch from Buenos Aires, Argentina",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -32,
+      "yaw": -49,
+      "roll": 24
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Robinhunicke at thatgamecompany photoshoot, August 2009.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Robinhunicke_at_thatgamecompany_photoshoot,_August_2009.jpg",
+    "imageUrl": "data/thumbs/Robinhunicke_at_thatgamecompany_photoshoot__August_2009.jpg",
+    "author": "Charlie Chu",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -17,
+      "yaw": 6,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Madonna Looking Up Towards the Right by Boston Public Library.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Madonna_Looking_Up_Towards_the_Right_by_Boston_Public_Library.jpg",
+    "imageUrl": "data/thumbs/Madonna_Looking_Up_Towards_the_Right_by_Boston_Public_Library.jpg",
+    "author": "L. Prang &amp; Co. (publisher)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 22,
+      "yaw": -33,
+      "roll": 11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Closeup of a young blonde girl face looking up.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_young_blonde_girl_face_looking_up.jpg",
+    "imageUrl": "data/thumbs/Closeup_of_a_young_blonde_girl_face_looking_up.jpg",
+    "author": "John Trainor from Roswell, GA, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 31,
+      "yaw": 10,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "JFK White House portrait looking up lighting corrected.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:JFK_White_House_portrait_looking_up_lighting_corrected.jpg",
+    "imageUrl": "data/thumbs/JFK_White_House_portrait_looking_up_lighting_corrected.jpg",
+    "author": "White House Press Office (WHPO)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 14,
+      "yaw": 3,
+      "roll": -14
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Edmund Muskie, looking up.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Edmund_Muskie,_looking_up.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Edmund_Muskie__looking_up.jpg",
+    "author": "U.S. National Archives",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 8,
+      "yaw": -10,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Head of a Girl Looking Up MET DP806603.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Head_of_a_Girl_Looking_Up_MET_DP806603.jpg",
+    "imageUrl": "data/thumbs/Head_of_a_Girl_Looking_Up_MET_DP806603.jpg",
+    "author": "Jean-Baptiste Greuze",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 14,
+      "yaw": -22,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Alfred Rethel, looking up; verso- Studies of two heads MET DP811465.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alfred_Rethel,_looking_up;_verso-_Studies_of_two_heads_MET_DP811465.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Alfred_Rethel__looking_up__verso-_Studies_of_two_heads_MET_DP811465.jpg",
+    "author": "Heinrich Mücke",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 18,
+      "yaw": -33,
+      "roll": -25
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait in sunshine at golden hour of a smiling boy wearing a yellow sweater with hood pulled up in Laos.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_in_sunshine_at_golden_hour_of_a_smiling_boy_wearing_a_yellow_sweater_with_hood_pulled_up_in_Laos.jpg",
+    "imageUrl": "data/thumbs/Portrait_in_sunshine_at_golden_hour_of_a_smiling_boy_wearing_a_yellow_sweater_with_hood_pulled_up_in_Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": -1,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of a young man, bust-length, looking up .jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_young_man,_bust-length,_looking_up_.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_a_young_man__bust-length__looking_up_.jpg",
+    "author": "Pierre-Alexandre Wille",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 4,
+      "yaw": -29,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Faran Tahir, close-up portrait, facing right (2016).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Faran_Tahir,_close-up_portrait,_facing_right_(2016).jpg",
+    "imageUrl": "data/thumbs/Faran_Tahir__close-up_portrait__facing_right__2016_.jpg",
+    "author": "D.A. Peterson for the State Department",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 54,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Mihrimah Sultan or a lady dressed up to look like her.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mihrimah_Sultan_or_a_lady_dressed_up_to_look_like_her.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Mihrimah_Sultan_or_a_lady_dressed_up_to_look_like_her.jpg",
+    "author": "Unknown author Unknown author (a follower of Sir Peter Lely )",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 3,
+      "yaw": -27,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "2022-07-03 Basketball, Männer, European Qualifiers, Deutschland - Polen 1DX 1386 by Stepro.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:2022-07-03_Basketball,_M%C3%A4nner,_European_Qualifiers,_Deutschland_-_Polen_1DX_1386_by_Stepro.jpg",
+    "imageUrl": "data/thumbs/2022-07-03_Basketball__M_nner__European_Qualifiers__Deutschland_-_Polen_1DX_1386_by_Stepro.jpg",
+    "author": "Steffen Prößdorf",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 19,
+      "yaw": -28,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Vouet - PORTRAIT OF A BEARDED MAN, LOOKING UP, Lot 244.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Vouet_-_PORTRAIT_OF_A_BEARDED_MAN,_LOOKING_UP,_Lot_244.jpg",
+    "imageUrl": "data/thumbs/Vouet_-_PORTRAIT_OF_A_BEARDED_MAN__LOOKING_UP__Lot_244.jpg",
+    "author": "Simon Vouet",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 6,
+      "yaw": 38,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of a young man, bust-length, looking up).jpeg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_young_man,_bust-length,_looking_up).jpeg",
+    "imageUrl": "data/thumbs/Portrait_of_a_young_man__bust-length__looking_up_.jpeg",
+    "author": "Pierre-Alexandre Wille",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 4,
+      "yaw": -29,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Close-up portrait of a woman looking aside, wearing a large white wide-brimmed Easter hat with black trim.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Close-up_portrait_of_a_woman_looking_aside,_wearing_a_large_white_wide-brimmed_Easter_hat_with_black_trim.jpg",
+    "imageUrl": "data/thumbs/Close-up_portrait_of_a_woman_looking_aside__wearing_a_large_white_wide-brimmed_Easter_hat_with_black_trim.jpg",
+    "author": "Allen Lubitz",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 12,
+      "yaw": -39,
+      "roll": 0
     },
     "poseConfidence": 1
   },
@@ -25,11 +348,929 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:48:52.512Z",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
     "angles": {
       "pitch": -23,
       "yaw": -9,
       "roll": 9
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait de Marceline Desbordes par Constant Joseph Desbordes.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_de_Marceline_Desbordes_par_Constant_Joseph_Desbordes.jpg",
+    "imageUrl": "data/thumbs/Portrait_de_Marceline_Desbordes_par_Constant_Joseph_Desbordes.jpg",
+    "author": "JackyM59",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": -3,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Anderson Sophie Portrait Of Young Girl.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Anderson_Sophie_Portrait_Of_Young_Girl.jpg",
+    "imageUrl": "data/thumbs/Anderson_Sophie_Portrait_Of_Young_Girl.jpg",
+    "author": "Sophie Gengembre Anderson",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 22,
+      "yaw": -34,
+      "roll": -24
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Cocacola-5cents-1900 edit1.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cocacola-5cents-1900_edit1.jpg",
+    "imageUrl": "data/thumbs/Cocacola-5cents-1900_edit1.jpg",
+    "author": "Artist not credited. derivative work (restoration): Victorrocha ( talk ) Cocacola-5cents-1900.jpg : '",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 4,
+      "roll": -5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Angélique Bègue 2.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ang%C3%A9lique_B%C3%A8gue_2.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Ang_lique_B_gue_2.jpg",
+    "author": "Annick MONNIER",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": -31,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of John Murray. Wellcome M0006748.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_John_Murray._Wellcome_M0006748.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_John_Murray._Wellcome_M0006748.jpg",
+    "author": "Henry Raeburn",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": -34,
+      "roll": 15
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait (2209648969).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_(2209648969).jpg",
+    "imageUrl": "data/thumbs/Portrait__2209648969_.jpg",
+    "author": "jehangreco from st paul en jarez, france",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 8,
+      "yaw": 36,
+      "roll": -24
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait from Wikimania 2015 event at Museo Soumaya.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_from_Wikimania_2015_event_at_Museo_Soumaya.jpg",
+    "imageUrl": "data/thumbs/Portrait_from_Wikimania_2015_event_at_Museo_Soumaya.jpg",
+    "author": "ragesoss",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 18,
+      "yaw": 14,
+      "roll": -9
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Head of a Girl Looking Up MET 49.131.2.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Head_of_a_Girl_Looking_Up_MET_49.131.2.jpg",
+    "imageUrl": "data/thumbs/Head_of_a_Girl_Looking_Up_MET_49.131.2.jpg",
+    "author": "Jean-Baptiste Greuze",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 16,
+      "yaw": -22,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Head-and-shoulders portrait of a woman, facing forward, looking up to the left) - Mishkin LCCN92522636.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Head-and-shoulders_portrait_of_a_woman,_facing_forward,_looking_up_to_the_left)_-_Mishkin_LCCN92522636.jpg",
+    "imageUrl": "data/thumbs/Head-and-shoulders_portrait_of_a_woman__facing_forward__looking_up_to_the_left__-_Mishkin_LCCN92522636.jpg",
+    "author": "Mishkin, Herman, 1871-1948, photographer",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 8,
+      "yaw": -19,
+      "roll": 15
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Staged portrait of Lisa (2).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Staged_portrait_of_Lisa_(2).jpg",
+    "imageUrl": "data/thumbs/Staged_portrait_of_Lisa__2_.jpg",
+    "author": "Stefanie De Meerleer",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 13,
+      "yaw": 40,
+      "roll": -7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Macaca fascicularis looking at the observer - front view smooth green bokeh.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Macaca_fascicularis_looking_at_the_observer_-_front_view_smooth_green_bokeh.jpg",
+    "imageUrl": "data/thumbs/Macaca_fascicularis_looking_at_the_observer_-_front_view_smooth_green_bokeh.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -33,
+      "yaw": -53,
+      "roll": 12
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Henri Reboul by Angelica Kauffmann.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Reboul_by_Angelica_Kauffmann.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Henri_Reboul_by_Angelica_Kauffmann.jpg",
+    "author": "Angelica Kauffmann",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": -13,
+      "roll": 31
+    },
+    "poseConfidence": 0.79
+  },
+  {
+    "id": "2019-08-20 19 30 25 A Calico cat looking up in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:2019-08-20_19_30_25_A_Calico_cat_looking_up_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+    "imageUrl": "data/thumbs/2019-08-20_19_30_25_A_Calico_cat_looking_up_in_the_Franklin_Farm_section_of_Oak_Hill__Fairfax_County__Virginia.jpg",
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 2,
+      "yaw": 9,
+      "roll": -26
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Ethelmary Oakland, portrait photograph.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ethelmary_Oakland,_portrait_photograph.jpg",
+    "imageUrl": "data/thumbs/Ethelmary_Oakland__portrait_photograph.jpg",
+    "author": "Moody",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 8,
+      "yaw": -25,
+      "roll": 11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "John Lennon portrait cleaned up.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Lennon_portrait_cleaned_up.jpg",
+    "imageUrl": "data/thumbs/John_Lennon_portrait_cleaned_up.jpg",
+    "author": "Jack Mitchell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -14,
+      "yaw": 3,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of a man with a beard (unknown date), by Giovanni Battista Quadrone.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_man_with_a_beard_(unknown_date),_by_Giovanni_Battista_Quadrone.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_a_man_with_a_beard__unknown_date___by_Giovanni_Battista_Quadrone.jpg",
+    "author": "Giovanni Battista Quadrone",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -4,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Pauline Auzou - Head of a boy looking up.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pauline_Auzou_-_Head_of_a_boy_looking_up.jpg",
+    "imageUrl": "data/thumbs/Pauline_Auzou_-_Head_of_a_boy_looking_up.jpg",
+    "author": "Pauline Auzou",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 11,
+      "yaw": -29,
+      "roll": -11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Robert McNamara official portrait close-up (cropped).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Robert_McNamara_official_portrait_close-up_(cropped).jpg",
+    "imageUrl": "data/thumbs/Robert_McNamara_official_portrait_close-up__cropped_.jpg",
+    "author": "DoD photo by Oscar Porter, U.S. Army.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": 0,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Dwight D. Eisenhower close-up (cropped).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower_close-up_(cropped).jpg",
+    "imageUrl": "data/thumbs/Dwight_D._Eisenhower_close-up__cropped_.jpg",
+    "author": "White House",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 2,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Indian model Karan Oberoi.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Indian_model_Karan_Oberoi.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Indian_model_Karan_Oberoi.jpg",
+    "author": "Karan Karia 99",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": 32,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "David Herold retouched.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:David_Herold_retouched.jpg",
+    "imageUrl": "data/thumbs/David_Herold_retouched.jpg",
+    "author": "Alexander Gardner",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -17,
+      "roll": 4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Gemini 6 Back-up Crew - GPN-2000-001832.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Gemini_6_Back-up_Crew_-_GPN-2000-001832.jpg",
+    "imageUrl": "data/thumbs/Gemini_6_Back-up_Crew_-_GPN-2000-001832.jpg",
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -4,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jacques - Louis David Portrait Of A Young Woman In A Turban.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jacques_-_Louis_David_Portrait_Of_A_Young_Woman_In_A_Turban.jpg",
+    "imageUrl": "data/thumbs/Jacques_-_Louis_David_Portrait_Of_A_Young_Woman_In_A_Turban.jpg",
+    "author": "Jacques-Louis David",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -4,
+      "yaw": 44,
+      "roll": -13
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Im cleaning up this place.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Im_cleaning_up_this_place.jpg",
+    "imageUrl": "data/thumbs/Im_cleaning_up_this_place.jpg",
+    "author": "Sidai316",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": 23,
+      "roll": 1
+    },
+    "poseConfidence": 0.72
+  },
+  {
+    "id": "Portrait of the artist-curator Mike Chavez-Dawson 2013-08-11 11-08.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_artist-curator_Mike_Chavez-Dawson_2013-08-11_11-08.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_the_artist-curator_Mike_Chavez-Dawson_2013-08-11_11-08.jpg",
+    "author": "User:Mcdartist74",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 19,
+      "yaw": -50,
+      "roll": 7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Nancy Bird Walton (Russell Roberts) (15669890243).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Nancy_Bird_Walton_(Russell_Roberts)_(15669890243).jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Nancy_Bird_Walton__Russell_Roberts___15669890243_.jpg",
+    "author": "National Library of Australia from Canberra, Australia",
+    "license": "No restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 3,
+      "yaw": -16,
+      "roll": -19
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jeff Berding (37064705070).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeff_Berding_(37064705070).jpg",
+    "imageUrl": "data/thumbs/Jeff_Berding__37064705070_.jpg",
+    "author": "Jamie Smed from Cincinnati, Ohio",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 14,
+      "yaw": 31,
+      "roll": -13
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jacob Jordaens - Portrait of Abraham Grapheus.jpeg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Portrait_of_Abraham_Grapheus.jpeg",
+    "imageUrl": "data/thumbs/Jacob_Jordaens_-_Portrait_of_Abraham_Grapheus.jpeg",
+    "author": "Jacob Jordaens",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 20,
+      "yaw": 27,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Louis XVIII portrait Hartwell House.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Louis_XVIII_portrait_Hartwell_House.jpg",
+    "imageUrl": "data/thumbs/Louis_XVIII_portrait_Hartwell_House.jpg",
+    "author": "Antoine-Jean Gros",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": 31,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Anonyme - Portrait d'homme (P69) - P69 - Musée Carnavalet.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Anonyme_-_Portrait_d%27homme_(P69)_-_P69_-_Mus%C3%A9e_Carnavalet.jpg",
+    "imageUrl": "data/thumbs/Anonyme_-_Portrait_d_homme__P69__-_P69_-_Mus_e_Carnavalet.jpg",
+    "author": "French School / Unidentified painter",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": -13,
+      "roll": -8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Bernaert de Rijckere - Head of a woman with eyes looking up - M.Ob.752 MNW - National Museum in Warsaw.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bernaert_de_Rijckere_-_Head_of_a_woman_with_eyes_looking_up_-_M.Ob.752_MNW_-_National_Museum_in_Warsaw.jpg",
+    "imageUrl": "data/thumbs/Bernaert_de_Rijckere_-_Head_of_a_woman_with_eyes_looking_up_-_M.Ob.752_MNW_-_National_Museum_in_Warsaw.jpg",
+    "author": "Bernaert de Rijckere",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": -25,
+      "roll": -14
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Gotipua Dancer.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Gotipua_Dancer.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Gotipua_Dancer.jpg",
+    "author": "Ramesh Lalwani",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": 5,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait de Marceline Desbordes.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_de_Marceline_Desbordes.jpg",
+    "imageUrl": "data/thumbs/Portrait_de_Marceline_Desbordes.jpg",
+    "author": "Constant-Joseph Desbordes",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": -3,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait de Marceline Desbordes (cropped).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_de_Marceline_Desbordes_(cropped).jpg",
+    "imageUrl": "data/thumbs/Portrait_de_Marceline_Desbordes__cropped_.jpg",
+    "author": "Constant-Joseph Desbordes",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": -2,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jan Lievens - Portrait of a Girl - WGA12994.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jan_Lievens_-_Portrait_of_a_Girl_-_WGA12994.jpg",
+    "imageUrl": "data/thumbs/Jan_Lievens_-_Portrait_of_a_Girl_-_WGA12994.jpg",
+    "author": "Jan Lievens",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -41,
+      "roll": 4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Thomas Wyatt Turner close-up (cropped).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Wyatt_Turner_close-up_(cropped).jpg",
+    "imageUrl": "data/thumbs/Thomas_Wyatt_Turner_close-up__cropped_.jpg",
+    "author": "Unknown photographer",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:50.529Z",
+    "angles": {
+      "pitch": 3,
+      "yaw": 15,
+      "roll": 15
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "World War II woman aircraft worker, Vega Aircraft Corporation, Burbank, California 1942.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:World_War_II_woman_aircraft_worker,_Vega_Aircraft_Corporation,_Burbank,_California_1942.jpg",
+    "imageUrl": "data/thumbs/World_War_II_woman_aircraft_worker__Vega_Aircraft_Corporation__Burbank__California_1942.jpg",
+    "author": "Bransby, David, photographer.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -39,
+      "yaw": 4,
+      "roll": 23
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Hans Baldung Grien - Portrait of a Man - Google Art Project.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hans_Baldung_Grien_-_Portrait_of_a_Man_-_Google_Art_Project.jpg",
+    "imageUrl": "data/thumbs/Hans_Baldung_Grien_-_Portrait_of_a_Man_-_Google_Art_Project.jpg",
+    "author": "Hans Baldung Grien",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": -31,
+      "roll": -13
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Cecil Beaton Photographs- Political and Military Personalities; Fawzieh, Queen of Iran CBM2401.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cecil_Beaton_Photographs-_Political_and_Military_Personalities;_Fawzieh,_Queen_of_Iran_CBM2401.jpg",
+    "imageUrl": "data/thumbs/Cecil_Beaton_Photographs-_Political_and_Military_Personalities__Fawzieh__Queen_of_Iran_CBM2401.jpg",
+    "author": "Cecil Beaton",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -14,
+      "yaw": 6,
+      "roll": -7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Maurycy Gottlieb - Portrait of a Woman 1878.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Portrait_of_a_Woman_1878.jpg",
+    "imageUrl": "data/thumbs/Maurycy_Gottlieb_-_Portrait_of_a_Woman_1878.jpg",
+    "author": "Maurycy Gottlieb",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -22,
+      "yaw": -28,
+      "roll": 11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of a woman.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_woman.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_a_woman.jpg",
+    "author": "Marcus Gheeraerts the Younger",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -41,
+      "roll": 12
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jacques Waben- portrait Grietje Jansdr.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jacques_Waben-_portrait_Grietje_Jansdr.jpg",
+    "imageUrl": "data/thumbs/Jacques_Waben-_portrait_Grietje_Jansdr.jpg",
+    "author": "Attributed to Jacques Waben",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -14,
+      "yaw": -26,
+      "roll": 4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jacopo Zucchi Portrait of a Lady.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jacopo_Zucchi_Portrait_of_a_Lady.jpg",
+    "imageUrl": "data/thumbs/Jacopo_Zucchi_Portrait_of_a_Lady.jpg",
+    "author": "Circle of Bronzino",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": 33,
+      "roll": -8
+    },
+    "poseConfidence": 0.92
+  },
+  {
+    "id": "John Lewis - Portrait of a young Lady.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Lewis_-_Portrait_of_a_young_Lady.jpg",
+    "imageUrl": "data/thumbs/John_Lewis_-_Portrait_of_a_young_Lady.jpg",
+    "author": "John Lewis",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": 31,
+      "roll": -5
+    },
+    "poseConfidence": 0.83
+  },
+  {
+    "id": "Portrait of Arthur Smithells (1860-1939), Chemist (2551928852).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Arthur_Smithells_(1860-1939),_Chemist_(2551928852).jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Arthur_Smithells__1860-1939___Chemist__2551928852_.jpg",
+    "author": "Smithsonian Institution from United States",
+    "license": "No restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -25,
+      "yaw": -38,
+      "roll": -7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Siberian woman portrait by Ángelo González.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Siberian_woman_portrait_by_%C3%81ngelo_Gonz%C3%A1lez.jpg",
+    "imageUrl": "data/thumbs/Siberian_woman_portrait_by__ngelo_Gonz_lez.jpg",
+    "author": "Free for Commercial Use",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 5,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Frans Hals - Portrait of a woman with glove in right hand (V2).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portrait_of_a_woman_with_glove_in_right_hand_(V2).jpg",
+    "imageUrl": "data/thumbs/Frans_Hals_-_Portrait_of_a_woman_with_glove_in_right_hand__V2_.jpg",
+    "author": "Frans Hals",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -14,
+      "yaw": -18,
+      "roll": 4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "HEAD OF A WOMAN LOOKING DOWN, BUST LENGTH ).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:HEAD_OF_A_WOMAN_LOOKING_DOWN,_BUST_LENGTH_).jpg",
+    "imageUrl": "data/thumbs/HEAD_OF_A_WOMAN_LOOKING_DOWN__BUST_LENGTH__.jpg",
+    "author": "Carlo Francesco Nuvolone",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": 17,
+      "roll": -9
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Lady Anne Furnese (Attributed to Enoch Seeman).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lady_Anne_Furnese_(Attributed_to_Enoch_Seeman).jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Lady_Anne_Furnese__Attributed_to_Enoch_Seeman_.jpg",
+    "author": "Attributed to Enoch Seeman",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": 19,
+      "roll": -3
+    },
+    "poseConfidence": 0.88
+  },
+  {
+    "id": "Edgar Degas, Portrait of a Woman in Gray.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Edgar_Degas,_Portrait_of_a_Woman_in_Gray.jpg",
+    "imageUrl": "data/thumbs/Edgar_Degas__Portrait_of_a_Woman_in_Gray.jpg",
+    "author": "Edgar Degas",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": 36,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Peter Paul Rubens - Portrait de femme.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Portrait_de_femme.jpg",
+    "imageUrl": "data/thumbs/Peter_Paul_Rubens_-_Portrait_de_femme.jpg",
+    "author": "Rvalette",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -18,
+      "yaw": -25,
+      "roll": 1
+    },
+    "poseConfidence": 0.96
+  },
+  {
+    "id": "Jooris van der Straeten - Portrait of Philip II of Spain.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jooris_van_der_Straeten_-_Portrait_of_Philip_II_of_Spain.jpg",
+    "imageUrl": "data/thumbs/Jooris_van_der_Straeten_-_Portrait_of_Philip_II_of_Spain.jpg",
+    "author": "Jooris van der Straeten",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 30,
+      "roll": -3
+    },
+    "poseConfidence": 0.87
+  },
+  {
+    "id": "Justus Sustermans - Portrait of Maria Maddalena of Austria.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Maria_Maddalena_of_Austria.jpg",
+    "imageUrl": "data/thumbs/Justus_Sustermans_-_Portrait_of_Maria_Maddalena_of_Austria.jpg",
+    "author": "Justus Sustermans",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -16,
+      "roll": 0
+    },
+    "poseConfidence": 0.74
+  },
+  {
+    "id": "Portrait of Alexis de Tocqueville.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alexis_de_Tocqueville.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Alexis_de_Tocqueville.jpg",
+    "author": "Théodore Chassériau",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:04:56.561Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -22,
+      "roll": 5
     },
     "poseConfidence": 1
   },
@@ -42,11 +1283,283 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:48:57.805Z",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
     "angles": {
       "pitch": 1,
       "yaw": -65,
       "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Girl with sad face.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Girl_with_sad_face.jpg",
+    "imageUrl": "data/thumbs/Girl_with_sad_face.jpg",
+    "author": "Wilfredor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": 3,
+      "yaw": -57,
+      "roll": -1
+    },
+    "poseConfidence": 0.95
+  },
+  {
+    "id": "Anthropometric photographs of face and profile of Le Clerch and Callemin.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Anthropometric_photographs_of_face_and_profile_of_Le_Clerch_and_Callemin.jpg",
+    "imageUrl": "data/thumbs/Anthropometric_photographs_of_face_and_profile_of_Le_Clerch_and_Callemin.jpg",
+    "author": "Agence Rol",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -2,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jordan Moon Profile.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jordan_Moon_Profile.jpg",
+    "imageUrl": "data/thumbs/Jordan_Moon_Profile.jpg",
+    "author": "April LeFever",
+    "license": "CC BY-SA 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -18,
+      "yaw": 38,
+      "roll": 11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Ronan Lee profile photo 2019.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ronan_Lee_profile_photo_2019.jpg",
+    "imageUrl": "data/thumbs/Ronan_Lee_profile_photo_2019.jpg",
+    "author": "Opossummagic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": 4,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Anthropometric photographs of face and profile of Soudy and Gauzy.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Anthropometric_photographs_of_face_and_profile_of_Soudy_and_Gauzy.jpg",
+    "imageUrl": "data/thumbs/Anthropometric_photographs_of_face_and_profile_of_Soudy_and_Gauzy.jpg",
+    "author": "Agence Rol",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -2,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Anthropometric photographs of face and profile of Kibaltchiche and Crozat de Fleury.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Anthropometric_photographs_of_face_and_profile_of_Kibaltchiche_and_Crozat_de_Fleury.jpg",
+    "imageUrl": "data/thumbs/Anthropometric_photographs_of_face_and_profile_of_Kibaltchiche_and_Crozat_de_Fleury.jpg",
+    "author": "Agence Rol",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": 2,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Anthropometric photographs of face and profile of Anna Dondon.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Anthropometric_photographs_of_face_and_profile_of_Anna_Dondon.jpg",
+    "imageUrl": "data/thumbs/Anthropometric_photographs_of_face_and_profile_of_Anna_Dondon.jpg",
+    "author": "Anonymous Unknown author (French police prefecture)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 1,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jack Kimble profile picture.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jack_Kimble_profile_picture.jpg",
+    "imageUrl": "data/thumbs/Jack_Kimble_profile_picture.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": 2,
+      "yaw": -5,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Iman safar nezhad portrait fiba profile.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Iman_safar_nezhad_portrait_fiba_profile.jpg",
+    "imageUrl": "data/thumbs/Iman_safar_nezhad_portrait_fiba_profile.jpg",
+    "author": "AmirThunder",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": 7,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Mary Whiton Calkins face, undated.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mary_Whiton_Calkins_face,_undated.jpg",
+    "imageUrl": "data/thumbs/Mary_Whiton_Calkins_face__undated.jpg",
+    "author": "Notman Photography, Boston",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": -2,
+      "roll": -5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Bust of Germanicus, front - Getty Museum (2021.66).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Germanicus,_front_-_Getty_Museum_(2021.66).jpg",
+    "imageUrl": "data/thumbs/Bust_of_Germanicus__front_-_Getty_Museum__2021.66_.jpg",
+    "author": "J. Paul Getty Museum",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": -25,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Zitkala-Ša (side profile).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Zitkala-%C5%A0a_(side_profile).jpg",
+    "imageUrl": "data/thumbs/Zitkala-_a__side_profile_.jpg",
+    "author": "Gertrude Käsebier",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 66,
+      "roll": -5
+    },
+    "poseConfidence": 0.89
+  },
+  {
+    "id": "Portrait Head of Nerva, three-quarter left front - Getty Museum (83.AA.43).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_Head_of_Nerva,_three-quarter_left_front_-_Getty_Museum_(83.AA.43).jpg",
+    "imageUrl": "data/thumbs/Portrait_Head_of_Nerva__three-quarter_left_front_-_Getty_Museum__83.AA.43_.jpg",
+    "author": "J. Paul Getty Museum",
+    "license": "No restrictions",
+    "licenseUrl": "http://www.getty.edu/about/opencontent.html",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": -42,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Antoine-Tayar-Profile-Photo.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Antoine-Tayar-Profile-Photo.jpg",
+    "imageUrl": "data/thumbs/Antoine-Tayar-Profile-Photo.jpg",
+    "author": "CedarsToMaple",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": -4,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Fotothek df roe-neg 0006427 012 Porträt des Studenten Hans-Joachim Kahlmeyer.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_roe-neg_0006427_012_Portr%C3%A4t_des_Studenten_Hans-Joachim_Kahlmeyer.jpg",
+    "imageUrl": "data/thumbs/Fotothek_df_roe-neg_0006427_012_Portr_t_des_Studenten_Hans-Joachim_Kahlmeyer.jpg",
+    "author": "Roger Rössing / Renate Rössing",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": 61,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Léonard Limosin - Portrait of a Gentleman - Walters 44268.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A9onard_Limosin_-_Portrait_of_a_Gentleman_-_Walters_44268.jpg",
+    "imageUrl": "data/thumbs/L_onard_Limosin_-_Portrait_of_a_Gentleman_-_Walters_44268.jpg",
+    "author": "Léonard Limousin",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:02.576Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": -34,
+      "roll": 3
     },
     "poseConfidence": 1
   },
@@ -59,13 +1572,81 @@
     "license": "Public domain",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:03.094Z",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
     "angles": {
       "pitch": 0,
       "yaw": 39,
       "roll": -1
     },
     "poseConfidence": 0.77
+  },
+  {
+    "id": "Oscar Wilde portrait by Napoleon Sarony - albumen.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_portrait_by_Napoleon_Sarony_-_albumen.jpg",
+    "imageUrl": "data/thumbs/Oscar_Wilde_portrait_by_Napoleon_Sarony_-_albumen.jpg",
+    "author": "Napoleon Sarony",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": -15,
+      "roll": 9
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Brooklyn Museum - Arab Head - William Sartain - overall.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Arab_Head_-_William_Sartain_-_overall.jpg",
+    "imageUrl": "data/thumbs/Brooklyn_Museum_-_Arab_Head_-_William_Sartain_-_overall.jpg",
+    "author": "William Sartain",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 45,
+      "roll": -5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "18th century portrait painting of man in chef uniform.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:18th_century_portrait_painting_of_man_in_chef_uniform.jpg",
+    "imageUrl": "data/thumbs/18th_century_portrait_painting_of_man_in_chef_uniform.jpg",
+    "author": "Joshua Reynolds",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 8,
+      "yaw": -15,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Maria Theresa in Black - Head Shot.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maria_Theresa_in_Black_-_Head_Shot.jpg",
+    "imageUrl": "data/thumbs/Maria_Theresa_in_Black_-_Head_Shot.jpg",
+    "author": "Unidentified painter",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 36,
+      "roll": -2
+    },
+    "poseConfidence": 1
   },
   {
     "id": "Ford Madox Brown - Portrait- Head Study of Daniel Casey (Three-quarter View) - Google Art Project.jpg",
@@ -76,11 +1657,79 @@
     "license": "Public domain",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:03.094Z",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
     "angles": {
       "pitch": -20,
       "yaw": -37,
       "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Birdy-2450.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Birdy-2450.jpg",
+    "imageUrl": "data/thumbs/Birdy-2450.jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": 23,
+      "roll": 8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of a boy, head and shoulders.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_boy,_head_and_shoulders.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_a_boy__head_and_shoulders.jpg",
+    "author": "Follower of Alonso Sánchez Coello",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -33,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Alexander Pope portrait painting.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Pope_portrait_painting.jpg",
+    "imageUrl": "data/thumbs/Alexander_Pope_portrait_painting.jpg",
+    "author": "Godfrey Kneller",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -17,
+      "yaw": 7,
+      "roll": -15
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Edward Malbone, head-and-shoulders self-portrait (cropped).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Edward_Malbone,_head-and-shoulders_self-portrait_(cropped).jpg",
+    "imageUrl": "data/thumbs/Edward_Malbone__head-and-shoulders_self-portrait__cropped_.jpg",
+    "author": "Edward Greene Malbone",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -38,
+      "roll": -1
     },
     "poseConfidence": 1
   },
@@ -93,11 +1742,487 @@
     "license": "Public domain",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:03.094Z",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
     "angles": {
       "pitch": -12,
       "yaw": -16,
       "roll": 8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "HALS, Frans - Portrait of a man, 1630.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:HALS,_Frans_-_Portrait_of_a_man,_1630.jpg",
+    "imageUrl": "data/thumbs/HALS__Frans_-_Portrait_of_a_man__1630.jpg",
+    "author": "Frans Hals",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 6,
+      "yaw": 16,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Prince Augustus Frederick, Duke of Sussex by Guy Head.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Prince_Augustus_Frederick,_Duke_of_Sussex_by_Guy_Head.jpg",
+    "imageUrl": "data/thumbs/Prince_Augustus_Frederick__Duke_of_Sussex_by_Guy_Head.jpg",
+    "author": "Guy Head",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": 32,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Gandolfi, Gaetano - Portrait of a Young Woman - 1777.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Gandolfi,_Gaetano_-_Portrait_of_a_Young_Woman_-_1777.jpg",
+    "imageUrl": "data/thumbs/Gandolfi__Gaetano_-_Portrait_of_a_Young_Woman_-_1777.jpg",
+    "author": "Gaetano Gandolfi",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 2,
+      "yaw": 11,
+      "roll": 26
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Brooklyn Museum - Head of an Old Man - Charles Frederic Ulrich - overall.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Head_of_an_Old_Man_-_Charles_Frederic_Ulrich_-_overall.jpg",
+    "imageUrl": "data/thumbs/Brooklyn_Museum_-_Head_of_an_Old_Man_-_Charles_Frederic_Ulrich_-_overall.jpg",
+    "author": "Charles Frederic Ulrich",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 39,
+      "roll": -8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Cornelis van Poelenburch - Portrait of a Young Girl as Flora - WGA18010.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cornelis_van_Poelenburch_-_Portrait_of_a_Young_Girl_as_Flora_-_WGA18010.jpg",
+    "imageUrl": "data/thumbs/Cornelis_van_Poelenburch_-_Portrait_of_a_Young_Girl_as_Flora_-_WGA18010.jpg",
+    "author": "Cornelius van Poelenburgh",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 30,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "George Catlin - Pigeons Egg Head - Smithsonian.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:George_Catlin_-_Pigeons_Egg_Head_-_Smithsonian.jpg",
+    "imageUrl": "data/thumbs/George_Catlin_-_Pigeons_Egg_Head_-_Smithsonian.jpg",
+    "author": "George Catlin",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 2,
+      "yaw": -45,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "1920 Liebermann Portrait Oscar Cassel anagoria.JPG",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1920_Liebermann_Portrait_Oscar_Cassel_anagoria.JPG",
+    "imageUrl": "data/thumbs/1920_Liebermann_Portrait_Oscar_Cassel_anagoria.JPG",
+    "author": "Max Liebermann",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": -31,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Flámsky maliar zo začiatku 17. storočia - Head of an Old Woman in a Bonnet - O 1086 - Slovak National Gallery.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fl%C3%A1msky_maliar_zo_za%C4%8Diatku_17._storo%C4%8Dia_-_Head_of_an_Old_Woman_in_a_Bonnet_-_O_1086_-_Slovak_National_Gallery.jpg",
+    "imageUrl": "data/thumbs/Fl_msky_maliar_zo_za_iatku_17._storo_ia_-_Head_of_an_Old_Woman_in_a_Bonnet_-_O_1086_-_Slovak_National_Gallery.jpg",
+    "author": "anonymous",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -25,
+      "yaw": -40,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Ebba SparreFXD.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ebba_SparreFXD.jpg",
+    "imageUrl": "data/thumbs/Ebba_SparreFXD.jpg",
+    "author": "Sébastien Bourdon",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": -31,
+      "roll": 6
+    },
+    "poseConfidence": 0.94
+  },
+  {
+    "id": "Rafael Barreto - Vestindo Lino Villaventura - 2017.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rafael_Barreto_-_Vestindo_Lino_Villaventura_-_2017.jpg",
+    "imageUrl": "data/thumbs/Rafael_Barreto_-_Vestindo_Lino_Villaventura_-_2017.jpg",
+    "author": "Rafael Barreto",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": 15,
+      "roll": -27
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Bust of Emperor Commodus, three-quarter profile - Getty Museum (92.SA.48).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Emperor_Commodus,_three-quarter_profile_-_Getty_Museum_(92.SA.48).jpg",
+    "imageUrl": "data/thumbs/Bust_of_Emperor_Commodus__three-quarter_profile_-_Getty_Museum__92.SA.48_.jpg",
+    "author": "J. Paul Getty Museum",
+    "license": "No restrictions",
+    "licenseUrl": "http://www.getty.edu/about/opencontent.html",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": 31,
+      "roll": 6
+    },
+    "poseConfidence": 0.87
+  },
+  {
+    "id": "John Jay (Gilbert Stuart portrait) (12x13 cropped).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Jay_(Gilbert_Stuart_portrait)_(12x13_cropped).jpg",
+    "imageUrl": "data/thumbs/John_Jay__Gilbert_Stuart_portrait___12x13_cropped_.jpg",
+    "author": "Gilbert Stuart",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": 38,
+      "roll": 0
+    },
+    "poseConfidence": 0.76
+  },
+  {
+    "id": "2007 LPGA Championship - Paula Creamer.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:2007_LPGA_Championship_-_Paula_Creamer.jpg",
+    "imageUrl": "data/thumbs/2007_LPGA_Championship_-_Paula_Creamer.jpg",
+    "author": "Keith Allison",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -43,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "John Mix Stanley - 'Hawaiian Girl with Dog', oil on canvas, 1849, Bernice P. Bishop Museum.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Mix_Stanley_-_%27Hawaiian_Girl_with_Dog%27,_oil_on_canvas,_1849,_Bernice_P._Bishop_Museum.jpg",
+    "imageUrl": "data/thumbs/John_Mix_Stanley_-__Hawaiian_Girl_with_Dog___oil_on_canvas__1849__Bernice_P._Bishop_Museum.jpg",
+    "author": "John Mix Stanley",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 0,
+      "yaw": 17,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Klimt - Frauenkopf im Dreiviertelprofil.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Klimt_-_Frauenkopf_im_Dreiviertelprofil.jpg",
+    "imageUrl": "data/thumbs/Klimt_-_Frauenkopf_im_Dreiviertelprofil.jpg",
+    "author": "Gustav Klimt (1862–1918)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": 59,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Blanche Sweet by unknown photographer, 1915.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Blanche_Sweet_by_unknown_photographer,_1915.jpg",
+    "imageUrl": "data/thumbs/Blanche_Sweet_by_unknown_photographer__1915.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": -11,
+      "roll": 11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Princess Sophia portrait.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Princess_Sophia_portrait.jpg",
+    "imageUrl": "data/thumbs/Princess_Sophia_portrait.jpg",
+    "author": "Richard Cosway",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 21,
+      "roll": 9
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Andrea Verrocchio - Head of a Woman, British Museum.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Andrea_Verrocchio_-_Head_of_a_Woman,_British_Museum.jpg",
+    "imageUrl": "data/thumbs/Andrea_Verrocchio_-_Head_of_a_Woman__British_Museum.jpg",
+    "author": "Andrea del Verrocchio",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 17,
+      "roll": -37
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Thomas Gainsborough 019.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_019.jpg",
+    "imageUrl": "data/thumbs/Thomas_Gainsborough_019.jpg",
+    "author": "Thomas Gainsborough",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": -28,
+      "roll": 8
+    },
+    "poseConfidence": 0.84
+  },
+  {
+    "id": "Dorothy Quincy Hancock.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dorothy_Quincy_Hancock.jpg",
+    "imageUrl": "data/thumbs/Dorothy_Quincy_Hancock.jpg",
+    "author": "John Singleton Copley",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -14,
+      "yaw": -41,
+      "roll": -3
+    },
+    "poseConfidence": 0.71
+  },
+  {
+    "id": "Isabel de Valois2..jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Isabel_de_Valois2..jpg",
+    "imageUrl": "data/thumbs/Isabel_de_Valois2..jpg",
+    "author": "Juan Pantoja de la Cruz / After Sofonisba Anguissola",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -30,
+      "roll": 2
+    },
+    "poseConfidence": 0.89
+  },
+  {
+    "id": "Eudocia Ivanovna Galitzine as Flora 1799.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Eudocia_Ivanovna_Galitzine_as_Flora_1799.jpg",
+    "imageUrl": "data/thumbs/Eudocia_Ivanovna_Galitzine_as_Flora_1799.jpg",
+    "author": "Élisabeth Louise Vigée Le Brun",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 18,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Christoph Friedrich Dörr (1782–1841) Bildnis einer Unbekannten.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Christoph_Friedrich_D%C3%B6rr_(1782%E2%80%931841)_Bildnis_einer_Unbekannten.jpg",
+    "imageUrl": "data/thumbs/Christoph_Friedrich_D_rr__1782_1841__Bildnis_einer_Unbekannten.jpg",
+    "author": "Christoph Friedrich Doerr",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -20,
+      "roll": 0
+    },
+    "poseConfidence": 0.82
+  },
+  {
+    "id": "Francis Cotes - Portrait of the Countess of Craven.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Francis_Cotes_-_Portrait_of_the_Countess_of_Craven.jpg",
+    "imageUrl": "data/thumbs/Francis_Cotes_-_Portrait_of_the_Countess_of_Craven.jpg",
+    "author": "Internet Archive Book Images",
+    "license": "No restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": -10,
+      "roll": -10
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Ann-catley-courtesy-of-ebay.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ann-catley-courtesy-of-ebay.jpg",
+    "imageUrl": "data/thumbs/Ann-catley-courtesy-of-ebay.jpg",
+    "author": "Attributed to Joshua Reynolds",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 19,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "La Malibran en Desdémone - François Bouchot.JPG",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:La_Malibran_en_Desd%C3%A9mone_-_Fran%C3%A7ois_Bouchot.JPG",
+    "imageUrl": "data/thumbs/La_Malibran_en_Desd_mone_-_Fran_ois_Bouchot.JPG",
+    "author": "François Bouchot",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -20,
+      "yaw": 23,
+      "roll": -27
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "A lady wearing her hair in ringlets by Sir Peter Lely.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_lady_wearing_her_hair_in_ringlets_by_Sir_Peter_Lely.jpg",
+    "imageUrl": "data/thumbs/A_lady_wearing_her_hair_in_ringlets_by_Sir_Peter_Lely.jpg",
+    "author": "Peter Lely",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": 3,
+      "yaw": -44,
+      "roll": -7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Harlamov 30.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Harlamov_30.jpg",
+    "imageUrl": "data/thumbs/Harlamov_30.jpg",
+    "author": "Alexei Harlamov",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:09.270Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": -45,
+      "roll": 4
     },
     "poseConfidence": 1
   },
@@ -110,7 +2235,7 @@
     "license": "Public domain",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:08.383Z",
+    "fetchedAt": "2026-11-28T04:05:15.754Z",
     "angles": {
       "pitch": -11,
       "yaw": -21,
@@ -127,11 +2252,28 @@
     "license": "Public domain",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:08.383Z",
+    "fetchedAt": "2026-11-28T04:05:15.754Z",
     "angles": {
       "pitch": -8,
       "yaw": -25,
       "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Richard Caton Woodville self-portrait.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville_self-portrait.jpg",
+    "imageUrl": "data/thumbs/Richard_Caton_Woodville_self-portrait.jpg",
+    "author": "Richard Caton Woodville, Sr.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:15.754Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": 28,
+      "roll": -10
     },
     "poseConfidence": 1
   },
@@ -144,11 +2286,113 @@
     "license": "Public domain",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:08.383Z",
+    "fetchedAt": "2026-11-28T04:05:15.754Z",
     "angles": {
       "pitch": 0,
       "yaw": 27,
       "roll": -11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Beautiful gems from American writers and the lives and portraits of our favorite authors (1901) (14746855401).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_gems_from_American_writers_and_the_lives_and_portraits_of_our_favorite_authors_(1901)_(14746855401).jpg",
+    "imageUrl": "data/thumbs/Beautiful_gems_from_American_writers_and_the_lives_and_portraits_of_our_favorite_authors__1901___14746855401_.jpg",
+    "author": "Birdsall, William Wilfred, 1854-1909, [from old catalog] ed; Jones, Rufus Matthew, 1863- [from old catalog] joint ed",
+    "license": "No restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:15.754Z",
+    "angles": {
+      "pitch": 7,
+      "yaw": -2,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Poems of emotional love, and other poems (1907) (14801169873).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Poems_of_emotional_love,_and_other_poems_(1907)_(14801169873).jpg",
+    "imageUrl": "data/thumbs/Poems_of_emotional_love__and_other_poems__1907___14801169873_.jpg",
+    "author": "Internet Archive Book Images",
+    "license": "No restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:05:15.754Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": -4,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Duveneck Head Study 1.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Duveneck_Head_Study_1.jpg",
+    "imageUrl": "data/thumbs/Duveneck_Head_Study_1.jpg",
+    "author": "Frank Duveneck",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -37,
+      "roll": 7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Dirck Jacobsz - Jacob Cornelisz. van Oostsanen Painting a Portrait of His Wife - Google Art Project.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dirck_Jacobsz_-_Jacob_Cornelisz._van_Oostsanen_Painting_a_Portrait_of_His_Wife_-_Google_Art_Project.jpg",
+    "imageUrl": "data/thumbs/Dirck_Jacobsz_-_Jacob_Cornelisz._van_Oostsanen_Painting_a_Portrait_of_His_Wife_-_Google_Art_Project.jpg",
+    "author": "Dirck Jacobsz",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": -43,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Dante Gabriel Rossetti - Study for \"Dante's Dream\" - Head of Alexa Wilding.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Study_for_%22Dante%27s_Dream%22_-_Head_of_Alexa_Wilding.jpg",
+    "imageUrl": "data/thumbs/Dante_Gabriel_Rossetti_-_Study_for__Dante_s_Dream__-_Head_of_Alexa_Wilding.jpg",
+    "author": "Dante Gabriel Rossetti",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 59,
+      "roll": -27
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Dante Gabriel Rossetti - Study for \"Dante's Dream\" - Head of Marie Spartali.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Study_for_%22Dante%27s_Dream%22_-_Head_of_Marie_Spartali.jpg",
+    "imageUrl": "data/thumbs/Dante_Gabriel_Rossetti_-_Study_for__Dante_s_Dream__-_Head_of_Marie_Spartali.jpg",
+    "author": "Dante Gabriel Rossetti",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": -8,
+      "roll": -24
     },
     "poseConfidence": 1
   },
@@ -161,13 +2405,47 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:20.550Z",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
     "angles": {
       "pitch": 5,
       "yaw": 44,
       "roll": 9
     },
     "poseConfidence": 0.98
+  },
+  {
+    "id": "Jacopo Tintoretto (1519-94) - Head of a Man (Portrait Study) - RCIN 402994 - Royal Collection.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jacopo_Tintoretto_(1519-94)_-_Head_of_a_Man_(Portrait_Study)_-_RCIN_402994_-_Royal_Collection.jpg",
+    "imageUrl": "data/thumbs/Jacopo_Tintoretto__1519-94__-_Head_of_a_Man__Portrait_Study__-_RCIN_402994_-_Royal_Collection.jpg",
+    "author": "Jacopo Tintoretto",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": 5,
+      "roll": -10
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Jan Ciągliński - Study of the head for the painting “Symbolic dance” - MP 1805 MNW - National Museum in Warsaw.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jan_Ci%C4%85gli%C5%84ski_-_Study_of_the_head_for_the_painting_%E2%80%9CSymbolic_dance%E2%80%9D_-_MP_1805_MNW_-_National_Museum_in_Warsaw.jpg",
+    "imageUrl": "data/thumbs/Jan_Ci_gli_ski_-_Study_of_the_head_for_the_painting__Symbolic_dance__-_MP_1805_MNW_-_National_Museum_in_Warsaw.jpg",
+    "author": "Jan Ciągliński",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -6,
+      "roll": 9
+    },
+    "poseConfidence": 1
   },
   {
     "id": "Portrait of a Woman; (reverse, now covered by relining canvas) Study of a Child's Head MET DP162141FXD.jpg",
@@ -178,13 +2456,319 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:20.550Z",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
     "angles": {
       "pitch": 3,
       "yaw": 43,
       "roll": 10
     },
     "poseConfidence": 0.97
+  },
+  {
+    "id": "Male head study).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Male_head_study).jpg",
+    "imageUrl": "data/thumbs/Male_head_study_.jpg",
+    "author": "Francesco Solimena",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 18,
+      "roll": -11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Mednyánszky, László - Study of a Head (Nyuli).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Medny%C3%A1nszky,_L%C3%A1szl%C3%B3_-_Study_of_a_Head_(Nyuli).jpg",
+    "imageUrl": "data/thumbs/Medny_nszky__L_szl__-_Study_of_a_Head__Nyuli_.jpg",
+    "author": "László Mednyánszky",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -4,
+      "yaw": 10,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Frans Floris - Study of the head of a woman.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frans_Floris_-_Study_of_the_head_of_a_woman.jpg",
+    "imageUrl": "data/thumbs/Frans_Floris_-_Study_of_the_head_of_a_woman.jpg",
+    "author": "Frans Floris (I)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -32,
+      "yaw": -50,
+      "roll": 22
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Lorenz Frølich, Head Study of a Fisherman from Capri, ca 1849, 2014.205, MET.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lorenz_Fr%C3%B8lich,_Head_Study_of_a_Fisherman_from_Capri,_ca_1849,_2014.205,_MET.jpg",
+    "imageUrl": "data/thumbs/Lorenz_Fr_lich__Head_Study_of_a_Fisherman_from_Capri__ca_1849__2014.205__MET.jpg",
+    "author": "Lorenz Frølich",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 4,
+      "yaw": -46,
+      "roll": -11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Study of Two Heads MET DP104990.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Study_of_Two_Heads_MET_DP104990.jpg",
+    "imageUrl": "data/thumbs/Study_of_Two_Heads_MET_DP104990.jpg",
+    "author": "Peter Paul Rubens",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 7,
+      "yaw": -36,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Ladislav Mednyánszky - Head Study of an Old Man - O 617 - Slovak National Gallery.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ladislav_Medny%C3%A1nszky_-_Head_Study_of_an_Old_Man_-_O_617_-_Slovak_National_Gallery.jpg",
+    "imageUrl": "data/thumbs/Ladislav_Medny_nszky_-_Head_Study_of_an_Old_Man_-_O_617_-_Slovak_National_Gallery.jpg",
+    "author": "László Mednyánszky",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": 27,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Ladislav Mednyánszky - Fragment of a Head Study of a Gypsy - O 5012 - Slovak National Gallery.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ladislav_Medny%C3%A1nszky_-_Fragment_of_a_Head_Study_of_a_Gypsy_-_O_5012_-_Slovak_National_Gallery.jpg",
+    "imageUrl": "data/thumbs/Ladislav_Medny_nszky_-_Fragment_of_a_Head_Study_of_a_Gypsy_-_O_5012_-_Slovak_National_Gallery.jpg",
+    "author": "László Mednyánszky",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 0,
+      "yaw": -10,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Lambert Sustris - Head Study of a Young Man - O 5116 - Slovak National Gallery.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lambert_Sustris_-_Head_Study_of_a_Young_Man_-_O_5116_-_Slovak_National_Gallery.jpg",
+    "imageUrl": "data/thumbs/Lambert_Sustris_-_Head_Study_of_a_Young_Man_-_O_5116_-_Slovak_National_Gallery.jpg",
+    "author": "Lambert Sustris",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": -27,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Head study of Dorothy Dene (The Golden Stairs).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Head_study_of_Dorothy_Dene_(The_Golden_Stairs).jpg",
+    "imageUrl": "data/thumbs/Head_study_of_Dorothy_Dene__The_Golden_Stairs_.jpg",
+    "author": "George Frederic Watts, O. M., R. A. 1817-1904",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -29,
+      "yaw": 41,
+      "roll": 4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Frank Duveneck - Study Head, Man with Hat - 20-1921 - Saint Louis Art Museum.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frank_Duveneck_-_Study_Head,_Man_with_Hat_-_20-1921_-_Saint_Louis_Art_Museum.jpg",
+    "imageUrl": "data/thumbs/Frank_Duveneck_-_Study_Head__Man_with_Hat_-_20-1921_-_Saint_Louis_Art_Museum.jpg",
+    "author": "Frank Duveneck",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 4,
+      "yaw": 19,
+      "roll": 4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Frans pourbus ii a head study of queen henriette-maria of france100202).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frans_pourbus_ii_a_head_study_of_queen_henriette-maria_of_france100202).jpg",
+    "imageUrl": "data/thumbs/Frans_pourbus_ii_a_head_study_of_queen_henriette-maria_of_france100202_.jpg",
+    "author": "Frans Pourbus the Younger",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -20,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Van Dyck - Study Head of a Young Woman - with frame.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Van_Dyck_-_Study_Head_of_a_Young_Woman_-_with_frame.jpg",
+    "imageUrl": "data/thumbs/Van_Dyck_-_Study_Head_of_a_Young_Woman_-_with_frame.jpg",
+    "author": "Anthony van Dyck",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 15,
+      "yaw": 28,
+      "roll": 26
+    },
+    "poseConfidence": 0.62
+  },
+  {
+    "id": "Jan boeckhorst head study of a young woman with a pearl earring050326).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jan_boeckhorst_head_study_of_a_young_woman_with_a_pearl_earring050326).jpg",
+    "imageUrl": "data/thumbs/Jan_boeckhorst_head_study_of_a_young_woman_with_a_pearl_earring050326_.jpg",
+    "author": "Jan Boeckhorst",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -28,
+      "yaw": -54,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Almeida Júnior - Study of Caipira’s Head - Google Art Project.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Study_of_Caipira%E2%80%99s_Head_-_Google_Art_Project.jpg",
+    "imageUrl": "data/thumbs/Almeida_J_nior_-_Study_of_Caipira_s_Head_-_Google_Art_Project.jpg",
+    "author": "José Ferraz de Almeida Júnior",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -7,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Carolus-Duran A study of a head.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Carolus-Duran_A_study_of_a_head.jpg",
+    "imageUrl": "data/thumbs/Carolus-Duran_A_study_of_a_head.jpg",
+    "author": "Carolus-Duran",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 0,
+      "yaw": 2,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Study of Akbar's head.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Study_of_Akbar%27s_head.jpg",
+    "imageUrl": "data/thumbs/Study_of_Akbar_s_head.jpg",
+    "author": "Govardhan",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": -28,
+      "yaw": -51,
+      "roll": 6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "John Ottis Adams - Study Head (Old Woman) - 71.218.2 - Indianapolis Museum of Art.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Ottis_Adams_-_Study_Head_(Old_Woman)_-_71.218.2_-_Indianapolis_Museum_of_Art.jpg",
+    "imageUrl": "data/thumbs/John_Ottis_Adams_-_Study_Head__Old_Woman__-_71.218.2_-_Indianapolis_Museum_of_Art.jpg",
+    "author": "J. Ottis Adams",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 12,
+      "yaw": -38,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Rubens circle - Head of an old man (study after magi Caspar in Prado adoration) 809l13037-76vql-1.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rubens_circle_-_Head_of_an_old_man_(study_after_magi_Caspar_in_Prado_adoration)_809l13037-76vql-1.jpg",
+    "imageUrl": "data/thumbs/Rubens_circle_-_Head_of_an_old_man__study_after_magi_Caspar_in_Prado_adoration__809l13037-76vql-1.jpg",
+    "author": "Circle of Peter Paul Rubens",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:16:43.123Z",
+    "angles": {
+      "pitch": 7,
+      "yaw": -12,
+      "roll": 2
+    },
+    "poseConfidence": 1
   },
   {
     "id": "s64-31845",
@@ -195,7 +2779,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
     "angles": {
       "pitch": -10,
       "yaw": -7,
@@ -212,7 +2796,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
     "angles": {
       "pitch": 2,
       "yaw": -1,
@@ -229,7 +2813,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
     "angles": {
       "pitch": -12,
       "yaw": 5,
@@ -246,7 +2830,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
     "angles": {
       "pitch": -12,
       "yaw": 5,
@@ -263,7 +2847,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
     "angles": {
       "pitch": -13,
       "yaw": 4,
@@ -280,11 +2864,1439 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
     "angles": {
       "pitch": -13,
       "yaw": 27,
       "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S70-34268",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S70-34268",
+    "imageUrl": "data/thumbs/S70-34268.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -4,
+      "yaw": 2,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S70-34267",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S70-34267",
+    "imageUrl": "data/thumbs/S70-34267.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 7,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S66-35219",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S66-35219",
+    "imageUrl": "data/thumbs/S66-35219.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -5,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s66-15621",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s66-15621",
+    "imageUrl": "data/thumbs/s66-15621.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": -4,
+      "roll": 6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-34031",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-34031",
+    "imageUrl": "data/thumbs/S90-34031.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": 5,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s64-31852",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s64-31852",
+    "imageUrl": "data/thumbs/s64-31852.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 3,
+      "roll": -5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S93-48446",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S93-48446",
+    "imageUrl": "data/thumbs/S93-48446.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": -4,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s94-25739",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s94-25739",
+    "imageUrl": "data/thumbs/s94-25739.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": 11,
+      "roll": 4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S71-51263",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S71-51263",
+    "imageUrl": "data/thumbs/S71-51263.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": -3,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S71-52264",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S71-52264",
+    "imageUrl": "data/thumbs/S71-52264.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 17,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s71-51282",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s71-51282",
+    "imageUrl": "data/thumbs/s71-51282.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 6,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s85-41894",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s85-41894",
+    "imageUrl": "data/thumbs/s85-41894.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -2,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S86-38100",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S86-38100",
+    "imageUrl": "data/thumbs/S86-38100.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": -3,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-45098",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-45098",
+    "imageUrl": "data/thumbs/S90-45098.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": -3,
+      "roll": -5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-42896",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-42896",
+    "imageUrl": "data/thumbs/S92-42896.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -8,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-45896",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-45896",
+    "imageUrl": "data/thumbs/S92-45896.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": -2,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S86-29527",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S86-29527",
+    "imageUrl": "data/thumbs/S86-29527.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": 0,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s71-52275",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s71-52275",
+    "imageUrl": "data/thumbs/s71-52275.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": 15,
+      "roll": -5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-42897",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-42897",
+    "imageUrl": "data/thumbs/S92-42897.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 3,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s94-26084",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s94-26084",
+    "imageUrl": "data/thumbs/s94-26084.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 2,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S71-51307",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S71-51307",
+    "imageUrl": "data/thumbs/S71-51307.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -5,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S85-41885",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S85-41885",
+    "imageUrl": "data/thumbs/S85-41885.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -3,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S93-42398",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S93-42398",
+    "imageUrl": "data/thumbs/S93-42398.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": 1,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s89-51923",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s89-51923",
+    "imageUrl": "data/thumbs/s89-51923.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": -3,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S81-29033",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S81-29033",
+    "imageUrl": "data/thumbs/S81-29033.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": -6,
+      "roll": -8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-26968",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-26968",
+    "imageUrl": "data/thumbs/S90-26968.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 7,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s71-51299",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s71-51299",
+    "imageUrl": "data/thumbs/s71-51299.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": -4,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S94-28019",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S94-28019",
+    "imageUrl": "data/thumbs/S94-28019.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -4,
+      "roll": -5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S84-44219",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S84-44219",
+    "imageUrl": "data/thumbs/S84-44219.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 4,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s85-36058",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s85-36058",
+    "imageUrl": "data/thumbs/s85-36058.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -4,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-34899",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-34899",
+    "imageUrl": "data/thumbs/S90-34899.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -14,
+      "yaw": 2,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S84-41700",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S84-41700",
+    "imageUrl": "data/thumbs/S84-41700.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": 4,
+      "yaw": 7,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S94-38174",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S94-38174",
+    "imageUrl": "data/thumbs/S94-38174.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -18,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-48766",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-48766",
+    "imageUrl": "data/thumbs/S92-48766.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -10,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-36739",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-36739",
+    "imageUrl": "data/thumbs/S92-36739.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 5,
+      "roll": -8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s90-45390",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s90-45390",
+    "imageUrl": "data/thumbs/s90-45390.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -18,
+      "yaw": -27,
+      "roll": 7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S86-37233",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S86-37233",
+    "imageUrl": "data/thumbs/S86-37233.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": -2,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-44930",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-44930",
+    "imageUrl": "data/thumbs/S92-44930.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -2,
+      "roll": -12
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s92-44926",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s92-44926",
+    "imageUrl": "data/thumbs/s92-44926.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": 1,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s84-37982",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s84-37982",
+    "imageUrl": "data/thumbs/s84-37982.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": 4,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S91-35916",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S91-35916",
+    "imageUrl": "data/thumbs/S91-35916.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -19,
+      "yaw": -4,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s81-29032",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s81-29032",
+    "imageUrl": "data/thumbs/s81-29032.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": -3,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S84-42271",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S84-42271",
+    "imageUrl": "data/thumbs/S84-42271.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 10,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S96-13321",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S96-13321",
+    "imageUrl": "data/thumbs/S96-13321.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": -5,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S71-52262",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S71-52262",
+    "imageUrl": "data/thumbs/S71-52262.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 6,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S91-48165",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S91-48165",
+    "imageUrl": "data/thumbs/S91-48165.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": 9,
+      "roll": -9
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s90-45388",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s90-45388",
+    "imageUrl": "data/thumbs/s90-45388.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": 0,
+      "roll": -5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s90-42988",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s90-42988",
+    "imageUrl": "data/thumbs/s90-42988.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -11,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S93-40688",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S93-40688",
+    "imageUrl": "data/thumbs/S93-40688.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": 14,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s91-49490",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s91-49490",
+    "imageUrl": "data/thumbs/s91-49490.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -14,
+      "yaw": 3,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S89-29425",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S89-29425",
+    "imageUrl": "data/thumbs/S89-29425.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": 6,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S89-29371",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S89-29371",
+    "imageUrl": "data/thumbs/S89-29371.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": 7,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s64-32110",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s64-32110",
+    "imageUrl": "data/thumbs/s64-32110.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -4,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e068207_alt",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e068207_alt",
+    "imageUrl": "data/thumbs/jsc2025e068207_alt.jpg",
+    "author": "Josh Valcarcel - NASA - JSC",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": -3,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s87-45889",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s87-45889",
+    "imageUrl": "data/thumbs/s87-45889.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -5,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S85-41896",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S85-41896",
+    "imageUrl": "data/thumbs/S85-41896.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -1,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s87-45885",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s87-45885",
+    "imageUrl": "data/thumbs/s87-45885.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": 4,
+      "roll": -7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s87-45895",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s87-45895",
+    "imageUrl": "data/thumbs/s87-45895.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 2,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s87-45896",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s87-45896",
+    "imageUrl": "data/thumbs/s87-45896.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": 5,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s87-45897",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s87-45897",
+    "imageUrl": "data/thumbs/s87-45897.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -2,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-47653",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-47653",
+    "imageUrl": "data/thumbs/S92-47653.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": -3,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S87-45890",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S87-45890",
+    "imageUrl": "data/thumbs/S87-45890.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -17,
+      "yaw": -2,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S81-25294",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S81-25294",
+    "imageUrl": "data/thumbs/S81-25294.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -17,
+      "yaw": 1,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S87-45884",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S87-45884",
+    "imageUrl": "data/thumbs/S87-45884.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": -6,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-45000",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-45000",
+    "imageUrl": "data/thumbs/S92-45000.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 1,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s87-45891",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s87-45891",
+    "imageUrl": "data/thumbs/s87-45891.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": -7,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S87-45887",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S87-45887",
+    "imageUrl": "data/thumbs/S87-45887.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -8,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S92-45227",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S92-45227",
+    "imageUrl": "data/thumbs/S92-45227.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -14,
+      "yaw": 1,
+      "roll": -11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S64-32343",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S64-32343",
+    "imageUrl": "data/thumbs/S64-32343.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -6,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S64-31447",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S64-31447",
+    "imageUrl": "data/thumbs/S64-31447.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -1,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-41751",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-41751",
+    "imageUrl": "data/thumbs/S90-41751.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": 4,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s92-44931",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s92-44931",
+    "imageUrl": "data/thumbs/s92-44931.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 4,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S89-25242",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S89-25242",
+    "imageUrl": "data/thumbs/S89-25242.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 4,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S89-25243",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S89-25243",
+    "imageUrl": "data/thumbs/S89-25243.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 0,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-32808",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-32808",
+    "imageUrl": "data/thumbs/S90-32808.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -4,
+      "yaw": 0,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-38883",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-38883",
+    "imageUrl": "data/thumbs/S90-38883.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 5,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S89-29594",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S89-29594",
+    "imageUrl": "data/thumbs/S89-29594.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 4,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-52749",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-52749",
+    "imageUrl": "data/thumbs/S90-52749.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": 0,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2024e077054_alt",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2024e077054_alt",
+    "imageUrl": "data/thumbs/jsc2024e077054_alt.jpg",
+    "author": "James Blair - NASA - JSC",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": 0,
+      "yaw": 37,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e081360_alt",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e081360_alt",
+    "imageUrl": "data/thumbs/jsc2025e081360_alt.jpg",
+    "author": "Imagery Group",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": -10,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e078605_alt",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e078605_alt",
+    "imageUrl": "data/thumbs/jsc2025e078605_alt.jpg",
+    "author": "Josh Valcarcel - NASA - JSC",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -7,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S89-45737",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S89-45737",
+    "imageUrl": "data/thumbs/S89-45737.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": 6,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s66-15620",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s66-15620",
+    "imageUrl": "data/thumbs/s66-15620.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -3,
+      "roll": 7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S70-45210",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S70-45210",
+    "imageUrl": "data/thumbs/S70-45210.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:21.152Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": -22,
+      "roll": -8
     },
     "poseConfidence": 1
   },
@@ -297,7 +4309,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:31.374Z",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
     "angles": {
       "pitch": -13,
       "yaw": -28,
@@ -314,11 +4326,402 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:31.374Z",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
     "angles": {
       "pitch": -12,
       "yaw": 8,
       "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "sts064-24-029",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/sts064-24-029",
+    "imageUrl": "data/thumbs/sts064-24-029.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": 40,
+      "roll": -34
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "sts078-397-030",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/sts078-397-030",
+    "imageUrl": "data/thumbs/sts078-397-030.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -16,
+      "yaw": -12,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "61c-14-008",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/61c-14-008",
+    "imageUrl": "data/thumbs/61c-14-008.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": 5,
+      "yaw": -18,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "61a-117-0019",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/61a-117-0019",
+    "imageUrl": "data/thumbs/61a-117-0019.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": 2,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S95-16675",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S95-16675",
+    "imageUrl": "data/thumbs/S95-16675.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 0,
+      "roll": 8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s38-28-016",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s38-28-016",
+    "imageUrl": "data/thumbs/s38-28-016.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -1,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "josh-cassada-portrait_52232657797_o",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/josh-cassada-portrait_52232657797_o",
+    "imageUrl": "data/thumbs/josh-cassada-portrait_52232657797_o.jpg",
+    "author": "NASA/Josh Valcarcel",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": 12,
+      "yaw": -40,
+      "roll": -11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2023e052795",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2023e052795",
+    "imageUrl": "data/thumbs/jsc2023e052795.jpg",
+    "author": "ANDREY_SHELEPIN",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": -6,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "sts062-17-025",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/sts062-17-025",
+    "imageUrl": "data/thumbs/sts062-17-025.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": 2,
+      "yaw": 2,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "sts062-16-004",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/sts062-16-004",
+    "imageUrl": "data/thumbs/sts062-16-004.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": -3,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s34-06-019",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s34-06-019",
+    "imageUrl": "data/thumbs/s34-06-019.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -22,
+      "yaw": 34,
+      "roll": -30
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "sts057-94-017",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/sts057-94-017",
+    "imageUrl": "data/thumbs/sts057-94-017.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -16,
+      "roll": 19
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S94-34942",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S94-34942",
+    "imageUrl": "data/thumbs/S94-34942.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 7,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "KSC-2012-6360",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/KSC-2012-6360",
+    "imageUrl": "data/thumbs/KSC-2012-6360.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -6,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "KSC-2012-6361",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/KSC-2012-6361",
+    "imageUrl": "data/thumbs/KSC-2012-6361.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": -10,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2024e066732",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2024e066732",
+    "imageUrl": "data/thumbs/jsc2024e066732.jpg",
+    "author": "NASA/PHOTO        BILL STAFFORD",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": 0,
+      "yaw": -12,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2024e066731_alt",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2024e066731_alt",
+    "imageUrl": "data/thumbs/jsc2024e066731_alt.jpg",
+    "author": "NASA/PHOTO        BILL STAFFORD",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -4,
+      "yaw": -11,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "sts059-44-004",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/sts059-44-004",
+    "imageUrl": "data/thumbs/sts059-44-004.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": -11,
+      "roll": 7
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "KSC-20200814-PH-SPX01_0003",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/KSC-20200814-PH-SPX01_0003",
+    "imageUrl": "data/thumbs/KSC-20200814-PH-SPX01_0003.jpg",
+    "author": "SpaceX",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": -2,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "KSC-20200814-PH-SPX01_0004",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/KSC-20200814-PH-SPX01_0004",
+    "imageUrl": "data/thumbs/KSC-20200814-PH-SPX01_0004.jpg",
+    "author": "SpaceX",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -3,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "KSC-20200814-PH-SPX01_0005",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/KSC-20200814-PH-SPX01_0005",
+    "imageUrl": "data/thumbs/KSC-20200814-PH-SPX01_0005.jpg",
+    "author": "SpaceX",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": -1,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "iss013-s-002",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/iss013-s-002",
+    "imageUrl": "data/thumbs/iss013-s-002.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": 4,
+      "yaw": 2,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "iss012-s-002",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/iss012-s-002",
+    "imageUrl": "data/thumbs/iss012-s-002.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:27.186Z",
+    "angles": {
+      "pitch": -15,
+      "yaw": -17,
+      "roll": -4
     },
     "poseConfidence": 1
   },
@@ -331,7 +4734,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
     "angles": {
       "pitch": -7,
       "yaw": 9,
@@ -348,7 +4751,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
     "angles": {
       "pitch": -17,
       "yaw": 9,
@@ -365,7 +4768,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
     "angles": {
       "pitch": -3,
       "yaw": 27,
@@ -382,7 +4785,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
     "angles": {
       "pitch": -4,
       "yaw": -3,
@@ -399,7 +4802,7 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
     "angles": {
       "pitch": -7,
       "yaw": -7,
@@ -416,11 +4819,674 @@
     "license": "Public Domain (NASA)",
     "licenseUrl": "",
     "category": "heads",
-    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
     "angles": {
       "pitch": -6,
       "yaw": 9,
       "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e033523",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e033523",
+    "imageUrl": "data/thumbs/jsc2025e033523.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -4,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e033525",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e033525",
+    "imageUrl": "data/thumbs/jsc2025e033525.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": 3,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2026e039165",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2026e039165",
+    "imageUrl": "data/thumbs/jsc2026e039165.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": -8,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e074501",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e074501",
+    "imageUrl": "data/thumbs/jsc2025e074501.jpg",
+    "author": "GCTC",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -4,
+      "yaw": -7,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s94-39762",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s94-39762",
+    "imageUrl": "data/thumbs/s94-39762.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": 6,
+      "roll": -6
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s93-43840",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s93-43840",
+    "imageUrl": "data/thumbs/s93-43840.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -13,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2014e042043",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2014e042043",
+    "imageUrl": "data/thumbs/jsc2014e042043.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 0,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2014e042047",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2014e042047",
+    "imageUrl": "data/thumbs/jsc2014e042047.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": 2,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2008e117651",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2008e117651",
+    "imageUrl": "data/thumbs/jsc2008e117651.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": -9,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S85-37677",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S85-37677",
+    "imageUrl": "data/thumbs/S85-37677.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 13,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2017e137827_alt",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2017e137827_alt",
+    "imageUrl": "data/thumbs/jsc2017e137827_alt.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": 0,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S81-33238",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S81-33238",
+    "imageUrl": "data/thumbs/S81-33238.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": -4,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2017e108570",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2017e108570",
+    "imageUrl": "data/thumbs/jsc2017e108570.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -13,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2019e043008",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2019e043008",
+    "imageUrl": "data/thumbs/jsc2019e043008.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": 2,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2017e108516_alt",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2017e108516_alt",
+    "imageUrl": "data/thumbs/jsc2017e108516_alt.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": 0,
+      "yaw": -5,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2018e038857",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2018e038857",
+    "imageUrl": "data/thumbs/jsc2018e038857.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": -2,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2024e009738",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2024e009738",
+    "imageUrl": "data/thumbs/jsc2024e009738.jpg",
+    "author": "ANDREY_SHELEPIN",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": 1,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2017e137826_alt",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2017e137826_alt",
+    "imageUrl": "data/thumbs/jsc2017e137826_alt.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 6,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2024e009742",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2024e009742",
+    "imageUrl": "data/thumbs/jsc2024e009742.jpg",
+    "author": "ANDREY SHELEPIN",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": -1,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2023e052359",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2023e052359",
+    "imageUrl": "data/thumbs/jsc2023e052359.jpg",
+    "author": "ANDREY_SHELEPIN",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": 2,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2019e043009",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2019e043009",
+    "imageUrl": "data/thumbs/jsc2019e043009.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": -6,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2021e042709",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2021e042709",
+    "imageUrl": "data/thumbs/jsc2021e042709.jpg",
+    "author": "SpaceX",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -5,
+      "yaw": 5,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2021e042711",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2021e042711",
+    "imageUrl": "data/thumbs/jsc2021e042711.jpg",
+    "author": "SpaceX",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -34,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2014e079950",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2014e079950",
+    "imageUrl": "data/thumbs/jsc2014e079950.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": 5,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2009e049920",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2009e049920",
+    "imageUrl": "data/thumbs/jsc2009e049920.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": 8,
+      "roll": 4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2009e049819",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2009e049819",
+    "imageUrl": "data/thumbs/jsc2009e049819.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 9,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2012e215388",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2012e215388",
+    "imageUrl": "data/thumbs/jsc2012e215388.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -4,
+      "yaw": -6,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2007e045195",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2007e045195",
+    "imageUrl": "data/thumbs/jsc2007e045195.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -1,
+      "yaw": 0,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2012e238483",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2012e238483",
+    "imageUrl": "data/thumbs/jsc2012e238483.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 4,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2012e042058",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2012e042058",
+    "imageUrl": "data/thumbs/jsc2012e042058.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": 2,
+      "yaw": -1,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2012e096604",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2012e096604",
+    "imageUrl": "data/thumbs/jsc2012e096604.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": 0,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2009e049933",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2009e049933",
+    "imageUrl": "data/thumbs/jsc2009e049933.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": -5,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2013e076001",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2013e076001",
+    "imageUrl": "data/thumbs/jsc2013e076001.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 1,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2008e117650",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2008e117650",
+    "imageUrl": "data/thumbs/jsc2008e117650.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -2,
+      "yaw": 1,
+      "roll": 2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2010e014652",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2010e014652",
+    "imageUrl": "data/thumbs/jsc2010e014652.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": 10,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2009e049976",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2009e049976",
+    "imageUrl": "data/thumbs/jsc2009e049976.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 6,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2011e215058",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2011e215058",
+    "imageUrl": "data/thumbs/jsc2011e215058.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": 2,
+      "yaw": 3,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2007e15349",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2007e15349",
+    "imageUrl": "data/thumbs/jsc2007e15349.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -1,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2010e185687",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2010e185687",
+    "imageUrl": "data/thumbs/jsc2010e185687.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T04:17:33.256Z",
+    "angles": {
+      "pitch": -9,
+      "yaw": 1,
+      "roll": -2
     },
     "poseConfidence": 1
   }

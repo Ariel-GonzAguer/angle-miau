@@ -1,48 +1,58 @@
 {
-  "runAt": "2026-11-28T03:49:48.465Z",
-  "sample": true,
+  "runAt": "2026-11-28T04:20:40.838Z",
+  "sample": false,
+  "failedQueries": [],
   "totals": {
-    "queried": 85,
-    "afterDedup": 36,
-    "downloaded": 36,
-    "withPose": 25
+    "queried": 11010,
+    "afterDedup": 898,
+    "downloaded": 537,
+    "withPose": 323
   },
   "bySource": {
     "wikimedia": {
-      "queried": 67,
-      "withPose": 11,
+      "queried": 10770,
+      "withPose": 163,
       "discardedBy": {
-        "mime no soportado (application/pdf)": 42,
-        "mime no soportado (image/png)": 1,
-        "mime no soportado (image/vnd.djvu)": 6,
-        "sin rostro": 6,
+        "mime no soportado (image/tiff)": 22,
+        "mime no soportado (image/png)": 55,
+        "sin autor": 13,
+        "mime no soportado (image/svg+xml)": 4,
+        "mime no soportado (application/pdf)": 9547,
+        "mime no soportado (image/vnd.djvu)": 454,
+        "error de red (HTTP 429)": 361,
+        "sin rostro": 137,
+        "fuera de rango (roll=-68)": 1,
         "baja confianza (interocular=21px conf=0.44)": 1
       }
     },
     "nasa": {
-      "queried": 18,
-      "withPose": 14,
+      "queried": 240,
+      "withPose": 160,
       "discardedBy": {
-        "sin rostro": 4
+        "sin rostro": 75
       }
     }
   },
   "buckets": {
     "pitch": {
-      "0:30": 7,
-      "-30:0": 18
+      "-30:0": 249,
+      "0:30": 69,
+      "-60:-30": 4,
+      "30:60": 1
     },
     "yaw": {
-      "-60:-30": 2,
-      "-30:0": 9,
-      "-90:-60": 1,
-      "30:60": 3,
-      "0:30": 10
+      "0:30": 123,
+      "-30:0": 130,
+      "60:90": 3,
+      "-60:-30": 37,
+      "30:60": 29,
+      "-90:-60": 1
     },
     "roll": {
-      "-30:0": 11,
-      "0:30": 13,
-      "30:60": 1
+      "0:30": 153,
+      "-30:0": 166,
+      "30:60": 2,
+      "-60:-30": 2
     }
   }
 }
