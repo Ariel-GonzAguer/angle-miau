@@ -17,6 +17,18 @@ describe('validateQueries (REQ-001)', () => {
     expect(QUERIES.filter((q) => q.source === 'nasa').length).toBeGreaterThanOrEqual(2);
   });
 
+  it('cubre las tres categorías con ≥6 queries cada una (REQ-001/F4)', () => {
+    for (const category of ['heads', 'poses', 'hands'] as const) {
+      const n = QUERIES.filter((q) => q.category === category).length;
+      expect(n, `categoría ${category}`).toBeGreaterThanOrEqual(6);
+    }
+    // Cada categoría con presencia en ambas fuentes (diversidad de licencias).
+    for (const category of ['heads', 'poses', 'hands'] as const) {
+      expect(QUERIES.some((q) => q.category === category && q.source === 'wikimedia')).toBe(true);
+      expect(QUERIES.some((q) => q.category === category && q.source === 'nasa')).toBe(true);
+    }
+  });
+
   it('rechaza categoría desconocida con el id en el mensaje', () => {
     expect(() => validateQueries([invalid({ category: 'bodies' as never })]))
       .toThrowError(/"x".*categoría desconocida/);

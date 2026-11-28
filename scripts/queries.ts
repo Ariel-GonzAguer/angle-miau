@@ -2,22 +2,24 @@
  * Config curada de búsquedas del pipeline de ingesta.
  *
  * Cada query apunta a una fuente concreta (Wikimedia Commons o NASA Images)
- * con términos orientados a retratos con variedad de ángulos de cabeza.
- * Los límites apuntan a un dataset inicial de 300–800 entradas de la
- * categoría `heads` después de descartes (sin rostro, sin licencia, errores).
+ * con términos orientados a la categoría: retratos con variedad de ángulos
+ * de cabeza (`heads`), figuras de cuerpo completo (`poses`) y manos como
+ * sujeto principal (`hands`). Los límites apuntan a un dataset final de
+ * 300–800 entradas por el conjunto de categorías después de descartes
+ * (sin sujeto detectable, sin licencia, errores).
  */
 
 /** Fuente de datos soportada por el pipeline. */
 export type Source = 'wikimedia' | 'nasa';
 
-/** Categoría única del dataset en esta fase. */
-export type Category = 'heads';
+/** Categorías del dataset (F4). */
+export type Category = 'heads' | 'poses' | 'hands';
 
 /** Una búsqueda curada: términos + fuente + límite de resultados crudos. */
 export interface QueryConfig {
   /** Identificador estable, usado en el reporte de ingesta. */
   id: string;
-  /** Categoría del dataset (solo `heads` en esta fase). */
+  /** Categoría del dataset (heads/poses/hands). */
   category: Category;
   /** Fuente que sirve los resultados. */
   source: Source;
@@ -44,10 +46,28 @@ export const QUERIES: readonly QueryConfig[] = [
   { id: 'nasa-astronaut-portrait', category: 'heads', source: 'nasa', terms: 'astronaut portrait', limit: 100 },
   { id: 'nasa-crew-headshot', category: 'heads', source: 'nasa', terms: 'crew portrait', limit: 80 },
   { id: 'nasa-training-portrait', category: 'heads', source: 'nasa', terms: 'astronaut training portrait', limit: 60 },
+
+  // — F4 · poses (cuerpo completo visible; head-to-toe o three-quarter body) —
+  { id: 'wm-full-length-standing', category: 'poses', source: 'wikimedia', terms: 'full length portrait standing', limit: 120 },
+  { id: 'wm-seated-figure', category: 'poses', source: 'wikimedia', terms: 'seated portrait painting', limit: 100 },
+  { id: 'wm-dancing-figure', category: 'poses', source: 'wikimedia', terms: 'dancer painting full figure', limit: 100 },
+  { id: 'wm-athlete-action', category: 'poses', source: 'wikimedia', terms: 'athlete action photograph', limit: 100 },
+  { id: 'wm-walking-figure', category: 'poses', source: 'wikimedia', terms: 'walking figure painting', limit: 80 },
+  { id: 'wm-statue-pose', category: 'poses', source: 'wikimedia', terms: 'statue full figure marble', limit: 80 },
+  { id: 'nasa-training-exercise', category: 'poses', source: 'nasa', terms: 'astronaut training exercise', limit: 80 },
+  { id: 'nasa-spacewalk-suit', category: 'poses', source: 'nasa', terms: 'astronaut spacewalk full body', limit: 80 },
+
+  // — F4 · hands (manos como sujeto principal) —
+  { id: 'wm-hands-study', category: 'hands', source: 'wikimedia', terms: 'hands study drawing', limit: 100 },
+  { id: 'wm-open-hand', category: 'hands', source: 'wikimedia', terms: 'open hand palm photograph', limit: 100 },
+  { id: 'wm-hands-playing', category: 'hands', source: 'wikimedia', terms: 'hands playing instrument photograph', limit: 80 },
+  { id: 'wm-sign-language', category: 'hands', source: 'wikimedia', terms: 'sign language hand alphabet', limit: 80 },
+  { id: 'wm-writing-hand', category: 'hands', source: 'wikimedia', terms: 'hand writing pen photograph', limit: 80 },
+  { id: 'nasa-glove-hand', category: 'hands', source: 'nasa', terms: 'astronaut glove hand', limit: 80 },
 ] as const;
 
 const VALID_SOURCES: readonly Source[] = ['wikimedia', 'nasa'];
-const VALID_CATEGORIES: readonly Category[] = ['heads'];
+const VALID_CATEGORIES: readonly Category[] = ['heads', 'poses', 'hands'];
 
 /**
  * Valida la config al arrancar del pipeline. Falla con un mensaje claro

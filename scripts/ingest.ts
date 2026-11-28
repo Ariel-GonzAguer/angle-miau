@@ -13,6 +13,8 @@ import { searchWikimedia } from './wikimedia.ts';
 import { searchNasa } from './nasa.ts';
 import { downloadThumbs, thumbFileName } from './download.ts';
 import { runHeadposeBatch } from './headpose.ts';
+import { runPoseBatch } from './pose-landmark.ts';
+import { runHandBatch } from './hand-landmark.ts';
 
 /** Modo sample: crudos totales por fuente (REQ-005 dice ≤20 por fuente). */
 const SAMPLE_PER_SOURCE = 20;
@@ -103,48 +105,88 @@ async function main(): Promise<void> {
   const downloadable = new Map(download.ok.map((o) => [o.id, o.fileName]));
   console.log(`[ingest] descargados=${download.ok.length} fallidos=${download.failed.length}`);
 
-  // Fase 4: pose de cabeza (REQ-004).
-  const poseItems = all
+  // Fase 4: detección por categoría (REQ-004/F2 heads + REQ-001/F4 poses/hands).
+  const items = all
     .filter((e) => downloadable.has(e.id))
     .map((e) => ({ id: e.id, fileName: downloadable.get(e.id)! }));
-  console.log(`[ingest] estimando pose en ${poseItems.length} imágenes…`);
-  const pose = await runHeadposeBatch(poseItems, (done, total) => {
-    if (done % 25 === 0 || done === total) console.log(`[ingest]   pose ${done}/${total}`);
-  });
-  for (const [id, discard] of pose.discards) {
-    const entry = all.find((e) => e.id === id);
-    if (!entry) continue;
-    const reason = discard.reason === 'no-face'
-      ? 'sin rostro'
-      : discard.reason === 'low-confidence'
-        ? `baja confianza (${discard.detail})`
-        : discard.reason === 'out-of-range'
-          ? `fuera de rango (${discard.detail})`
-          : `imagen ilegible (${discard.detail})`;
-    addCount(discardedBySource[entry.source], reason);
-  }
+  const progress = (label: string) => (done: number, total: number) => {
+    if (done % 25 === 0 || done === total) console.log(`[ingest]   ${label} ${done}/${total}`);
+  };
+  const discardLabel: Record<string, (detail?: string) => string> = {
+    'no-face': () => 'sin rostro',
+    'no-person': () => 'sin persona',
+    'no-hand': () => 'sin mano',
+    'incomplete-person': (d) => `persona incompleta (${d})`,
+    'low-confidence': (d) => `baja confianza (${d})`,
+    'out-of-range': (d) => `fuera de rango (${d})`,
+    'image-failed': (d) => `imagen ilegible (${d})`,
+  };
+  const addDiscards = (discards: Map<string, { reason: string; detail?: string }>): void => {
+    for (const [id, discard] of discards) {
+      const entry = all.find((e) => e.id === id);
+      if (!entry) continue;
+      const fmt = discardLabel[discard.reason] ?? ((d?: string) => `descarte (${discard.reason}${d ? `: ${d}` : ''})`);
+      addCount(discardedBySource[entry.source], fmt(discard.detail));
+    }
+  };
 
-  // Fase 5: dataset + reporte (REQ-005). Los thumbs aceptados se publican
-  // en public/data/thumbs/ (decisión del dueño, 2026-11-28: se versionan
-  // para que la web funcione clon-and-run sin hotlinking).
-  // Guard: si el resultado es demasiado chico (todas/muchas queries fallaron),
-  // NO pisar el dataset anterior — la corrida falla con mensaje claro.
-  if (pose.poses.size < 10) {
+  const categoryById = new Map(all.map((e) => [e.id, e.category] as const));
+  const byCat = (cat: 'heads' | 'poses' | 'hands') => items.filter((i) => categoryById.get(i.id) === cat);
+  const headItems = byCat('heads');
+  const poseItems = byCat('poses');
+  const handItems = byCat('hands');
+
+  console.log(`[ingest] detección: heads=${headItems.length} poses=${poseItems.length} hands=${handItems.length}…`);
+  const headPoses = await runHeadposeBatch(headItems, progress('heads'));
+  addDiscards(headPoses.discards);
+  const bodyPoses = await runPoseBatch(poseItems, progress('poses'));
+  addDiscards(bodyPoses.discards);
+  const handDets = await runHandBatch(handItems, progress('hands'));
+  addDiscards(handDets.discards);
+
+  // Fase 5: dataset + reporte (REQ-005/F2, REQ-001+003/F4). Los thumbs
+  // aceptados se publican en public/data/thumbs/ (decisión del dueño,
+  // 2026-11-28: se versionan para que la web funcione clon-and-run sin
+  // hotlinking).
+  // Guard: si alguna categoría queda demasiado chica en una corrida completa
+  // (muchas queries fallaron), NO pisar el dataset anterior — la corrida
+  // falla con mensaje claro. En sample se exige ≥1 aceptada en total.
+  const accepted = { heads: headPoses.poses.size, poses: bodyPoses.poses.size, hands: handDets.hands.size };
+  const minPerCategory = sample ? 0 : 10;
+  const failing = (Object.keys(accepted) as (keyof typeof accepted)[]).filter((c) => accepted[c] < Math.max(1, minPerCategory));
+  if (!sample && failing.length > 0) {
     console.error(
-      `[ingest] solo ${pose.poses.size} entradas con pose (se esperaban cientos). ` +
-      'No se escribe dataset para no pisar el anterior. Queries fallidas: ' +
+      `[ingest] categorías con muy pocas entradas aceptadas: ${failing.map((c) => `${c}=${accepted[c]}`).join(' ')} ` +
+      '(se esperaban cientos). No se escribe dataset para no pisar el anterior. Queries fallidas: ' +
       (failedQueries.length > 0 ? failedQueries.map((f) => `${f.id} (${f.error})`).join('; ') : 'ninguna'),
     );
     process.exit(1);
   }
+  if (sample && accepted.heads + accepted.poses + accepted.hands < 1) {
+    console.error(
+      '[ingest] sample sin ninguna entrada aceptada. No se escribe dataset. Queries fallidas: ' +
+      (failedQueries.length > 0 ? failedQueries.map((f) => `${f.id} (${f.error})`).join('; ') : 'ninguna'),
+    );
+    process.exit(1);
+  }
+
   const dataset: DatasetEntry[] = [];
   mkdirSync('public/data/thumbs', { recursive: true });
   for (const e of all) {
-    const p = pose.poses.get(e.id);
-    if (!p) continue; // descartada en descarga o pose (ya está en el reporte)
     const fileName = thumbFileName(e.id);
+    const acceptedFile = headPoses.poses.has(e.id) || bodyPoses.poses.has(e.id) || handDets.hands.has(e.id);
+    if (!acceptedFile) continue; // descartada en descarga o detección (ya está en el reporte)
     copyFileSync(`.cache/thumbs/${fileName}`, `public/data/thumbs/${fileName}`);
-    dataset.push({ ...e, imageUrl: `data/thumbs/${fileName}`, angles: p.angles, poseConfidence: p.confidence });
+    if (e.category === 'heads') {
+      const p = headPoses.poses.get(e.id)!;
+      dataset.push({ ...e, imageUrl: `data/thumbs/${fileName}`, angles: p.angles, poseConfidence: p.confidence });
+    } else if (e.category === 'poses') {
+      const p = bodyPoses.poses.get(e.id)!;
+      dataset.push({ ...e, imageUrl: `data/thumbs/${fileName}`, landmarks: p.landmarks, poseConfidence: p.poseConfidence });
+    } else {
+      const h = handDets.hands.get(e.id)!;
+      dataset.push({ ...e, imageUrl: `data/thumbs/${fileName}`, landmarks: h.landmarks, hand: h.hand });
+    }
   }
 
   const buckets = { pitch: {} as Counter, yaw: {} as Counter, roll: {} as Counter };
@@ -155,6 +197,12 @@ async function main(): Promise<void> {
     addCount(buckets.roll, bucket(e.angles.roll));
   }
 
+  const perCategory = {
+    heads: dataset.filter((e) => e.category === 'heads').length,
+    poses: dataset.filter((e) => e.category === 'poses').length,
+    hands: dataset.filter((e) => e.category === 'hands').length,
+  };
+
   const report = {
     runAt: new Date().toISOString(),
     sample,
@@ -163,11 +211,12 @@ async function main(): Promise<void> {
       queried: totalQueried,
       afterDedup: all.length,
       downloaded: download.ok.length,
-      withPose: dataset.length,
+      accepted: dataset.length,
+      byCategory: perCategory,
     },
     bySource: {
-      wikimedia: { queried: queried.wikimedia, withPose: dataset.filter((e) => e.source === 'wikimedia').length, discardedBy: discardedBySource.wikimedia },
-      nasa: { queried: queried.nasa, withPose: dataset.filter((e) => e.source === 'nasa').length, discardedBy: discardedBySource.nasa },
+      wikimedia: { queried: queried.wikimedia, accepted: dataset.filter((e) => e.source === 'wikimedia').length, discardedBy: discardedBySource.wikimedia },
+      nasa: { queried: queried.nasa, accepted: dataset.filter((e) => e.source === 'nasa').length, discardedBy: discardedBySource.nasa },
     },
     buckets,
   };
@@ -176,8 +225,8 @@ async function main(): Promise<void> {
   writeFileSync('public/data/dataset.json', JSON.stringify(dataset, null, 2));
   writeFileSync('public/data/ingest-report.json', JSON.stringify(report, null, 2));
 
-  console.log(`[ingest] dataset: ${dataset.length} entradas → public/data/dataset.json`);
-  console.log(`[ingest] por fuente: wikimedia=${report.bySource.wikimedia.withPose} nasa=${report.bySource.nasa.withPose}`);
+  console.log(`[ingest] dataset: ${dataset.length} entradas → public/data/dataset.json (heads=${perCategory.heads} poses=${perCategory.poses} hands=${perCategory.hands})`);
+  console.log(`[ingest] por fuente: wikimedia=${report.bySource.wikimedia.accepted} nasa=${report.bySource.nasa.accepted}`);
   console.log('[ingest] buckets yaw:', JSON.stringify(buckets.yaw));
   console.log(`[ingest] reporte → public/data/ingest-report.json`);
 }

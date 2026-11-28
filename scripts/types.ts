@@ -7,10 +7,24 @@
 /** Fuente de origen de una entrada. */
 export type EntrySource = 'wikimedia' | 'nasa';
 
-/** Categoría única en esta fase. */
-export type EntryCategory = 'heads';
+/** Categorías del dataset (F4): cabeza, pose de cuerpo, manos. */
+export type EntryCategory = 'heads' | 'poses' | 'hands';
 
-/** Entrada del dataset: metadatos de atribución + pose estimada (si hay). */
+/** Landmark normalizado del frame (0..1, 3 decimales) para poses/manos. */
+export interface EntryLandmark {
+  x: number;
+  y: number;
+  z: number;
+}
+
+/**
+ * Entrada del dataset: metadatos de atribución + detección según categoría.
+ *
+ * Campos por categoría (REQ-001/F4, compatible hacia atrás):
+ *  - heads:  `angles` + `poseConfidence` (F2, sin cambios).
+ *  - poses:  `landmarks` (33) + `poseConfidence`.
+ *  - hands:  `landmarks` (21) + `hand`.
+ */
 export interface DatasetEntry {
   /** ID estable e idempotente: nombre del archivo (Wikimedia) o nasa_id. */
   id: string;
@@ -28,10 +42,14 @@ export interface DatasetEntry {
   category: EntryCategory;
   /** Momento de ingesta en ISO-8601. */
   fetchedAt: string;
-  /** Pose estimada por headpose.ts (convención del visor, grados enteros). */
+  /** heads: pose estimada por headpose.ts (convención del visor, grados enteros). */
   angles?: { pitch: number; yaw: number; roll: number };
-  /** Confianza proxy de la pose (0..1); presente solo si hay angles. */
+  /** Confianza proxy (0..1): heads (F2) y poses (F4, visibilidad media core). */
   poseConfidence?: number;
+  /** poses/hands: landmarks normalizados (33 cuerpo / 21 mano), 3 decimales. */
+  landmarks?: EntryLandmark[];
+  /** hands: mano del sujeto según handedness del modelo (imagen no espejada). */
+  hand?: 'left' | 'right';
 }
 
 /** Resultado de deduplicar: entradas únicas por pageUrl (primera gana). */

@@ -1,7 +1,7 @@
 ---
-state: approved
+state: implementing
 feature: fase-4-poses-manos
-branch:
+branch: phase-4-poses-manos
 base: main
 updated: 2026-11-28
 blockers: []

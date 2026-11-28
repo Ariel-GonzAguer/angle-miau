@@ -2,10 +2,10 @@
 
 ## TASK-001 (REQ-001) — Pipeline de poses y manos
 
-- [ ] 1.1. Queries de `poses` y `hands` en `scripts/queries.ts` (≥6 por categoría)
-- [ ] 1.2. Pose Landmarker (33 landmarks normalizados + confianza) con reuso de descarga/reintentos de F2
-- [ ] 1.3. Hand Landmarker (21 landmarks + handedness) con descarte motivado
-- [ ] 1.4. Dataset v2 con `category` y campos por categoría, compatible con heads existente + reporte por categoría
+- [x] 1.1. Queries de `poses` y `hands` en `scripts/queries.ts` (≥6 por categoría)
+- [x] 1.2. Pose Landmarker (33 landmarks normalizados + confianza) con reuso de descarga/reintentos de F2
+- [x] 1.3. Hand Landmarker (21 landmarks + handedness) con descarte motivado
+- [x] 1.4. Dataset v2 con `category` y campos por categoría, compatible con heads existente + reporte por categoría
 
 ## TASK-002 (REQ-002) — Similitud y presets
 
