@@ -19,6 +19,8 @@ export type ReferenceItem = {
   pageUrl: string;
   /** Thumbnail versionado servido por el propio sitio (opcional en placeholders). */
   imageUrl?: string;
+  /** Similitud 0..1 con el preset buscado (tabs Poses/Manos, F4). */
+  similarity?: number;
 };
 
 /** Nombre legible de la fuente para la tarjeta. */
@@ -82,15 +84,22 @@ function ReferenceCard({ item }: { item: ReferenceItem }) {
         <p className="text-caption text-ref-muted">
           {sourceLabel(item.source)} · {item.license}
         </p>
-        <a
-          href={item.pageUrl}
-          target="_blank"
-          rel="noreferrer"
-          data-card-link=""
-          className="inline-block text-sm text-ref-accent underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ref-accent"
-        >
-          Ver original
-        </a>
+        <div className="flex items-baseline justify-between gap-2">
+          <a
+            href={item.pageUrl}
+            target="_blank"
+            rel="noreferrer"
+            data-card-link=""
+            className="inline-block text-sm text-ref-accent underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ref-accent"
+          >
+            Ver original
+          </a>
+          {item.similarity !== undefined && (
+            <span className="text-caption text-ref-muted" aria-label={`Similitud ${Math.round(item.similarity * 100)}%`}>
+              {Math.round(item.similarity * 100)}% parecido
+            </span>
+          )}
+        </div>
       </div>
     </article>
   );

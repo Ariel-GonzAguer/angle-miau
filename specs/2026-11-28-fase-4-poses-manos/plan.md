@@ -9,9 +9,9 @@
 
 ## TASK-002 (REQ-002) — Similitud y presets
 
-- [ ] 2.1. `src/lib/poses.ts`: similitud coseno sobre landmarks clave (poses y manos) con tests (idéntica = 1.0, inválidos = 0)
-- [ ] 2.2. Presets: ≥6 de cuerpo y ≥4 de manos, con etiquetas en español, como constantes editables
-- [ ] 2.3. UI de tabs (Cabezas/Poses/Manos) con chips de presets y grid ordenado por similitud; tab Cabezas sin regresiones
+- [x] 2.1. `src/lib/poses.ts`: similitud coseno sobre landmarks clave (poses y manos) con tests (idéntica = 1.0, inválidos = 0)
+- [x] 2.2. Presets: ≥6 de cuerpo y ≥4 de manos, con etiquetas en español, como constantes editables
+- [x] 2.3. UI de tabs (Cabezas/Poses/Manos) con chips de presets y grid ordenado por similitud; tab Cabezas sin regresiones
 
 ## TASK-003 (REQ-003) — Ingesta completa y calibración
 

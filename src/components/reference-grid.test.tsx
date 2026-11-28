@@ -23,4 +23,17 @@ describe('ReferenceGrid (renderizado en servidor)', () => {
     const html = renderToString(<ReferenceGrid />);
     expect(html).toContain('Fotógrafo de ejemplo');
   });
+
+  it('con similitud muestra el badge de porcentaje (REQ-002/F4)', () => {
+    const html = renderToString(
+      <ReferenceGrid items={[{ ...PLACEHOLDER_REFERENCES[0]!, similarity: 0.87 }]} />,
+    );
+    expect(html).toContain('87<!-- -->% parecido');
+    expect(html).toContain('aria-label="Similitud 87%"');
+  });
+
+  it('sin similitud no muestra el badge (tab Cabezas sin cambios)', () => {
+    const html = renderToString(<ReferenceGrid items={PLACEHOLDER_REFERENCES} />);
+    expect(html).not.toContain('parecido');
+  });
 });
