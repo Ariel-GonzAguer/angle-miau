@@ -19,7 +19,7 @@
 ## Phase 3 — Búsqueda por ángulo (el producto)
 
 - [x] Matching dataset ↔ ángulo del visor: filtro por tolerancia + orden por cercanía, con tests de la utilidad de matching
-- [x] Grid de resultados con thumbnails hotlinkeados, atribución completa (autor, fuente, licencia, link) y paginación/carga progresiva
+- [x] Grid de resultados con thumbnails versionados servidos por el propio sitio, atribución completa (autor, fuente, licencia, link) y paginación/carga progresiva
 - [x] Wire-up completo: girar cabeza → resultados actualizan; spot-check manual de 3 ángulos de prueba documentado en validation.md
 - [x] Estado vacío y errores (dataset vacío, imagen caída) manejados sin romper la página
 
