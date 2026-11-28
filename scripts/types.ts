@@ -10,6 +10,13 @@ export type EntrySource = 'wikimedia' | 'nasa';
 /** Categorías del dataset (F4): cabeza, pose de cuerpo, manos. */
 export type EntryCategory = 'heads' | 'poses' | 'hands';
 
+/**
+ * Entrada aún sin categoría: los normalizers por fuente no conocen la
+ * categoría (viene de la query, la asigna ingest.ts). Evita repetir el bug
+ * de F4 donde todas las entradas nacían 'heads'.
+ */
+export type UncategorizedEntry = Omit<DatasetEntry, 'category'>;
+
 /** Landmark normalizado del frame (0..1, 3 decimales) para poses/manos. */
 export interface EntryLandmark {
   x: number;

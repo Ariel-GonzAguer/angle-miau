@@ -78,7 +78,10 @@ async function main(): Promise<void> {
         : await searchNasa(q.terms, limit);
       queried[q.source] += result.entries.length + result.discarded.length;
       for (const d of result.discarded) addCount(discardedBySource[q.source], d.reason);
-      all.push(...result.entries);
+      // La categoría la define la query (los normalizers por fuente no la
+      // conocen): sin este stamp, todo nacería sin categoría y los lotes
+      // de poses/manos quedarían vacíos (bug visto en la corrida real).
+      all.push(...result.entries.map((e) => ({ ...e, category: q.category })));
     } catch (err) {
       const message = err instanceof Error ? err.message : String(err);
       console.warn(`[ingest] query ${q.id} falló: ${message} — se continúa con las demás`);

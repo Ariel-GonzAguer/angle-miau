@@ -46,11 +46,31 @@ describe('parseDataset', () => {
     expect(() => parseDataset(['string', 42, null])).toThrowError(/entrada 0/);
   });
 
-  it('integra con el dataset real de F2 (≥300 entradas, todas con pose)', () => {
+  it('integra con el dataset real v2 (≥300 entradas, por categoría — REQ-001/F4)', () => {
     const raw = JSON.parse(readFileSync('public/data/dataset.json', 'utf8')) as unknown;
     const entries = parseDataset(raw);
     expect(entries.length).toBeGreaterThanOrEqual(300);
-    expect(entries.every((e) => e.angles !== undefined)).toBe(true);
+    // Toda entrada v2 tiene categoría válida y thumb local (sin terceros).
+    expect(entries.every((e) => ['heads', 'poses', 'hands'].includes(e.category))).toBe(true);
     expect(entries.every((e) => e.imageUrl.startsWith('data/thumbs/'))).toBe(true);
+    // Invariantes por categoría: heads con ángulos; poses con 33 landmarks;
+    // hands con 21 landmarks + lado.
+    const heads = entries.filter((e) => e.category === 'heads');
+    const poses = entries.filter((e) => e.category === 'poses');
+    const hands = entries.filter((e) => e.category === 'hands');
+    expect(heads.length).toBeGreaterThanOrEqual(300);
+    expect(heads.every((e) => e.angles !== undefined && e.landmarks === undefined)).toBe(true);
+    for (const e of [...poses, ...hands]) {
+      expect(e.angles).toBeUndefined();
+      expect(e.landmarks?.length).toBe(e.category === 'poses' ? 33 : 21);
+      for (const lm of e.landmarks ?? []) {
+        for (const c of [lm.x, lm.y, lm.z]) {
+          expect(c).toBeGreaterThanOrEqual(0);
+          expect(c).toBeLessThanOrEqual(1);
+          expect(Number(c.toFixed(3))).toBe(c);
+        }
+      }
+    }
+    expect(hands.every((e) => e.hand === 'left' || e.hand === 'right')).toBe(true);
   });
 });

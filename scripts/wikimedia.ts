@@ -12,7 +12,7 @@
  *  - LicenseUrl ausente (ej. "Public domain") → se acepta con licenseUrl ''
  *    (la atribución vive en pageUrl + nombre de licencia).
  */
-import type { DatasetEntry } from './types.ts';
+import type { UncategorizedEntry } from './types.ts';
 
 /** User-Agent exigido por la política de Wikimedia (REQ-002). */
 export const WIKIMEDIA_UA = 'angleref-personal/0.1 (contacto en el repo)';
@@ -58,8 +58,8 @@ function fileTitle(title: string | undefined): string {
 export function parseWikimediaResponse(
   body: WikimediaResponse,
   fetchedAt: string,
-): { entries: DatasetEntry[]; discarded: { id: string; reason: string }[] } {
-  const entries: DatasetEntry[] = [];
+): { entries: UncategorizedEntry[]; discarded: { id: string; reason: string }[] } {
+  const entries: UncategorizedEntry[] = [];
   const discarded: { id: string; reason: string }[] = [];
 
   for (const page of body.query?.pages ?? []) {
@@ -95,7 +95,6 @@ export function parseWikimediaResponse(
       author,
       license,
       licenseUrl: stripHtml(info.extmetadata?.LicenseUrl?.value),
-      category: 'heads',
       fetchedAt,
     });
   }
@@ -104,7 +103,7 @@ export function parseWikimediaResponse(
 
 /** Resultado de una búsqueda: entradas aceptadas + descartes motivados. */
 export interface SearchResult {
-  entries: DatasetEntry[];
+  entries: UncategorizedEntry[];
   discarded: { id: string; reason: string }[];
 }
 
@@ -141,7 +140,7 @@ async function politeFetch(url: URL): Promise<Response> {
 /** Busca en Commons y normaliza. Pagina con gsroffset hasta `limit`. */
 export async function searchWikimedia(terms: string, limit: number): Promise<SearchResult> {
   const fetchedAt = new Date().toISOString();
-  const entries: DatasetEntry[] = [];
+  const entries: UncategorizedEntry[] = [];
   const discarded: { id: string; reason: string }[] = [];
   let offset: number | undefined;
 

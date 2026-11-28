@@ -22,7 +22,6 @@ describe('parser Wikimedia Commons', () => {
     expect(entries.length).toBeGreaterThanOrEqual(2);
     for (const e of entries) {
       expect(e.source).toBe('wikimedia');
-      expect(e.category).toBe('heads');
       expect(e.id).not.toContain('File:');
       expect(e.pageUrl).toMatch(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
       expect(e.imageUrl).toMatch(/^https:\/\//);

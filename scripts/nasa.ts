@@ -15,7 +15,7 @@
  *  - licenseUrl '' (la API no expone URL de licencia; pageUrl + nombre
  *    cubren la atribución).
  */
-import type { DatasetEntry } from './types.ts';
+import type { UncategorizedEntry } from './types.ts';
 
 /** User-Agent descriptivo (misma política de cortesía que Wikimedia). */
 export const NASA_UA = 'angleref-personal/0.1 (contacto en el repo)';
@@ -44,8 +44,8 @@ export interface NasaResponse {
 export function parseNasaResponse(
   body: NasaResponse,
   fetchedAt: string,
-): { entries: DatasetEntry[]; discarded: { id: string; reason: string }[] } {
-  const entries: DatasetEntry[] = [];
+): { entries: UncategorizedEntry[]; discarded: { id: string; reason: string }[] } {
+  const entries: UncategorizedEntry[] = [];
   const discarded: { id: string; reason: string }[] = [];
 
   for (const item of body.collection?.items ?? []) {
@@ -68,7 +68,6 @@ export function parseNasaResponse(
       author: (data.photographer ?? data.credit ?? 'NASA').trim(),
       license: 'Public Domain (NASA)',
       licenseUrl: '',
-      category: 'heads',
       fetchedAt,
     });
   }
@@ -77,14 +76,14 @@ export function parseNasaResponse(
 
 /** Resultado de una búsqueda: entradas aceptadas + descartes motivados. */
 export interface SearchResult {
-  entries: DatasetEntry[];
+  entries: UncategorizedEntry[];
   discarded: { id: string; reason: string }[];
 }
 
 /** Busca en NASA Images y normaliza. Pagina por `page` hasta `limit`. */
 export async function searchNasa(terms: string, limit: number): Promise<SearchResult> {
   const fetchedAt = new Date().toISOString();
-  const entries: DatasetEntry[] = [];
+  const entries: UncategorizedEntry[] = [];
   const discarded: { id: string; reason: string }[] = [];
   const pageSize = Math.min(limit, 100);
   let page = 1;
