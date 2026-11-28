@@ -5,7 +5,7 @@
 - [x] 1.1. `scripts/queries.ts` con tipo `QueryConfig` y ≥8 queries de heads (Wikimedia + NASA) apuntando a 300–800 entradas
 - [x] 1.2. Validación de config al arrancar del pipeline (categoría, limit) con error claro
 
-> Implementado en commit `841f700`: 9 queries (6 Wikimedia + 3 NASA, suma ≈1000 crudos), `validateQueries()` con mensaje accionable, entrypoint `scripts/ingest.ts` (stub `.mjs` eliminado). `pnpm ingest` y `pnpm ingest --sample` validan al arrancar; verificado también el fallo claro con categoría inválida.
+> Implementado en commit `841f700`: 9 queries (6 Wikimedia + 3 NASA, suma ≈1000 crudos), `validateQueries()` con mensaje accionable, entrypoint `scripts/ingest.ts` (stub `.mjs` eliminado). `pnpm ingest` y `pnpm ingest --sample` validan al arrancar; verificado también el fallo claro con categoría inválida. Cobertura de la validación añadida post-validator: `scripts/queries.test.ts` (5 tests de mensajes de error y config real, commit de re-entrada a `implemented`).
 
 ## TASK-002 (REQ-002, REQ-003) — Clientes, parsers y descargas
 

@@ -67,6 +67,7 @@ Para cada thumbnail: detectar rostro, calcular pitch/yaw/roll desde los landmark
 - La fórmula de pitch/yaw/roll desde landmarks es aproximada (±10–20° típico): suficiente para búsqueda por ángulo con tolerancia; la precisión fina no es objetivo de esta fase.
 - El dataset inicial apunta a 300–800 cabezas pero el número real depende de lo que devuelvan las queries; el reporte lo hace visible.
 - Los binarios del modelo MediaPipe se descargan en runtime (licencia Apache 2.0, no se redistribuyen en el repo).
+- **(aclarada en validación, 2026-11-28)** El `limit` de cada query limita las **entradas aceptadas**, no los requests: los descartes de mime en Wikimedia (≈98% de los crudos son PDF/DjVu/PNG para términos de retratos) obligan a paginación profunda con `gsroffset`. Corrida real: 11010 crudos → 323 entradas con pose. El objetivo 300–800 se mide sobre el dataset final, como pide REQ-005.
 
 ## Open questions
 

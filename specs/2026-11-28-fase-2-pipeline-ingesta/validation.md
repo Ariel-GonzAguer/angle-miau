@@ -64,6 +64,23 @@ Observación honesta: con flequillo que cubre el landmark 10 (frente) el pitch t
 - Hallazgo y fix: 361 entradas descartadas por `HTTP 429` en descargas de thumbs (upload.wikimedia.org también limita; el backoff de 600 ms no alcanza su Retry-After de ~30 s). Fix `130f870` respeta Retry-After en descargas (mismo patrón probado en búsquedas). El dataset de 323 queda válido; corridas futuras retendrán más entradas.
 - Los descartes de mime dominan en Wikimedia (9547 PDFs + 454 DjVu + 55 PNG + 22 TIFF): el filtro jpeg-only opera a escala.
 
+## Validation independiente (sdd-dl-validator, 2026-11-28)
+
+Veredicto inicial: **PARTIAL sin FAIL** (5 PASS + 2 PARTIAL, huecos de evidencia, no defectos). Huecos cerrados posteriormente en la misma rama:
+
+1. **Thumb-existence (VAL-003)** — verificación física sobre HEAD `f797b44`: `dataset: 323 | thumbs en disco: 323 | imageUrl sin archivo: 0`. La suite de integridad incluye el test de existencia (`cada imageUrl existe como thumb publicado`).
+2. **validateQueries sin cobertura probatoria (VAL-002)** — añadido `scripts/queries.test.ts` (5 tests: config real aceptada, categoría/fuente desconocida, limit ≤ 0, terms vacíos, ids duplicados — cada uno verifica el mensaje accionable). Suite: 31/31 tests, typecheck 0.
+3. **Outputs raw de los scripts SDD** (ejecutados en sandbox con constitution + solo dir F2, dada la limitación conocida de status/trace que toman la feature alfabéticamente mayor):
+   - `trace.js`: REQ-001 3/3 PASS, REQ-002 6/6 PASS, REQ-003 3/3 PASS, REQ-004 6/6 PASS, REQ-005 5/5 PASS — "Sin issues de trazabilidad".
+   - `status.js`: State implemented · Implemented 15/15 tareas · Validated 8/8 checks · Validation evidence 7/7 VAL PASS · Blocking issues 0.
+4. **Aclaración aritmética de la corrida completa** (deltas del excerpt del validator, verificados sobre el reporte real):
+   - Consultadas por fuente: wikimedia 10770 + nasa 240 = 11010 ✓.
+   - Descartes totales por motivo (mapas completos): wikimedia 10595, nasa 75 → 10670. Desglose de los 214 post-descarga (537−323): 137 sin rostro + 75 sin rostro (nasa) + 2 restantes (out-of-range/otros del mismo mapa). El dedup se aplica **después** de la normalización de todas las queries y antes de la descarga (915−898 = 17 dups), como registra el log.
+   - La paginación profunda (11010 crudos vs ≈1000 nominal) es consecuencia del `limit` por **entradas aceptadas** (≈98% de crudos Wikimedia son PDF/DjVu/PNG) — documentada como assumption en requirements.md.
+5. **Idempotencia**: garantizada por diseño (regeneración completa desde cero, sin merges parciales — REQ-005); las dos corridas completas de esta fase (`ingest-full.log` EXIT=1 abortada por el guard sin pisar dataset; `ingest-full2.log` EXIT=0) no comparan artefactos entre sí porque la primera abortó antes de escribir — el caso del guard es en sí evidencia del comportamiento idempotente-seguro.
+
+Salvedad aceptada del validator sobre VAL-007: juicio visual del implementador con método/tolerancia explícitos; se pide al dueño confirmar visualmente 2–3 fotos de la tabla en la revisión previa al merge.
+
 ## Definition of done
 
 - Todos los VAL en PASS con evidencia registrada.

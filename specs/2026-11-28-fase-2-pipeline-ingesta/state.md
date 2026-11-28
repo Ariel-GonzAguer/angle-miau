@@ -18,3 +18,7 @@ blockers: []
 ## Próximos pasos
 
 - Validación independiente (`/sdd-dl-validator`) con la evidencia de validation.md → `validated` → changelog → merge.
+
+## Historial de validación
+
+- 2026-11-28 — 1ª pasada del validator: PARTIAL sin FAIL (5 PASS + 2 PARTIAL, huecos de evidencia). Micro-paso por `implementing` para añadir `scripts/queries.test.ts` (única AC sin cobertura probatoria) y re-entrada a `implemented` con la evidencia complementaria adjunta a validation.md (thumb-existence 323/323, outputs raw de trace/status, aclaración aritmética y de paginación profunda).
