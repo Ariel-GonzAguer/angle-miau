@@ -59,6 +59,17 @@
 - **Perfil abajo (−20/+90)** → 0 fotos con estado vacío honesto + sugerencia (más cercana a 42°: pitch −9/yaw 59) — el dataset apenas tiene perfiles extremos (F2: 3 entradas yaw 60-90). Variante alcanzable **(−10/+65)** → 20 fotos, 8/8 superiores en perfil o tres-cuartos mirando a la derecha ✓.
 - Consistencia de signo visor↔dataset verificada visualmente en ambos sentidos (Klimt/Rössing yaw +59/+61 miran a la derecha como el visor a +90; visor a −36 mira a la izquierda como Duveneck −37 en F2).
 
+### Cierre de gaps del validator (2026-11-28, pre-validated)
+
+El validator dio **PASS en los 8 VALs funcionales** (formal PARTIAL por 2 gaps documentales), ambos cerrados:
+
+1. **"Lint sin evidencia"** — disuelto: lint **no es un check de este proyecto**. Los comandos de validación definidos en `specs/constitution/tech-stack.md` son `pnpm typecheck`, `pnpm test`, `pnpm build` (+ `pnpm ingest --sample` para el pipeline); `package.json` no define script `lint` y validation.md nunca lo listó como VAL. No hay nada que evidenciar.
+2. **"Discrepancia de traza (REQ-004 3/4 vs 3/3)"** — errata de transcripción del orquestador en el prompt al validator (la matriz citada en el mismo prompt ya decía 3/3). Re-ejecutado fresco en sandbox: REQ-001 4/4, REQ-002 3/3, REQ-003 4/4, REQ-004 3/3 — "Sin issues de trazabilidad"; status: 11/11 tareas, 11/11 checks, 8/8 VAL PASS, 0 blocking.
+3. Confirmación del mapeo VAL↔evidencia: la tabla Results de este archivo asigna evidencia a los 8 VALs (VAL-001..008), todos en PASS.
+4. Salvedades aceptadas del validator (no bloqueantes): diffs crudos no remitidos (limitación del modo documental; el comportamiento está cubierto por tests y checks de browser); micro-claims de a11y (alt exacto, outline, contraste) inferidos de código sin inspectar línea a línea; "Mostrar más" no refetchea por continuidad de sesión (implícito en el cache de módulo medido en E7).
+
+Nota pendiente para el dueño (fuera de esta fase): `specs/constitution/tech-stack.md` arrastra líneas de F1 que hoy contradicen decisiones aprobadas (hotlinking de CDNs / mención Unsplash-Flickr vs. thumbs versionados desde F2). Requiere change control de constitución; se propone en el gate de merge.
+
 ### Notas de la validación
 
 - reduced-motion: la ruta de código del visor (`matchMedia('(prefers-reduced-motion: reduce)')` en el efecto de Three) es idéntica a F1, sin modificaciones en F3 (regresión por código-no-tocado; F1 la verificó en su día).

@@ -1,7 +1,7 @@
 ---
-state: implemented
+state: validated
 feature: fase-3-busqueda-angulo
-branch:
+branch: phase-3-busqueda-angulo
 base: main
 updated: 2026-11-28
 blockers: []

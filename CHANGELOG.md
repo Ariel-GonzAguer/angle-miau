@@ -1,6 +1,16 @@
 # Changelog
 
-<!-- sdd-changelog:last-commit=321755cf4502e56ab7f5ac8846ea028b1b76cd1b -->
+<!-- sdd-changelog:last-commit=dce296a0f97c468765899cb44a7328d402f366f3 -->
+
+## 2026-11-28
+
+**Phase 3 — Búsqueda por ángulo** (el producto): the viewer now searches the real dataset — weighted angle matching (yaw/pitch 1.0, roll 0.5, yaw wrap-around), dataset loaded once into a module cache with loading/error/Retry states, live results while rotating (throttled to rAF by the viewer), versioned local thumbnails with full attribution, "Mostrar más" pagination with focus management, honest empty state suggesting the nearest reference, and CSS placeholder for broken images. 45 tests, typecheck and production build green (dataset + 323 thumbs served); zero third-party requests in dev and prod. Independent validation PASS on all 8 VALs (spot-check verified viewer↔dataset angle-sign consistency in both directions).
+
+- feat(search): weighted angle matching with yaw wrap-around (TASK-001)
+- feat(search): dataset loader with module cache and retry (TASK-002)
+- feat(search): wire viewer to real results with progressive grid and states (TASK-003, TASK-004)
+- docs(specs): align F3 thumbnails with F2 versioned-thumbs decision (owner-approved change)
+- docs(specs): close phase 3 implementation with full validation evidence
 
 ## 2026-11-28
 
