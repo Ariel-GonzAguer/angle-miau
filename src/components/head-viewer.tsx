@@ -163,10 +163,14 @@ export function HeadViewer() {
             introStart = null;
           }
         }
+        // Convención compartida con el dataset (scripts/headpose.ts):
+        // pitch positivo = mirar ARRIBA, roll positivo = horario en pantalla
+        // (top hacia la derecha del espectador). Three rota +X hacia abajo y
+        // +Z antihorario, así que pitch y roll entran negados.
         head.rotation.set(
-          THREE.MathUtils.degToRad(anglesRef.current.pitch),
+          THREE.MathUtils.degToRad(-anglesRef.current.pitch),
           THREE.MathUtils.degToRad(anglesRef.current.yaw),
-          THREE.MathUtils.degToRad(anglesRef.current.roll),
+          THREE.MathUtils.degToRad(-anglesRef.current.roll),
         );
         renderer.render(scene, camera);
         raf = requestAnimationFrame(animate);
