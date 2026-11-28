@@ -60,19 +60,28 @@ async function main(): Promise<void> {
   const limits = sample ? sampleLimits(QUERIES) : new Map(QUERIES.map((q) => [q.id, q.limit]));
 
   // Fase 2: consultar APIs y normalizar (REQ-002), con dedup global.
+  // Un fallo puntual de una query (rate limit agotado, red) no mata la
+  // corrida: se registra en el reporte y se continúa con las demás.
   const queried = { wikimedia: 0, nasa: 0 };
   const discardedBySource: Record<'wikimedia' | 'nasa', Counter> = { wikimedia: {}, nasa: {} };
+  const failedQueries: { id: string; error: string }[] = [];
   let all: DatasetEntry[] = [];
 
   for (const q of QUERIES) {
     const limit = limits.get(q.id) ?? q.limit;
     console.log(`[ingest] buscando ${q.id} (${q.source}, limit=${limit})…`);
-    const result = q.source === 'wikimedia'
-      ? await searchWikimedia(q.terms, limit)
-      : await searchNasa(q.terms, limit);
-    queried[q.source] += result.entries.length + result.discarded.length;
-    for (const d of result.discarded) addCount(discardedBySource[q.source], d.reason);
-    all.push(...result.entries);
+    try {
+      const result = q.source === 'wikimedia'
+        ? await searchWikimedia(q.terms, limit)
+        : await searchNasa(q.terms, limit);
+      queried[q.source] += result.entries.length + result.discarded.length;
+      for (const d of result.discarded) addCount(discardedBySource[q.source], d.reason);
+      all.push(...result.entries);
+    } catch (err) {
+      const message = err instanceof Error ? err.message : String(err);
+      console.warn(`[ingest] query ${q.id} falló: ${message} — se continúa con las demás`);
+      failedQueries.push({ id: q.id, error: message });
+    }
     // Cortesía entre queries consecutivas (política de Wikimedia; IP de
     // datacenter ⇒ ventana corta y Retry-After largo).
     await new Promise((ok) => setTimeout(ok, 5000));
@@ -118,6 +127,16 @@ async function main(): Promise<void> {
   // Fase 5: dataset + reporte (REQ-005). Los thumbs aceptados se publican
   // en public/data/thumbs/ (decisión del dueño, 2026-11-28: se versionan
   // para que la web funcione clon-and-run sin hotlinking).
+  // Guard: si el resultado es demasiado chico (todas/muchas queries fallaron),
+  // NO pisar el dataset anterior — la corrida falla con mensaje claro.
+  if (pose.poses.size < 10) {
+    console.error(
+      `[ingest] solo ${pose.poses.size} entradas con pose (se esperaban cientos). ` +
+      'No se escribe dataset para no pisar el anterior. Queries fallidas: ' +
+      (failedQueries.length > 0 ? failedQueries.map((f) => `${f.id} (${f.error})`).join('; ') : 'ninguna'),
+    );
+    process.exit(1);
+  }
   const dataset: DatasetEntry[] = [];
   mkdirSync('public/data/thumbs', { recursive: true });
   for (const e of all) {
@@ -139,6 +158,7 @@ async function main(): Promise<void> {
   const report = {
     runAt: new Date().toISOString(),
     sample,
+    failedQueries,
     totals: {
       queried: totalQueried,
       afterDedup: all.length,

@@ -110,12 +110,24 @@ export interface SearchResult {
 
 /**
  * fetch con cortesía de rate: ante 429/5xx respeta Retry-After (header de
- * Wikimedia; ~30s desde IPs de datacenter) y reintenta hasta 3 veces.
+ * Wikimedia; ~30s desde IPs de datacenter) y reintenta hasta 3 veces; ante
+ * fallo de red ("fetch failed") reintenta hasta 2 veces con backoff corto.
  * Los 4xx definitivos fallan directo.
  */
 async function politeFetch(url: URL): Promise<Response> {
+  let networkRetries = 0;
   for (let i = 0; ; i++) {
-    const res = await fetch(url, { headers: { 'user-agent': WIKIMEDIA_UA } });
+    let res: Response;
+    try {
+      res = await fetch(url, { headers: { 'user-agent': WIKIMEDIA_UA } });
+    } catch (err) {
+      // TypeError "fetch failed": DNS/conexión reset/timeout.
+      if (networkRetries >= 2) throw err;
+      networkRetries += 1;
+      console.warn(`[wikimedia] fallo de red (${err instanceof Error ? err.message : err}), reintento ${networkRetries}/2 en 10s…`);
+      await new Promise((ok) => setTimeout(ok, 10000));
+      continue;
+    }
     if (res.status !== 429 && res.status < 500) return res;
     if (i >= 3) throw new Error(`Wikimedia API HTTP ${res.status} (tras 3 reintentos de rate limit)`);
     // Retry-After en segundos; fallback 30s (lo observado en la práctica).
