@@ -26,7 +26,9 @@ async function fetchThumb(imageUrl: string): Promise<Buffer> {
   for (let i = 0; ; i++) {
     let res: Response;
     try {
-      res = await fetch(imageUrl, { headers: { 'user-agent': DOWNLOAD_UA } });
+      // Timeout duro: sin esto, un socket muerto (terceros en mitad de
+      // respuesta) cuelga al worker para siempre y congela la fase entera.
+      res = await fetch(imageUrl, { headers: { 'user-agent': DOWNLOAD_UA }, signal: AbortSignal.timeout(30_000) });
     } catch (err) {
       if (i >= 1) throw err; // fallo de red: único reintento (REQ-003)
       await new Promise((ok) => setTimeout(ok, BACKOFF_MS));

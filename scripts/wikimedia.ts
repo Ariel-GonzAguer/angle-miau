@@ -118,7 +118,9 @@ async function politeFetch(url: URL): Promise<Response> {
   for (let i = 0; ; i++) {
     let res: Response;
     try {
-      res = await fetch(url, { headers: { 'user-agent': WIKIMEDIA_UA } });
+      // Timeout duro (ver download.ts): un fetch sin respuesta no puede
+      // colgar la corrida — aborta y entra al reintento de red.
+      res = await fetch(url, { headers: { 'user-agent': WIKIMEDIA_UA }, signal: AbortSignal.timeout(30_000) });
     } catch (err) {
       // TypeError "fetch failed": DNS/conexión reset/timeout.
       if (networkRetries >= 2) throw err;
@@ -143,9 +145,16 @@ export async function searchWikimedia(terms: string, limit: number): Promise<Sea
   const entries: UncategorizedEntry[] = [];
   const discarded: { id: string; reason: string }[] = [];
   let offset: number | undefined;
+  // `limit` es presupuesto de RESULTADOS CRUDOS (igual que en sample), no de
+  // aceptadas: la normalización descarta ~90% (sin autor/thumb/mime), así que
+  // llenar `limit` aceptadas paginaría 20+ veces. Con Wikimedia limitando a
+  // ~1 request/min desde IPs de datacenter, ese malentendido costaba horas
+  // por query; con presupuesto crudo son 2 requests y la cobertura la dan
+  // las 6+ queries por categoría.
+  let rawSeen = 0;
 
-  while (entries.length < limit) {
-    const gsrlimit = Math.min(limit - entries.length, 50); // máx por página para search
+  while (entries.length < limit && rawSeen < limit) {
+    const gsrlimit = Math.min(limit - rawSeen, 50); // máx por página para search
     const url = new URL(API);
     url.searchParams.set('action', 'query');
     url.searchParams.set('format', 'json');
@@ -164,6 +173,7 @@ export async function searchWikimedia(terms: string, limit: number): Promise<Sea
     const parsed = parseWikimediaResponse(body, fetchedAt);
     entries.push(...parsed.entries);
     discarded.push(...parsed.discarded);
+    rawSeen += parsed.entries.length + parsed.discarded.length;
 
     const next = body.continue?.gsroffset;
     if (next === undefined) break;
