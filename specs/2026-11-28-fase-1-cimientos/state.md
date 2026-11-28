@@ -1,5 +1,5 @@
 ---
-state: validated
+state: merged
 feature: fase-1-cimientos
 branch: main
 base: main

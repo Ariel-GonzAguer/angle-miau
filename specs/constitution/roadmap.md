@@ -4,9 +4,9 @@
 
 ## Phase 1 — Cimientos (repo + visor 3D de cabeza)
 
-- [ ] Repo scaffold Waku + React + TS + Tailwind v4 con build/typecheck/test OK en Netlify
-- [ ] Visor 3D con Three.js (chunk perezoso): modelo CC0 de cabeza/cráneo, girable por drag y sliders, estado pitch/yaw/roll accesible para la app
-- [ ] Página base con grid placeholder de resultados y atribución de ejemplo (estructura final de UI)
+- [x] Repo scaffold Waku + React + TS + Tailwind v4 con build/typecheck/test OK en Netlify
+- [x] Visor 3D con Three.js (chunk perezoso): modelo CC0 de cabeza/cráneo, girable por drag y sliders, estado pitch/yaw/roll accesible para la app
+- [x] Página base con grid placeholder de resultados y atribución de ejemplo (estructura final de UI)
 
 ## Phase 2 — Pipeline de ingesta (solo Wikimedia Commons + NASA)
 
