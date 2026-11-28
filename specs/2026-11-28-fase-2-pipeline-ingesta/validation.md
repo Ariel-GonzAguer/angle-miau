@@ -79,7 +79,7 @@ Veredicto inicial: **PARTIAL sin FAIL** (5 PASS + 2 PARTIAL, huecos de evidencia
    - La paginación profunda (11010 crudos vs ≈1000 nominal) es consecuencia del `limit` por **entradas aceptadas** (≈98% de crudos Wikimedia son PDF/DjVu/PNG) — documentada como assumption en requirements.md.
 5. **Idempotencia**: garantizada por diseño (regeneración completa desde cero, sin merges parciales — REQ-005); las dos corridas completas de esta fase (`ingest-full.log` EXIT=1 abortada por el guard sin pisar dataset; `ingest-full2.log` EXIT=0) no comparan artefactos entre sí porque la primera abortó antes de escribir — el caso del guard es en sí evidencia del comportamiento idempotente-seguro.
 
-Salvedad aceptada del validator sobre VAL-007: juicio visual del implementador con método/tolerancia explícitos; se pide al dueño confirmar visualmente 2–3 fotos de la tabla en la revisión previa al merge.
+Salvedad aceptada del validator sobre VAL-007: juicio visual del implementador con método/tolerancia explícitos. **R2 CERRADA (2026-11-28): el dueño confirmó visualmente 3 fotos de la tabla** (Duveneck yaw −37 tres cuartos izquierdo; S71-52262 casi frontal; jsc2024e009738 frontal) y aprobó el merge.
 
 ## Definition of done
 
