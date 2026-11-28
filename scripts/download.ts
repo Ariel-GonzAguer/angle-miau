@@ -20,26 +20,27 @@ const CONCURRENCY = 4;
 const PAUSE_MS = 200;
 const BACKOFF_MS = 600;
 
-/** Descarga un thumbnail con 1 reintento ante fallo de red. */
+/** Descarga un thumbnail con 1 reintento: rate limit (429, respetando
+ * Retry-After) y 5xx; 4xx definitivos no se reintentan. */
 async function fetchThumb(imageUrl: string): Promise<Buffer> {
-  const attempt = async (): Promise<Buffer> => {
-    const res = await fetch(imageUrl, { headers: { 'user-agent': DOWNLOAD_UA } });
-    // 429/5xx son retrazables; 4xx definitivos (salvo 429) no.
-    if (!res.ok) {
-      const retryable = res.status === 429 || res.status >= 500;
-      const err = new Error(`HTTP ${res.status}`) as Error & { retryable?: boolean };
-      err.retryable = retryable;
-      throw err;
+  for (let i = 0; ; i++) {
+    let res: Response;
+    try {
+      res = await fetch(imageUrl, { headers: { 'user-agent': DOWNLOAD_UA } });
+    } catch (err) {
+      if (i >= 1) throw err; // fallo de red: único reintento (REQ-003)
+      await new Promise((ok) => setTimeout(ok, BACKOFF_MS));
+      continue;
     }
-    return Buffer.from(await res.arrayBuffer());
-  };
-  try {
-    return await attempt();
-  } catch (err) {
-    const retryable = (err as { retryable?: boolean }).retryable ?? true;
-    if (!retryable) throw err;
-    await new Promise((ok) => setTimeout(ok, BACKOFF_MS));
-    return attempt(); // único reintento (REQ-003)
+    if (res.ok) return Buffer.from(await res.arrayBuffer());
+    const rateLimited = res.status === 429;
+    if (i >= 1 || (!rateLimited && res.status < 500)) {
+      throw new Error(`HTTP ${res.status}`);
+    }
+    // 429/5xx: esperar Retry-After (real en Wikimedia; ~30s) o backoff corto.
+    const wait = rateLimited ? (Number(res.headers.get('retry-after')) || 30) + 1 : BACKOFF_MS / 1000;
+    res.body?.cancel().catch(() => {});
+    await new Promise((ok) => setTimeout(ok, wait * 1000));
   }
 }
 
