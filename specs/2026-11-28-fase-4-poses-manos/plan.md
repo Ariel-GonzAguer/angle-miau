@@ -18,4 +18,4 @@
 - [ ] 3.1. Corrida completa de las tres categorías con dataset versionado y reporte por categoría
 - [ ] 3.2. Calibración de tolerancias por categoría según resultados del spot-check
 - [ ] 3.3. Spot-check manual: 5 fotos por categoría contra su categoría/preset (evidencia en validation.md)
-- [ ] 3.4. README actualizado (pipeline completo, categorías, cómo añadir presets)
+- [x] 3.4. README actualizado (pipeline completo, categorías, cómo añadir presets)
