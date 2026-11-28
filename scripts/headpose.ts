@@ -1,10 +1,11 @@
 /**
- * Estimación de pose de cabeza (REQ-004) con MediaPipe Face Landmarker.
+ * Estimación de pose de cabeza (REQ-004/F2) con MediaPipe Face Landmarker.
  *
- * Runtime decidido (ver plan.md TASK-003): Chromium headless vía Puppeteer.
+ * Runtime decidido (ver plan.md TASK-003/F2): Chromium headless vía Puppeteer.
  * El FaceLandmarker corre en el browser (su entorno nativo) y Node lo
- * controla: un server http efímero sirve el modelo, el WASM y los thumbs
- * desde `.cache/`, y un page reutilizado procesa todo el batch.
+ * controla. La infraestructura compartida (server efímero con allowlist,
+ * descarga de modelos, browser + página con import map) vive en
+ * `landmarker-harness.ts`, reutilizada por pose/hand landmarker (F4).
  *
  * Fórmulas de ángulos (documentadas por el REQ-004):
  *  - yaw:   posición horizontal del tip de la nariz (landmark 1) relativa al
@@ -24,10 +25,15 @@
  * z negativo hacia la cámara, misma escala que x. Trabajamos en píxeles
  * (x·w, y·h, −z·w) para ser invariantes al aspect ratio del thumbnail.
  */
-import { readFileSync, writeFileSync, existsSync, mkdirSync, cpSync } from 'node:fs';
-import { createServer, type Server } from 'node:http';
-import { extname, join } from 'node:path';
-import puppeteer, { type Browser, type Page } from 'puppeteer';
+import { join } from 'node:path';
+
+import {
+  ensureModel,
+  ensureWasm,
+  jpegSize,
+  launchLandmarkerPage,
+  type LandmarkBatchItem,
+} from './landmarker-harness.ts';
 import { clampPitch, clampRoll, clampYaw, roundAngle } from '../src/lib/angles.ts';
 
 /** Ángulos de pose en la convención del visor (grados enteros). */
@@ -55,23 +61,12 @@ export const POSE_CONFIDENCE_THRESHOLD = 0.5;
 /** Confianza proxy: distancia interocular en px que da confianza 1. */
 const INTEROCULAR_FULL_CONFIDENCE_PX = 48;
 
-const MIME: Record<string, string> = {
-  '.wasm': 'application/wasm',
-  '.mjs': 'text/javascript',
-  '.js': 'text/javascript',
-  '.html': 'text/html',
-  '.jpg': 'image/jpeg',
-  '.jpeg': 'image/jpeg',
-  '.png': 'image/png',
-  '.task': 'application/octet-stream',
-};
-
 /**
  * HTML del worker que corre en el browser. Import map con base http:
  * el file debe servirse por URL (page.setContent deja about:blank y el
  * import map falla). Se escribe en cada corrida a .cache/models/.
  */
-function landmarkerHtml(): string {
+function faceLandmarkerHtml(): string {
   return `<!doctype html><html><body>
 <script type="importmap">
 {"imports":{"@mediapipe/tasks-vision":"/node_modules/@mediapipe/tasks-vision/vision_bundle.mjs"}}
@@ -119,10 +114,7 @@ export interface PoseEstimator {
 }
 
 /** Item del batch de pose: id de entrada + fileName ya descargado. */
-export interface PoseBatchItem {
-  id: string;
-  fileName: string;
-}
+export type PoseBatchItem = LandmarkBatchItem;
 
 /** Resultado del batch: poses aceptadas y descartes, indexados por id. */
 export interface PoseBatchReport {
@@ -165,64 +157,17 @@ export async function createPoseEstimator(opts: {
   downloadModel?: boolean;
 } = {}): Promise<PoseEstimator> {
   const downloadModel = opts.downloadModel ?? true;
-  mkdirSync('.cache/models', { recursive: true });
-  mkdirSync('.cache/thumbs', { recursive: true });
 
   // Modelo oficial Face Landmarker (Apache 2.0) y WASM de tasks-vision.
-  if (!existsSync('.cache/models/face_landmarker.task') && downloadModel) {
-    const res = await fetch(
+  if (downloadModel) {
+    await ensureModel(
+      'face_landmarker.task',
       'https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task',
-      { headers: { 'user-agent': 'angleref-personal/0.1 (contacto en el repo)' } },
     );
-    if (!res.ok) throw new Error(`No se pudo descargar face_landmarker.task (HTTP ${res.status})`);
-    writeFileSync('.cache/models/face_landmarker.task', Buffer.from(await res.arrayBuffer()));
   }
-  if (!existsSync('.cache/models/wasm')) {
-    cpSync('node_modules/@mediapipe/tasks-vision/wasm', '.cache/models/wasm', { recursive: true });
-  }
-  writeFileSync('.cache/models/landmarker.html', landmarkerHtml());
+  ensureWasm();
 
-  // Server efímero con allowlist estricta: solo .cache/{models,thumbs} y el
-  // bundle/WASM de @mediapipe en node_modules. Sin path traversal (resuelve
-  // y verifica prefijo).
-  const ROOT = process.cwd();
-  const resolveServed = (url: string): string | null => {
-    const pathname = new URL(url, 'http://x').pathname;
-    if (pathname.startsWith('/node_modules/@mediapipe/')) {
-      return join(ROOT, pathname);
-    }
-    if (pathname.startsWith('/models/') || pathname.startsWith('/thumbs/') || pathname === '/probe.jpg') {
-      const resolved = join(ROOT, '.cache', pathname.slice(1));
-      return resolved.startsWith(join(ROOT, '.cache')) ? resolved : null;
-    }
-    return null;
-  };
-  const server: Server = createServer((req, res) => {
-    const file = resolveServed(req.url ?? '/');
-    if (!file) {
-      res.writeHead(403);
-      res.end();
-      return;
-    }
-    try {
-      const data = readFileSync(file);
-      res.writeHead(200, { 'content-type': MIME[extname(file)] ?? 'application/octet-stream' });
-      res.end(data);
-    } catch {
-      res.writeHead(404);
-      res.end();
-    }
-  });
-  await new Promise<void>((ok) => server.listen(0, '127.0.0.1', ok));
-  const base = `http://127.0.0.1:${(server.address() as { port: number }).port}`;
-
-  const browser: Browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox'] });
-  const page: Page = await browser.newPage();
-  // Silenciar logs del worker (TensorFlow Lite emite warnings benignos).
-  page.on('pageerror', (err) => {
-    console.error('[headpose] pageerror:', err instanceof Error ? err.message : String(err));
-  });
-  await page.goto(`${base}/models/landmarker.html`, { waitUntil: 'load' });
+  const { page, base, close } = await launchLandmarkerPage(faceLandmarkerHtml(), 'headpose');
 
   async function estimate(
     fileName: string,
@@ -292,34 +237,10 @@ export async function createPoseEstimator(opts: {
     return { ok: true, result: { angles, confidence: roundTo2(confidence) } };
   }
 
-  async function close(): Promise<void> {
-    await browser.close().catch(() => {});
-    await new Promise<void>((ok) => server.close(() => ok()));
-  }
-
   return { estimate, close };
 }
 
 /** Redondeo a 2 decimales para la confianza. */
 function roundTo2(n: number): number {
   return Math.round(n * 100) / 100;
-}
-
-/** Lee ancho/alto de un JPEG desde su header SOF (sin dependencias). */
-function jpegSize(path: string): { w: number; h: number } | null {
-  const buf = readFileSync(path);
-  if (buf[0] !== 0xff || buf[1] !== 0xd8) return null;
-  let off = 2;
-  while (off < buf.length - 8) {
-    if (buf[off] !== 0xff) {
-      off += 1;
-      continue;
-    }
-    const marker = buf[off + 1]!;
-    if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
-      return { h: buf.readUInt16BE(off + 5)!, w: buf.readUInt16BE(off + 7)! };
-    }
-    off += 2 + buf.readUInt16BE(off + 2)!;
-  }
-  return null;
 }
