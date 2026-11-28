@@ -30,7 +30,7 @@ Comparar la pose del visor con cada entrada del dataset y ordenar por cercanía.
 **Acceptance criteria**:
 
 - [ ] Un solo componente cliente agrupa visor + resultados: el estado de ángulos alimenta `searchByAngle` en vivo durante el drag (recalculo throttled a rAF, sin lag perceptible)
-- [ ] Grid de resultados reales: thumbnail hotlinkeado (`imageUrl` de Wikimedia/NASA, `loading="lazy"`, `decoding="async"`), autor, licencia y link a la página original en cada tarjeta (clic abre el original)
+- [ ] Grid de resultados reales: thumbnail local versionado (`imageUrl = "data/thumbs/<archivo>"`, servido por el propio sitio; cambio aprobado 2026-11-28, ver change log), `loading="lazy"`, `decoding="async"`, autor, licencia y link a la página original en cada tarjeta (clic abre el original)
 - [ ] Botón "Mostrar más" carga el siguiente chunk (24 por página)
 - [ ] El readout del visor sigue funcionando igual que en F1 (drag, sliders, teclado, reduced-motion)
 
@@ -54,12 +54,12 @@ Comparar la pose del visor con cada entrada del dataset y ordenar por cercanía.
 ## Clarifications
 
 - BLOCKING: 0 — resuelto en gate; la arquitectura (dataset estático + matching en cliente) deriva de las decisiones del dueño del 2026-11-28 (sitio estático en Netlify, sin funciones dinámicas innecesarias).
-- (IMPORTANT → resuelto como assumption) Los thumbnails ahora SÍ hacen requests a terceros (CDNs de Wikimedia/NASA): permitidos por diseño; siguen prohibidos los scripts, fuentes y trackers de terceros. Constitución actualizada en consecuencia.
+- (IMPORTANT → resuelto como assumption) Los thumbnails son servidos por el propio sitio desde `public/data/thumbs/` (versión del dueño, 2026-11-28): **cero requests a terceros** de cualquier tipo, igual que F1. Originalmente esta spec preveía hotlinking de CDNs; el cambio está registrado en el change log.
 - (OPTIONAL) Precarga del dataset: se hace al montar la página; si el dueño nota lentitud en su conexión, se puede mover a un prefetch en build (no en esta fase).
 
 ## Change log
 
-- (vacío — sin cambios post-aprobación)
+- 2026-11-28 (pre-implementación, aprobado por el dueño): REQ-003 actualizado — los thumbnails **no** se hotlinkean; el dataset de F2 sirve thumbs locales versionados (`imageUrl = "data/thumbs/<archivo>"`, decisión del dueño en F2 posterior a la escritura de esta spec). La tarjeta conserva lazy/async, `alt`, atribución y link al original; `onError` pasa a cubrir archivos faltantes del dataset. VAL-005 reformulado: **cero requests a terceros** (los thumbs se sirven del propio sitio), lo que restaura el criterio estricto de F1. TASK-003.2 y VAL-005 ajustados en consecuencia.
 
 ## Decisions
 

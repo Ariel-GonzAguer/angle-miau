@@ -22,7 +22,7 @@
 
 ### VAL-005 (ALL) — Terceros permitidos únicamente
 
-- [ ] En Network: los únicos requests externos son thumbnails de `upload.wikimedia.org` / `images-assets.nasa.gov`; cero scripts, fuentes o trackers de terceros
+- [ ] En Network: **cero requests a terceros** (los thumbnails se sirven del propio sitio desde `data/thumbs/`; cambio aprobado 2026-11-28); cero scripts, fuentes o trackers de terceros
 
 ## Manual checks
 

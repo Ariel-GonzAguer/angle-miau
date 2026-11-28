@@ -13,7 +13,7 @@
 ## TASK-003 (REQ-003) — Wire-up y grid real
 
 - [ ] 3.1. Isla cliente que agrupa visor + resultados: ángulos → `searchByAngle` throttled a rAF
-- [ ] 3.2. `ReferenceCard` real: thumbnail hotlinkeado lazy, autor, licencia, link al original, `alt` descriptivo, onError → placeholder CSS
+- [ ] 3.2. `ReferenceCard` real: thumbnail local versionado (`data/thumbs/`, cambio aprobado 2026-11-28) con lazy, autor, licencia, link al original, `alt` descriptivo, onError → placeholder CSS
 - [ ] 3.3. Paginación "Mostrar más" (24 por página) con foco gestionado al insertar tarjetas
 - [ ] 3.4. Readout y controles del visor intactos (regresión de F1: drag, sliders, teclado, reduced-motion)
 
