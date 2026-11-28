@@ -52,7 +52,7 @@ Extender el pipeline (F2) con detección de cuerpo (Pose Landmarker) y manos (Ha
 
 ## Change log
 
-- (vacío — sin cambios post-aprobación)
+- 2026-11-28 (pre-validación): **VAL-005 alineado a la decisión aprobada de thumbnails** — decía "solo thumbnails de los CDNs de las fuentes" (texto de F1, previo a la decisión de F2); ahora exige cero requests a terceros con thumbs servidos del propio sitio. Mismo cambio ya aprobado y aplicado en F3 (4a3edd5) y en la constitución (cb805d2); se registra acá por trazabilidad. Alcance: VAL-005 únicamente; los demás VALs intactos.
 
 ## Decisions
 

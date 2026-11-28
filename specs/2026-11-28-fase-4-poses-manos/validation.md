@@ -20,7 +20,7 @@
 
 ### VAL-005 (ALL) — Terceros permitidos únicamente
 
-- [ ] En Network: solo thumbnails de los CDNs de las fuentes; cero scripts/trackers de terceros
+- [ ] En Network: **cero requests a terceros** — los thumbnails se sirven del propio sitio desde `data/thumbs/` (decisión del dueño 2026-11-28, misma alineación aplicada a F3 en commit 4a3edd5 y a la constitución en cb805d2)
 
 ## Manual checks
 
