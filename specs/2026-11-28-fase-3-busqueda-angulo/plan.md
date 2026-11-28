@@ -2,8 +2,8 @@
 
 ## TASK-001 (REQ-001) — Matching por ángulo
 
-- [ ] 1.1. `src/lib/matching.ts`: `angleDistance` ponderada con wrap de yaw + `searchByAngle` con tolerancia, orden y offset/limit
-- [ ] 1.2. Tests: orden, wrap-around (175 vs −175 = 10°), tolerancia, paginación sin solapes
+- [x] 1.1. `src/lib/matching.ts`: `angleDistance` ponderada con wrap de yaw + `searchByAngle` con tolerancia, orden y offset/limit
+- [x] 1.2. Tests: orden, wrap-around (175 vs −175 = 10°), tolerancia, paginación sin solapes
 
 ## TASK-002 (REQ-002) — Carga del dataset
 
