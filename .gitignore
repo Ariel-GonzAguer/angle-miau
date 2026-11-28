@@ -10,3 +10,6 @@ src/pages.gen.ts
 coverage/
 .DS_Store
 Thumbs.db
+
+# Modelos WASM y thumbnails descargados en runtime por el pipeline (REQ-003/004)
+.cache/
