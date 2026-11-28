@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.netlify/
+.waku/
+src/pages.gen.ts
+.env
+.env.local
+.env.*.local
+*.log
+coverage/
+.DS_Store
+Thumbs.db

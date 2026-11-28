@@ -1,0 +1,57 @@
+/* Angle Ref Personal — Tailwind CSS v4 (sin tailwind.config.js ni plugins).
+ *
+ * Design tokens en `@theme`: Tailwind genera los utilities desde acá
+ * (`bg-ref-surface`, `text-ref-muted`, …). Todo color nuevo se declara en
+ * este bloque, nunca inline en los componentes.
+ *
+ * Tema oscuro pensado para convivir con un lienzo de dibujo: superficies
+ * neutras, acento frío y cero fuentes remotas (tipografía del sistema).
+ * Los colores llevan su ratio de contraste anotado (WCAG AA).
+ */
+@import 'tailwindcss';
+
+@theme {
+  /* ---- Color: tema oscuro neutro ---- */
+  --color-ref-bg: #14161a; /* fondo general */
+  --color-ref-surface: #1c2027; /* tarjetas y paneles */
+  --color-ref-surface-soft: #242a33; /* superficies internas/hover */
+  --color-ref-ink: #e9ecf2; /* texto principal — 13.5:1 sobre surface */
+  --color-ref-muted: #a7b0c0; /* texto secundario — 7.1:1 sobre surface */
+  --color-ref-accent: #8db2ff; /* acento/links — 8.0:1 sobre surface */
+  --color-ref-border: #333b48; /* bordes discretos */
+  --color-ref-placeholder-a: #2c3442; /* degradé del thumbnail placeholder */
+  --color-ref-placeholder-b: #1f2530;
+
+  /* ---- Tipografía: familia del sistema ---- */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Escala: caption para metadatos de atribución y ayudas. */
+  --text-caption: 0.75rem;
+}
+
+/* Componentes compartidos: la poca "chapa" repetida vive acá para no
+   duplicar cadenas de utilities en cada tarjeta/slider. */
+@layer components {
+  .panel {
+    @apply rounded-xl border border-ref-border bg-ref-surface;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg border border-ref-border
+      bg-ref-surface-soft px-3 py-2 text-sm font-medium text-ref-ink
+      transition-colors hover:border-ref-accent focus-visible:outline-2
+      focus-visible:outline-offset-2 focus-visible:outline-ref-accent;
+  }
+
+  .slider {
+    @apply h-2 w-full cursor-pointer appearance-none rounded-full bg-ref-surface-soft
+      accent-ref-accent focus-visible:outline-2 focus-visible:outline-offset-2
+      focus-visible:outline-ref-accent;
+  }
+
+  /* Placeholder del thumbnail: textura CSS, cero imágenes externas. */
+  .thumb-placeholder {
+    background: linear-gradient(135deg, var(--color-ref-placeholder-a), var(--color-ref-placeholder-b));
+  }
+}
