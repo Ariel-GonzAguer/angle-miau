@@ -1,0 +1,427 @@
+[
+  {
+    "id": "Hans Baldung Grien - Portrait of a Man - Google Art Project.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hans_Baldung_Grien_-_Portrait_of_a_Man_-_Google_Art_Project.jpg",
+    "imageUrl": "data/thumbs/Hans_Baldung_Grien_-_Portrait_of_a_Man_-_Google_Art_Project.jpg",
+    "author": "Hans Baldung Grien",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:48:52.512Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": -31,
+      "roll": -13
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Close-up portrait of a man looking down while playing a saxophone,.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Close-up_portrait_of_a_man_looking_down_while_playing_a_saxophone,.jpg",
+    "imageUrl": "data/thumbs/Close-up_portrait_of_a_man_looking_down_while_playing_a_saxophone_.jpg",
+    "author": "Allen Lubitz",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:48:52.512Z",
+    "angles": {
+      "pitch": -23,
+      "yaw": -9,
+      "roll": 9
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Profile Photographic Portrait of Blonde Young Woman.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Profile_Photographic_Portrait_of_Blonde_Young_Woman.jpg",
+    "imageUrl": "data/thumbs/Profile_Photographic_Portrait_of_Blonde_Young_Woman.jpg",
+    "author": "Elmo Love from Fort Lauderdale, United States",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:48:57.805Z",
+    "angles": {
+      "pitch": 1,
+      "yaw": -65,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "John Jay (Gilbert Stuart portrait).jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Jay_(Gilbert_Stuart_portrait).jpg",
+    "imageUrl": "data/thumbs/John_Jay__Gilbert_Stuart_portrait_.jpg",
+    "author": "Gilbert Stuart",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:03.094Z",
+    "angles": {
+      "pitch": 0,
+      "yaw": 39,
+      "roll": -1
+    },
+    "poseConfidence": 0.77
+  },
+  {
+    "id": "Ford Madox Brown - Portrait- Head Study of Daniel Casey (Three-quarter View) - Google Art Project.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_Portrait-_Head_Study_of_Daniel_Casey_(Three-quarter_View)_-_Google_Art_Project.jpg",
+    "imageUrl": "data/thumbs/Ford_Madox_Brown_-_Portrait-_Head_Study_of_Daniel_Casey__Three-quarter_View__-_Google_Art_Project.jpg",
+    "author": "Ford Madox Brown",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:03.094Z",
+    "angles": {
+      "pitch": -20,
+      "yaw": -37,
+      "roll": 0
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Oscar Wilde by Napoleon Sarony. Three-quarter-length photograph, seated.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated.jpg",
+    "imageUrl": "data/thumbs/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph__seated.jpg",
+    "author": "Napoleon Sarony / Adam Cuerden",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:03.094Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": -16,
+      "roll": 8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Margaret Sarah Carpenter - Selina, Lady Fitzwygram.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Margaret_Sarah_Carpenter_-_Selina,_Lady_Fitzwygram.jpg",
+    "imageUrl": "data/thumbs/Margaret_Sarah_Carpenter_-_Selina__Lady_Fitzwygram.jpg",
+    "author": "Margaret Sarah Carpenter (Salisbury 1793-1872 London)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:08.383Z",
+    "angles": {
+      "pitch": -11,
+      "yaw": -21,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of Archibald Campbell, 3rd Duke of Argyll by Allan Ramsay.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Archibald_Campbell,_3rd_Duke_of_Argyll_by_Allan_Ramsay.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_Archibald_Campbell__3rd_Duke_of_Argyll_by_Allan_Ramsay.jpg",
+    "author": "Allan Ramsay",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:08.383Z",
+    "angles": {
+      "pitch": -8,
+      "yaw": -25,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Konstantin Makovsky – Woman In A National Costume.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Konstantin_Makovsky_%E2%80%93_Woman_In_A_National_Costume.jpg",
+    "imageUrl": "data/thumbs/Konstantin_Makovsky___Woman_In_A_National_Costume.jpg",
+    "author": "Konstantin Makovsky",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:08.383Z",
+    "angles": {
+      "pitch": 0,
+      "yaw": 27,
+      "roll": -11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "Portrait of a Woman; (reverse, now covered by relining canvas) Study of a Child's Head MET DP162141.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Woman;_(reverse,_now_covered_by_relining_canvas)_Study_of_a_Child%27s_Head_MET_DP162141.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_a_Woman___reverse__now_covered_by_relining_canvas__Study_of_a_Child_s_Head_MET_DP162141.jpg",
+    "author": "John Hoppner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:20.550Z",
+    "angles": {
+      "pitch": 5,
+      "yaw": 44,
+      "roll": 9
+    },
+    "poseConfidence": 0.98
+  },
+  {
+    "id": "Portrait of a Woman; (reverse, now covered by relining canvas) Study of a Child's Head MET DP162141FXD.jpg",
+    "source": "wikimedia",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Woman;_(reverse,_now_covered_by_relining_canvas)_Study_of_a_Child%27s_Head_MET_DP162141FXD.jpg",
+    "imageUrl": "data/thumbs/Portrait_of_a_Woman___reverse__now_covered_by_relining_canvas__Study_of_a_Child_s_Head_MET_DP162141FXD.jpg",
+    "author": "John Hoppner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:20.550Z",
+    "angles": {
+      "pitch": 3,
+      "yaw": 43,
+      "roll": 10
+    },
+    "poseConfidence": 0.97
+  },
+  {
+    "id": "s64-31845",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s64-31845",
+    "imageUrl": "data/thumbs/s64-31845.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "angles": {
+      "pitch": -10,
+      "yaw": -7,
+      "roll": -8
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s90-38573",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s90-38573",
+    "imageUrl": "data/thumbs/s90-38573.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "angles": {
+      "pitch": 2,
+      "yaw": -1,
+      "roll": 11
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S84-40242",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S84-40242",
+    "imageUrl": "data/thumbs/S84-40242.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": 5,
+      "roll": -2
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S84-40233",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S84-40233",
+    "imageUrl": "data/thumbs/S84-40233.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": 5,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "S90-45137",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/S90-45137",
+    "imageUrl": "data/thumbs/S90-45137.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": 4,
+      "roll": -4
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s84-37915",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s84-37915",
+    "imageUrl": "data/thumbs/s84-37915.jpg",
+    "author": "N/A",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:25.843Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": 27,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "sts064-30-006",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/sts064-30-006",
+    "imageUrl": "data/thumbs/sts064-30-006.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:31.374Z",
+    "angles": {
+      "pitch": -13,
+      "yaw": -28,
+      "roll": 36
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "sts060-31-009",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/sts060-31-009",
+    "imageUrl": "data/thumbs/sts060-31-009.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:31.374Z",
+    "angles": {
+      "pitch": -12,
+      "yaw": 8,
+      "roll": 5
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e074497",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e074497",
+    "imageUrl": "data/thumbs/jsc2025e074497.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": 9,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s64-36908",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s64-36908",
+    "imageUrl": "data/thumbs/s64-36908.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "angles": {
+      "pitch": -17,
+      "yaw": 9,
+      "roll": -3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2024e062537",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2024e062537",
+    "imageUrl": "data/thumbs/jsc2024e062537.jpg",
+    "author": "NASA/PHOTO        BILL STAFFORD",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "angles": {
+      "pitch": -3,
+      "yaw": 27,
+      "roll": 3
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "s90-46441",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/s90-46441",
+    "imageUrl": "data/thumbs/s90-46441.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "angles": {
+      "pitch": -4,
+      "yaw": -3,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e033524",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e033524",
+    "imageUrl": "data/thumbs/jsc2025e033524.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "angles": {
+      "pitch": -7,
+      "yaw": -7,
+      "roll": -1
+    },
+    "poseConfidence": 1
+  },
+  {
+    "id": "jsc2025e033530",
+    "source": "nasa",
+    "pageUrl": "https://images.nasa.gov/details/jsc2025e033530",
+    "imageUrl": "data/thumbs/jsc2025e033530.jpg",
+    "author": "NASA",
+    "license": "Public Domain (NASA)",
+    "licenseUrl": "",
+    "category": "heads",
+    "fetchedAt": "2026-11-28T03:49:36.905Z",
+    "angles": {
+      "pitch": -6,
+      "yaw": 9,
+      "roll": 1
+    },
+    "poseConfidence": 1
+  }
+]

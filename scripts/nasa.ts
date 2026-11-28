@@ -75,14 +75,21 @@ export function parseNasaResponse(
   return { entries, discarded };
 }
 
+/** Resultado de una búsqueda: entradas aceptadas + descartes motivados. */
+export interface SearchResult {
+  entries: DatasetEntry[];
+  discarded: { id: string; reason: string }[];
+}
+
 /** Busca en NASA Images y normaliza. Pagina por `page` hasta `limit`. */
-export async function searchNasa(terms: string, limit: number): Promise<DatasetEntry[]> {
+export async function searchNasa(terms: string, limit: number): Promise<SearchResult> {
   const fetchedAt = new Date().toISOString();
-  const all: DatasetEntry[] = [];
+  const entries: DatasetEntry[] = [];
+  const discarded: { id: string; reason: string }[] = [];
   const pageSize = Math.min(limit, 100);
   let page = 1;
 
-  while (all.length < limit) {
+  while (entries.length < limit) {
     const url = new URL(API);
     url.searchParams.set('q', terms);
     url.searchParams.set('media_type', 'image');
@@ -95,13 +102,14 @@ export async function searchNasa(terms: string, limit: number): Promise<DatasetE
     }
     const body = (await res.json()) as NasaResponse;
     const items = body.collection?.items ?? [];
-    const { entries } = parseNasaResponse(body, fetchedAt);
-    all.push(...entries);
+    const parsed = parseNasaResponse(body, fetchedAt);
+    entries.push(...parsed.entries);
+    discarded.push(...parsed.discarded);
 
     // Página vacía o incompleta → no hay más resultados.
     if (items.length === 0 || items.length < pageSize) break;
     page += 1;
     await new Promise((ok) => setTimeout(ok, 200));
   }
-  return all.slice(0, limit);
+  return { entries: entries.slice(0, limit), discarded };
 }

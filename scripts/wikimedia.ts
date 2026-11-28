@@ -102,14 +102,39 @@ export function parseWikimediaResponse(
   return { entries, discarded };
 }
 
+/** Resultado de una búsqueda: entradas aceptadas + descartes motivados. */
+export interface SearchResult {
+  entries: DatasetEntry[];
+  discarded: { id: string; reason: string }[];
+}
+
+/**
+ * fetch con cortesía de rate: ante 429/5xx respeta Retry-After (header de
+ * Wikimedia; ~30s desde IPs de datacenter) y reintenta hasta 3 veces.
+ * Los 4xx definitivos fallan directo.
+ */
+async function politeFetch(url: URL): Promise<Response> {
+  for (let i = 0; ; i++) {
+    const res = await fetch(url, { headers: { 'user-agent': WIKIMEDIA_UA } });
+    if (res.status !== 429 && res.status < 500) return res;
+    if (i >= 3) throw new Error(`Wikimedia API HTTP ${res.status} (tras 3 reintentos de rate limit)`);
+    // Retry-After en segundos; fallback 30s (lo observado en la práctica).
+    const wait = (Number(res.headers.get('retry-after')) || 30) + 1;
+    console.warn(`[wikimedia] HTTP ${res.status}: esperando ${wait}s (intento ${i + 1}/3)…`);
+    res.body?.cancel().catch(() => {});
+    await new Promise((ok) => setTimeout(ok, wait * 1000));
+  }
+}
+
 /** Busca en Commons y normaliza. Pagina con gsroffset hasta `limit`. */
-export async function searchWikimedia(terms: string, limit: number): Promise<DatasetEntry[]> {
+export async function searchWikimedia(terms: string, limit: number): Promise<SearchResult> {
   const fetchedAt = new Date().toISOString();
-  const all: DatasetEntry[] = [];
+  const entries: DatasetEntry[] = [];
+  const discarded: { id: string; reason: string }[] = [];
   let offset: number | undefined;
 
-  while (all.length < limit) {
-    const gsrlimit = Math.min(limit - all.length, 50); // máx por página para search
+  while (entries.length < limit) {
+    const gsrlimit = Math.min(limit - entries.length, 50); // máx por página para search
     const url = new URL(API);
     url.searchParams.set('action', 'query');
     url.searchParams.set('format', 'json');
@@ -123,13 +148,11 @@ export async function searchWikimedia(terms: string, limit: number): Promise<Dat
     url.searchParams.set('iiprop', 'url|extmetadata|mime');
     url.searchParams.set('iiurlwidth', '400');
 
-    const res = await fetch(url, { headers: { 'user-agent': WIKIMEDIA_UA } });
-    if (!res.ok) {
-      throw new Error(`Wikimedia API HTTP ${res.status} para "${terms}"`);
-    }
+    const res = await politeFetch(url);
     const body = (await res.json()) as WikimediaResponse;
-    const { entries } = parseWikimediaResponse(body, fetchedAt);
-    all.push(...entries);
+    const parsed = parseWikimediaResponse(body, fetchedAt);
+    entries.push(...parsed.entries);
+    discarded.push(...parsed.discarded);
 
     const next = body.continue?.gsroffset;
     if (next === undefined) break;
@@ -138,5 +161,9 @@ export async function searchWikimedia(terms: string, limit: number): Promise<Dat
     // Cortesía con la API: pausa breve entre páginas consecutivas.
     await new Promise((ok) => setTimeout(ok, 200));
   }
-  return all.slice(0, limit);
+  return {
+    entries: entries.slice(0, limit),
+    // Los descartes sobrantes de la última página no afectan el corte.
+    discarded,
+  };
 }

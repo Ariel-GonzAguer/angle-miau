@@ -80,11 +80,12 @@ Para cada thumbnail: detectar rostro, calcular pitch/yaw/roll desde los landmark
 
 ## Change log
 
-- (vacío — sin cambios post-aprobación)
+- 2026-11-28 — REQ-005 ampliado: los thumbs aceptados se publican en `public/data/thumbs/` y **se versionan** (`imageUrl = "data/thumbs/<archivo>"`). Motivo: el REQ definió dónde vive `dataset.json` pero no cómo la web (F3) muestra las fotos; el dueño eligió versionar los thumbs (~20MB en git) sobre URLs remotas (hotlinking a Commons) o copia sin versionar. Alcance: `ingest.ts` publica los thumbs, la suite de integridad valida su existencia. VALs afectados: ninguno invalidado — se amplía la evidencia de los VAL de REQ-005. Decisión aprobada por el dueño en sesión.
 
 ## Decisions
 
 - **Dataset en `public/data/`**: sirve estático desde Netlify sin funciones; el repo versiona el resultado para que la web funcione clon-and-run.
+- **Thumbs versionados (2026-11-28, gap del REQ-005)**: `public/data/thumbs/` se versiona junto al dataset; `imageUrl` apunta a `data/thumbs/<archivo sanitizado>`. Sin hotlinking; clon-and-run literal. Aprobado por el dueño.
 - **Regeneración completa por corrida**: evita estados mixtos entre corridas con queries distintas; el reporte conserva la trazabilidad de lo descartado.
 - **Sin keys, sin `.env`**: coherente con la decisión del dueño; el pipeline corre con `pnpm ingest` a secas.
 

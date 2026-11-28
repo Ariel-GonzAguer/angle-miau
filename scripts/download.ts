@@ -43,6 +43,14 @@ async function fetchThumb(imageUrl: string): Promise<Buffer> {
   }
 }
 
+/** Nombre de archivo estable y seguro para el thumb de una entrada. */
+export function thumbFileName(id: string): string {
+  const sanitized = id.replace(/[^A-Za-z0-9._-]/g, '_');
+  // Los ids de Wikimedia ya terminan en su extensión real (.jpg); los de
+  // NASA no — se la agregamos para que todos los thumbs queden uniformes.
+  return /\.(jpe?g|png)$/i.test(sanitized) ? sanitized : `${sanitized}.jpg`;
+}
+
 /**
  * Descarga los thumbnails de `entries` con pool de 4 workers y pausa entre
  * ráfagas. Los archivos quedan como `<id sanitizado>.jpg` (los ids de
@@ -55,7 +63,7 @@ export async function downloadThumbs(
   mkdirSync(dir, { recursive: true });
   const report: DownloadReport = { ok: [], failed: [] };
   const queue = [...entries];
-  const fileNameOf = (id: string): string => `${id.replace(/[^A-Za-z0-9._-]/g, '_')}.jpg`;
+  const fileNameOf = thumbFileName;
 
   async function worker(): Promise<void> {
     while (queue.length > 0) {
