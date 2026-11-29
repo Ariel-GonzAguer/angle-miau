@@ -201,65 +201,71 @@ function presetVector(
  * forma relativa importa. En la convención de MediaPipe, el lado izquierdo
  * del sujeto (11/13/23/25) aparece a la derecha de pantalla.
  */
+/**
+ * Presets de pose en unidades corporativas (ancladas a la cadera media):
+ * x lateral, y hacia abajo, z profundidad; torso hip→hombro ≈ muslo ≈ 1.
+ * Escala-invariantes: la persona puede ocupar cualquier proporción del
+ * cuadro y el vector no cambia (el coseno sólo compara proporciones).
+ */
 export const POSE_PRESETS: readonly SimilarityPreset[] = [
   {
     id: 'de-pie',
     label: 'De pie',
     vector: presetVector([
-      [0.59, 0.30, 0], [0.41, 0.30, 0], // hombros
-      [0.61, 0.44, 0], [0.39, 0.44, 0], // codos
-      [0.56, 0.55, 0], [0.44, 0.55, 0], // caderas
-      [0.56, 0.75, 0], [0.44, 0.75, 0], // rodillas
+      [0.13, -0.95, 0], [-0.13, -0.95, 0], // hombros
+      [0.15, -0.45, 0], [-0.15, -0.45, 0], // codos
+      [0.06, 0, 0], [-0.06, 0, 0], // caderas
+      [0.07, 1.0, 0], [-0.07, 1.0, 0], // rodillas
     ]),
   },
   {
     id: 'sentado',
     label: 'Sentado',
     vector: presetVector([
-      [0.58, 0.32, 0], [0.42, 0.32, 0],
-      [0.60, 0.46, 0], [0.40, 0.46, 0],
-      [0.56, 0.58, 0], [0.44, 0.58, 0],
-      [0.60, 0.56, 0.12], [0.48, 0.56, 0.12], // rodillas al frente (z+)
+      [0.13, -0.95, 0], [-0.13, -0.95, 0],
+      [0.15, -0.5, 0], [-0.15, -0.5, 0],
+      [0.06, 0, 0], [-0.06, 0, 0],
+      [0.11, -0.1, 0.55], [-0.11, -0.1, 0.55], // rodillas al frente (z+)
     ]),
   },
   {
     id: 'brazos-arriba',
     label: 'Brazos arriba',
     vector: presetVector([
-      [0.58, 0.32, 0], [0.42, 0.32, 0],
-      [0.64, 0.20, 0], [0.36, 0.20, 0], // codos por encima de hombros
-      [0.56, 0.56, 0], [0.44, 0.56, 0],
-      [0.56, 0.76, 0], [0.44, 0.76, 0],
+      [0.13, -0.95, 0], [-0.13, -0.95, 0],
+      [0.18, -1.4, 0], [-0.18, -1.4, 0], // codos por encima de hombros
+      [0.06, 0, 0], [-0.06, 0, 0],
+      [0.07, 1.0, 0], [-0.07, 1.0, 0],
     ]),
   },
   {
     id: 'caminando',
     label: 'Caminando',
     vector: presetVector([
-      [0.58, 0.30, 0], [0.42, 0.30, 0],
-      [0.62, 0.44, 0.03], [0.38, 0.44, -0.03],
-      [0.55, 0.55, 0], [0.45, 0.55, 0],
-      [0.60, 0.74, 0.10], [0.40, 0.72, -0.10], // piernas alternadas
+      [0.13, -0.95, 0], [-0.13, -0.95, 0],
+      [0.17, -0.45, 0.03], [-0.13, -0.45, -0.03],
+      [0.06, 0, 0], [-0.06, 0, 0],
+      [0.12, 0.9, 0.18], [-0.1, 1.0, -0.18], // piernas alternadas
     ]),
   },
   {
     id: 'reclinado',
     label: 'Reclinado',
     vector: presetVector([
-      [0.34, 0.42, 0], [0.36, 0.50, 0], // torso diagonal (cabeza a la izquierda)
-      [0.42, 0.52, 0], [0.44, 0.58, 0],
-      [0.52, 0.60, 0], [0.54, 0.66, 0],
-      [0.66, 0.62, 0.08], [0.68, 0.70, 0.08],
+      [-0.55, -0.6, 0], [-0.57, -0.55, 0], // torso diagonal (cabeza a la izquierda)
+      [-0.25, -0.2, 0], [-0.23, -0.15, 0],
+      [0.06, 0, 0], [0.08, 0.05, 0],
+      [0.55, 0.15, 0.08], [0.6, 0.2, 0.08], // piernas hacia la derecha
     ]),
   },
   {
     id: 'agachado',
     label: 'Agachado',
     vector: presetVector([
-      [0.58, 0.55, 0], [0.42, 0.55, 0], // hombros bajos
-      [0.62, 0.68, 0.02], [0.38, 0.68, 0.02],
-      [0.55, 0.72, 0], [0.45, 0.72, 0], // caderas muy bajas
-      [0.60, 0.66, 0.14], [0.40, 0.66, 0.14], // rodillas al frente y arriba
+      [0.11, -0.55, 0], [-0.11, -0.55, 0], // hombros bajos
+      [0.13, -0.2, 0.02], [-0.11, -0.2, 0.02],
+      [0.06, 0, 0], [-0.06, 0, 0], // caderas
+      [0.1, 0.25, 0.5], [-0.08, 0.25, 0.5], // rodillas al frente y arriba
     ]),
   },
 ] as const;

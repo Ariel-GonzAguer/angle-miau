@@ -119,6 +119,11 @@ function round3(n: number): number {
   return Math.round(n * 1000) / 1000;
 }
 
+/** Clamp a 0..1 para coordenadas de imagen (x, y). */
+function clamp01(n: number): number {
+  return Math.min(1, Math.max(0, round3(n)));
+}
+
 /** Redondeo a 2 decimales para la confianza. */
 function round2(n: number): number {
   return Math.round(n * 100) / 100;
@@ -204,8 +209,11 @@ export async function createPoseBodyEstimator(opts: {
     }
 
     const landmarks: PoseLandmark[] = raw.slice(0, 33).map((l) => ({
-      x: round3(l.x),
-      y: round3(l.y),
+      // x/y clampados a 0..1 (MediaPipe extrapola levemente landmarks al
+      // borde del cuadro — la spec pide coordenadas 0..1); z queda crudo:
+      // es profundidad relativa a la cadera media y puede ser negativa.
+      x: clamp01(l.x),
+      y: clamp01(l.y),
       z: round3(l.z),
     }));
     return { ok: true, result: { landmarks, poseConfidence: round2(poseConfidence) } };

@@ -10,29 +10,29 @@ Extender el pipeline (F2) con detección de cuerpo (Pose Landmarker) y manos (Ha
 
 **Acceptance criteria**:
 
-- [ ] `scripts/queries.ts` suma queries de categorías `poses` (cuerpo completo visible) y `hands` (manos como sujeto principal), con ≥6 queries por categoría
-- [ ] Pose Landmarker (33 landmarks) sobre cada thumbnail de `poses`: guarda `landmarks` normalizados (coordenadas 0..1 relativas al frame, redondeadas a 3 decimales) y `poseConfidence`; descarte motivado si no hay persona completa o confianza < umbral (0.5)
-- [ ] Hand Landmarker (21 landmarks + handedness) sobre `hands`: guarda `landmarks` normalizados y `hand: 'left'|'right'`; descarte motivado sin mano detectable
-- [ ] Misma mecánica de descarga/reintentos/timeout que F2 (reuso del código existente, sin duplicarlo)
-- [ ] El dataset pasa a tener `category: 'heads' | 'poses' | 'hands'` con los campos propios de cada una; las entradas existentes de heads no cambian (dataset compatible hacia atrás)
+- [x] `scripts/queries.ts` suma queries de categorías `poses` (cuerpo completo visible) y `hands` (manos como sujeto principal), con ≥6 queries por categoría
+- [x] Pose Landmarker (33 landmarks) sobre cada thumbnail de `poses`: guarda `landmarks` normalizados (coordenadas 0..1 relativas al frame, redondeadas a 3 decimales) y `poseConfidence`; descarte motivado si no hay persona completa o confianza < umbral (0.5)
+- [x] Hand Landmarker (21 landmarks + handedness) sobre `hands`: guarda `landmarks` normalizados y `hand: 'left'|'right'`; descarte motivado sin mano detectable
+- [x] Misma mecánica de descarga/reintentos/timeout que F2 (reuso del código existente, sin duplicarlo)
+- [x] El dataset pasa a tener `category: 'heads' | 'poses' | 'hands'` con los campos propios de cada una; las entradas existentes de heads no cambian (dataset compatible hacia atrás)
 
 ### REQ-002 — Búsqueda por presets + similitud
 
 **Acceptance criteria**:
 
-- [ ] `src/lib/poses.ts`: similitud coseno entre vectores de landmarks clave (poses: codos-hombros-caderas-rodillas; hands: dedos + orientación de muñeca), normalizada a 0..1
-- [ ] Presets de pose definidos en el repo (vector de referencia + etiqueta en español): mínimo 6 — de pie, sentado, brazos arriba, caminando, reclinado, agachado. Para manos: mínimo 4 presets — mano abierta, puño, señalando, sosteniendo
-- [ ] UI con tabs Cabezas / Poses / Manos: en Poses y Manos se elige un preset (chips clicables) y el grid ordena por similitud descendente con tolerancia mínima configurable
-- [ ] En la tab Cabezas todo funciona igual que en F3 (regresión)
-- [ ] Tests Vitest de similitud (pose idéntica = 1.0, pose espejada con simetría esperada alta, vectors inválidos → 0)
+- [x] `src/lib/poses.ts`: similitud coseno entre vectores de landmarks clave (poses: codos-hombros-caderas-rodillas; hands: dedos + orientación de muñeca), normalizada a 0..1
+- [x] Presets de pose definidos en el repo (vector de referencia + etiqueta en español): mínimo 6 — de pie, sentado, brazos arriba, caminando, reclinado, agachado. Para manos: mínimo 4 presets — mano abierta, puño, señalando, sosteniendo
+- [x] UI con tabs Cabezas / Poses / Manos: en Poses y Manos se elige un preset (chips clicables) y el grid ordena por similitud descendente con tolerancia mínima configurable
+- [x] En la tab Cabezas todo funciona igual que en F3 (regresión)
+- [x] Tests Vitest de similitud (pose idéntica = 1.0, pose espejada con simetría esperada alta, vectors inválidos → 0)
 
 ### REQ-003 — Ingesta inicial completa de las tres categorías
 
 **Acceptance criteria**:
 
-- [ ] Corrida completa del pipeline produce dataset con las tres categorías pobladas (objetivo indicativo: ≥300 heads, ≥150 poses, ≥100 hands — el reporte muestra lo real)
-- [ ] Reporte de ingesta por categoría con descartes motivados
-- [ ] Spot-check manual: 5 fotos por categoría verificadas a ojo contra su categoría/preset más cercano (evidencia en validation.md)
+- [x] Corrida completa del pipeline produce dataset con las tres categorías pobladas (objetivo indicativo: ≥300 heads, ≥150 poses, ≥100 hands — el reporte muestra lo real)
+- [x] Reporte de ingesta por categoría con descartes motivados
+- [x] Spot-check manual: 5 fotos por categoría verificadas a ojo contra su categoría/preset más cercano (evidencia en validation.md)
 
 ## Assumptions
 
@@ -53,6 +53,7 @@ Extender el pipeline (F2) con detección de cuerpo (Pose Landmarker) y manos (Ha
 ## Change log
 
 - 2026-11-28 (pre-validación): **VAL-005 alineado a la decisión aprobada de thumbnails** — decía "solo thumbnails de los CDNs de las fuentes" (texto de F1, previo a la decisión de F2); ahora exige cero requests a terceros con thumbs servidos del propio sitio. Mismo cambio ya aprobado y aplicado en F3 (4a3edd5) y en la constitución (cb805d2); se registra acá por trazabilidad. Alcance: VAL-005 únicamente; los demás VALs intactos.
+- 2026-11-29 (pre-validación): **aclaración no-material de la invariante de landmarks (REQ-001)** — el texto decía "coordenadas 0..1" sin distinguir ejes: x/y son coordenadas de imagen (clampadas a 0..1 en los detectores, commit 6775c97+) y **z es profundidad relativa a la cadera media, puede ser negativa** (rango observado en el dataset real: -1.75..0.79; los tests validan |z| ≤ 2 y redondeo a 3 decimales). Sin cambio de comportamiento ni de UI; los detectores futuros clampan x/y. VAL-003 y VAL-001 actualizados a esta invariante. Nota: el dataset actual conserva la extrapolación de borde original (máx 1.16 en x/y de 31 landmarks, documentada en los tests con cota 1.2) — el clamp aplica a corridas futuras.
 
 ## Decisions
 

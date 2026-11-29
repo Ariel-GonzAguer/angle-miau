@@ -115,6 +115,11 @@ function round3(n: number): number {
   return Math.round(n * 1000) / 1000;
 }
 
+/** Clamp a 0..1 para coordenadas de imagen (x, y). */
+function clamp01(n: number): number {
+  return Math.min(1, Math.max(0, round3(n)));
+}
+
 /**
  * Corre el batch de manos sobre los thumbnails descargados, secuencialmente
  * con un solo browser/landmarker.
@@ -183,7 +188,8 @@ export async function createHandEstimator(opts: {
     return {
       ok: true,
       result: {
-        landmarks: raw.landmarks.map((l) => ({ x: round3(l.x), y: round3(l.y), z: round3(l.z) })),
+        // x/y clampados a 0..1 (ver pose-landmark.ts); z es profundidad.
+        landmarks: raw.landmarks.map((l) => ({ x: clamp01(l.x), y: clamp01(l.y), z: round3(l.z) })),
         hand: raw.hand,
       },
     };

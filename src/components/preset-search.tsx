@@ -27,8 +27,17 @@ import { ReferenceGrid, type ReferenceItem } from './reference-grid';
 
 /** Tamaño de página idéntico a la tab Cabezas. */
 const PAGE_SIZE = 24;
-/** Similitud mínima default (moderada: el spot-check de 3.2 la calibra). */
-const DEFAULT_MIN_SIMILARITY = 0.6;
+
+/**
+ * Rangos del slider de similitud por categoría (calibrados contra las
+ * distribuciones reales del dataset v2 — TASK-003.2): las poses viven en
+ * una banda más estrecha (0.45-0.85 con presets en unidades corporativas)
+ * que las manos (0.15-0.95).
+ */
+const SLIDER_BY_CATEGORY: Record<Category, { min: number; max: number; step: number; def: number }> = {
+  poses: { min: 0.45, max: 0.8, step: 0.05, def: 0.55 },
+  hands: { min: 0.15, max: 0.95, step: 0.05, def: 0.6 },
+};
 
 type Category = 'poses' | 'hands';
 
@@ -55,14 +64,15 @@ function similarityOf(entry: DatasetEntry, category: Category, preset: Similarit
 export function PresetSearch({ category, entries }: { category: Category; entries: DatasetEntry[] }) {
   const presets = category === 'poses' ? POSE_PRESETS : HAND_PRESETS;
   const [presetId, setPresetId] = useState(presets[0]!.id);
-  const [minSimilarity, setMinSimilarity] = useState(DEFAULT_MIN_SIMILARITY);
+  const [minSimilarity, setMinSimilarity] = useState(SLIDER_BY_CATEGORY[category].def);
   const [visible, setVisible] = useState(PAGE_SIZE);
   const gridSectionRef = useRef<HTMLDivElement>(null);
   const pendingFocusRef = useRef<number | null>(null);
 
-  // Si cambia la categoría, el primer preset de la nueva lista.
+  // Si cambia la categoría, el primer preset de la nueva lista y su slider.
   useEffect(() => {
     setPresetId((current) => (presets.some((p) => p.id === current) ? current : presets[0]!.id));
+    setMinSimilarity(SLIDER_BY_CATEGORY[category].def);
     setVisible(PAGE_SIZE);
   }, [category, presets]);
 
@@ -133,9 +143,9 @@ export function PresetSearch({ category, entries }: { category: Category; entrie
         <input
           id="min-similarity"
           type="range"
-          min={0.4}
-          max={0.95}
-          step={0.05}
+          min={SLIDER_BY_CATEGORY[category].min}
+          max={SLIDER_BY_CATEGORY[category].max}
+          step={SLIDER_BY_CATEGORY[category].step}
           value={minSimilarity}
           onChange={(e) => {
             setMinSimilarity(Number(e.target.value));

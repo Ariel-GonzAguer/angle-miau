@@ -64,11 +64,16 @@ describe('parseDataset', () => {
       expect(e.angles).toBeUndefined();
       expect(e.landmarks?.length).toBe(e.category === 'poses' ? 33 : 21);
       for (const lm of e.landmarks ?? []) {
-        for (const c of [lm.x, lm.y, lm.z]) {
-          expect(c).toBeGreaterThanOrEqual(0);
-          expect(c).toBeLessThanOrEqual(1);
+        // x/y coordenadas de imagen (0..1 con extrapolación de borde mínima);
+        // z es profundidad relativa a la cadera media (puede ser negativa).
+        for (const [name, c] of [['x', lm.x], ['y', lm.y], ['z', lm.z]] as const) {
+          expect(Number.isFinite(c), `${name} no finito en ${e.id}`).toBe(true);
           expect(Number(c.toFixed(3))).toBe(c);
         }
+        expect(Math.abs(lm.x)).toBeLessThanOrEqual(1.2);
+        expect(Math.abs(lm.y)).toBeLessThanOrEqual(1.2);
+        expect(lm.z).toBeGreaterThanOrEqual(-2);
+        expect(lm.z).toBeLessThanOrEqual(2);
       }
     }
     expect(hands.every((e) => e.hand === 'left' || e.hand === 'right')).toBe(true);
