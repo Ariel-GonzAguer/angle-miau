@@ -32,5 +32,5 @@ Encontrar referencias fotográficas con el ángulo de cabeza exacto es lento con
 - Cuentas de usuario, multiusuario, auth, SaaS, monetización.
 - Timed drawing sessions y guías SEO tipo blog (posible fase futura si el dueño la pide).
 - Colecciones guardadas / favoritos en la nube (posible fase futura; decisión de almacenamiento se toma entonces).
-- Hostear las imágenes: se referencian URLs de origen (hotlink a CDN de Unsplash/Flickr/Wikimedia), nunca se re-sirven como propias.
+- Hostear las imágenes: desde la decisión del dueño 2026-11-28 (tech-stack.md, cb805d2) los thumbnails se descargan y versionan en `public/data/thumbs/` con atribución completa — el sitio no hace requests a terceros en runtime.
 - Fotos con licencia no atribuible o de uso dudoso; NC (no comercial) es aceptable porque es uso personal, pero siempre etiquetada.

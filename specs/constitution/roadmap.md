@@ -25,10 +25,10 @@
 
 ## Phase 4 — Poses de cuerpo y manos
 
-- [ ] Extensión del pipeline con MediaPipe Pose Landmarker y Hand Landmarker por categoría
-- [ ] Tabs/categorías en la UI (heads / poses / hands) con parámetro de búsqueda propio por categoría (poses: similitud de landmarks; hands: categoría + orientación básica)
-- [ ] Ingesta inicial de las tres categorías con queries curadas propias
-- [ ] Validación de relevancia por spot-check manual por categoría
+- [x] Extensión del pipeline con MediaPipe Pose Landmarker y Hand Landmarker por categoría
+- [x] Tabs/categorías en la UI (heads / poses / hands) con parámetro de búsqueda propio por categoría (poses: similitud de landmarks; hands: categoría + orientación básica)
+- [x] Ingesta inicial de las tres categorías con queries curadas propias
+- [x] Validación de relevancia por spot-check manual por categoría
 
 ## Phase 5 — Pulido personal (opcional, a pedido del dueño)
 

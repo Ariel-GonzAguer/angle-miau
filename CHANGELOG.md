@@ -1,6 +1,21 @@
 # Changelog
 
-<!-- sdd-changelog:last-commit=dce296a0f97c468765899cb44a7328d402f366f3 -->
+<!-- sdd-changelog:last-commit=94bda604f735cb5f89fc7cf9b65fe8b5554c78e5 -->
+
+## 2026-11-29
+
+**Phase 4 — Poses de cuerpo y manos** (última fase del roadmap): the dataset grows to 695 references in three categories — heads=521 (F2, bit-exact), poses=149 (MediaPipe Pose Landmarker, 33 landmarks + confidence), hands=25 (Hand Landmarker, 21 landmarks + handedness left/right) — with per-category discard reasons in the ingest report (13,221 raw → 695 accepted; indicative targets reported honestly: hands fall short of 100 because Wikimedia hand studies are mostly scans/paintings the landmarker cannot detect). Pose presets re-authored in body units make the cosine similarity framing-independent (median "De pie" similarity 0.53→0.78) with per-category slider ranges (poses 0.45–0.80, hands 0.15–0.95); the UI gains ARIA tabs Cabezas/Poses/Manos with live counts, clickable preset chips, and similarity-sorted grids; the Cabezas tab is regression-free. Pipeline hardening: resumable ingest with per-query checkpoints (survives VM restarts), 30s fetch timeouts, category stamped from the query, landmark x/y clamped to 0..1. 68 tests, typecheck and build green; 213 served resources, zero third-party requests.
+
+- feat(ingest): complete 3-category run, recalibrate presets, clamp landmarks (TASK-003)
+- fix(pipeline): 30s fetch timeouts and raw-budget search limits
+- feat(pipeline): resumable ingest with per-query checkpoint
+- fix(pipeline): stamp entry category from the query, not the normalizers
+- docs(specs): align F4 network VAL with approved versioned-thumbs decision
+- docs(readme): document three-category pipeline and preset search
+- feat(ui): preset similarity search with category tabs (TASK-002)
+- feat(pipeline): body and hand landmarkers with dataset v2 schema (TASK-001)
+- refactor(pipeline): extract shared landmarker harness from headpose
+- docs(specs): record F4 validation evidence for all eight VALs
 
 ## 2026-11-28
 
