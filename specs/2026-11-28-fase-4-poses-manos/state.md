@@ -1,7 +1,7 @@
 ---
-state: validated
+state: merged
 feature: fase-4-poses-manos
-branch: phase-4-poses-manos
+branch: merged a main (rama eliminada)
 base: main
 updated: 2026-11-29
 blockers: []
